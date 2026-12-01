@@ -8,7 +8,7 @@ import { usePublicVideoSlot } from '@/lib/hooks/usePublicCms';
 
 export default function ClassroomMomentSection() {
   const videoRef = useRef<HTMLVideoElement | null>(null);
-  const [isMuted, setIsMuted] = useState<boolean>(true);
+  const [isMuted, setIsMuted] = useState<boolean>(false);
 
   // Auto pause & mute when scrolling past this section
   useAutoPauseOnScroll(videoRef, undefined, setIsMuted, { autoResumeMuted: true });
@@ -49,7 +49,6 @@ export default function ClassroomMomentSection() {
             src={liveVideo.videoUrl}
             poster={liveVideo.posterUrl || classroomImg}
             autoPlay
-            loop
             muted={isMuted}
             playsInline
             className="w-full h-full object-cover object-center cursor-pointer"

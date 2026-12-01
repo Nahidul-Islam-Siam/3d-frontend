@@ -15,7 +15,7 @@ export function HowWeServeHeroSection({
   className = "",
 }: HowWeServeHeroSectionProps) {
   const videoRef = useRef<HTMLVideoElement | null>(null);
-  const [isMuted, setIsMuted] = useState<boolean>(true);
+  const [isMuted, setIsMuted] = useState<boolean>(false);
 
   // Auto pause & mute when scrolling past this hero section
   useAutoPauseOnScroll(videoRef, undefined, setIsMuted, { autoResumeMuted: true });
@@ -91,7 +91,6 @@ export function HowWeServeHeroSection({
                 src={heroVideo}
                 poster={heroPhoto}
                 autoPlay
-                loop
                 muted={isMuted}
                 playsInline
                 className="w-full h-full object-cover block select-none cursor-pointer"

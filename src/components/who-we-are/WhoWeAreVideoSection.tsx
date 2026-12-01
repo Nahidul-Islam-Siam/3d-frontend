@@ -16,7 +16,7 @@ export default function WhoWeAreVideoSection({
   const videoRef = useRef<HTMLVideoElement | null>(null);
 
   const [isPlaying, setIsPlaying] = useState<boolean>(true);
-  const [isMuted, setIsMuted] = useState<boolean>(true);
+  const [isMuted, setIsMuted] = useState<boolean>(false);
   const [showPlayPulse, setShowPlayPulse] = useState<boolean>(false);
 
   // Auto pause & mute when scrolling past this section
@@ -80,8 +80,8 @@ export default function WhoWeAreVideoSection({
             src={liveVideo.videoUrl}
             poster={liveVideo.posterUrl}
             autoPlay
-            loop
             muted={isMuted}
+            onEnded={() => setIsPlaying(false)}
             playsInline
             preload="auto"
             className="w-full h-full object-cover"
