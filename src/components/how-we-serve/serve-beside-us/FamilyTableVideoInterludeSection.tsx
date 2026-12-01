@@ -17,7 +17,7 @@ export default function FamilyTableVideoInterludeSection({
 }: FamilyTableVideoInterludeSectionProps) {
   const videoRef = useRef<HTMLVideoElement | null>(null);
   const [isPlaying, setIsPlaying] = useState<boolean>(true);
-  const [isMuted, setIsMuted] = useState<boolean>(true);
+  const [isMuted, setIsMuted] = useState<boolean>(false);
 
   // Auto pause & mute when scrolling past this section
   useAutoPauseOnScroll(videoRef, setIsPlaying, setIsMuted, { autoResumeMuted: true });
@@ -75,8 +75,8 @@ export default function FamilyTableVideoInterludeSection({
             src={liveVideo.videoUrl}
             poster={liveVideo.posterUrl}
             autoPlay
-            loop
             muted={isMuted}
+            onEnded={() => setIsPlaying(false)}
             playsInline
             preload="auto"
             className="w-full h-full object-cover object-center scale-[1.01]"

@@ -204,11 +204,11 @@ export default function SuicideAwarenessShowdownPage() {
 
               {/* Quick Event Pills */}
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-2">
-                <div className="flex items-center gap-3 p-3.5 rounded-xl bg-white/5 border border-white/10">
+                <div className="flex items-center gap-3 p-3.5 rounded-xl bg-white/5 border border-[#F97316]/30">
                   <Calendar className="w-5 h-5 text-[#F97316] shrink-0" />
                   <div>
-                    <p className="text-xs text-stone-400 font-medium">Performance Schedule</p>
-                    <p className="text-xs sm:text-sm font-semibold text-white">Fall Production 2026</p>
+                    <p className="text-xs text-stone-400 font-medium">Audition Dates</p>
+                    <p className="text-xs sm:text-sm font-semibold text-white">February 19th &amp; 20th</p>
                   </div>
                 </div>
 
@@ -354,6 +354,10 @@ export default function SuicideAwarenessShowdownPage() {
             {/* ─── TAB 1: AUDITION FORM ─── */}
             {activeTab === 'audition' && !isSubmitted && (
               <form onSubmit={handleAuditionSubmit} className="max-w-2xl mx-auto space-y-5 text-left">
+                <div className="flex items-center gap-2.5 px-4 py-2.5 rounded-xl bg-[#F97316]/15 border border-[#F97316]/35 text-xs sm:text-sm font-medium text-[#FDBA74]">
+                  <Calendar className="w-4 h-4 text-[#F97316] shrink-0" />
+                  <span>Audition Dates: <strong className="text-white">February 19th &amp; 20th</strong></span>
+                </div>
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                   <div className="space-y-1.5">
                     <label className="text-xs font-semibold text-stone-300 uppercase tracking-wider">Performer Full Name *</label>

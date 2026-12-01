@@ -7,7 +7,7 @@ import { usePublicVideoSlot } from '@/lib/hooks/usePublicCms';
 
 export default function DocumentaryInterludeSection() {
   const videoRef = useRef<HTMLVideoElement | null>(null);
-  const [isMuted, setIsMuted] = useState<boolean>(true);
+  const [isMuted, setIsMuted] = useState<boolean>(false);
 
   // Auto pause & mute when scrolling past this section
   useAutoPauseOnScroll(videoRef, undefined, setIsMuted, { autoResumeMuted: true });
@@ -42,7 +42,6 @@ export default function DocumentaryInterludeSection() {
           src={liveVideo.videoUrl}
           poster={liveVideo.posterUrl}
           autoPlay
-          loop
           muted={isMuted}
           playsInline
           className="w-full h-full object-cover object-center scale-[1.01] cursor-pointer"

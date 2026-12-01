@@ -1,6 +1,6 @@
 import { useState, useRef } from 'react';
 import { useAutoPauseOnScroll } from '@/lib/hooks/useAutoPauseOnScroll';
-import { Volume2, VolumeX } from 'lucide-react';
+import { Volume2, VolumeX, Play, Pause } from 'lucide-react';
 import docVideo from '@/assets/experience-story/experience-story-2.mp4';
 import { usePublicVideoSlot } from '@/lib/hooks/usePublicCms';
 
@@ -14,10 +14,11 @@ export default function DocumentaryVideoSection({
   className = "" 
 }: DocumentaryVideoSectionProps) {
   const videoRef = useRef<HTMLVideoElement | null>(null);
-  const [isMuted, setIsMuted] = useState<boolean>(true);
+  const [isMuted, setIsMuted] = useState<boolean>(false);
+  const [isPlaying, setIsPlaying] = useState<boolean>(true);
 
-  // Auto pause & mute when scrolling past this section
-  useAutoPauseOnScroll(videoRef, undefined, setIsMuted, { autoResumeMuted: true });
+  // Auto pause when scrolling past; unmuted by default when visible (never auto-restarts after ending)
+  useAutoPauseOnScroll(videoRef, setIsPlaying, setIsMuted, { autoResumeMuted: true });
 
   const liveVideo = usePublicVideoSlot({
     pagePaths: ['/experience-the-story', '/experience-story', '/about'],
@@ -28,23 +29,28 @@ export default function DocumentaryVideoSection({
 
   const toggleMute = (e?: React.MouseEvent) => {
     if (e) e.stopPropagation();
-    if (!videoRef.current) return;
-    const nextMuted = !videoRef.current.muted;
-    videoRef.current.muted = nextMuted;
+    const video = videoRef.current;
+    if (!video) return;
+    const nextMuted = !video.muted;
+    video.muted = nextMuted;
     setIsMuted(nextMuted);
-    if (!nextMuted && videoRef.current.paused) {
-      videoRef.current.play().catch(() => {});
+    if (!nextMuted && video.paused) {
+      if (video.ended) video.currentTime = 0;
+      video.play().then(() => setIsPlaying(true)).catch(() => {});
     }
   };
 
-  const togglePlay = () => {
+  const togglePlay = (e?: React.MouseEvent) => {
+    if (e) e.stopPropagation();
     const video = videoRef.current;
     if (!video) return;
 
-    if (video.paused) {
-      video.play().catch(() => {});
+    if (video.paused || video.ended) {
+      if (video.ended) video.currentTime = 0;
+      video.play().then(() => setIsPlaying(true)).catch(() => {});
     } else {
       video.pause();
+      setIsPlaying(false);
     }
   };
 
@@ -61,16 +67,37 @@ export default function DocumentaryVideoSection({
             src={liveVideo.videoUrl}
             poster={liveVideo.posterUrl}
             autoPlay
-            loop
             muted={isMuted}
             playsInline
             preload="auto"
+            onPlay={() => setIsPlaying(true)}
+            onPause={() => setIsPlaying(false)}
+            onEnded={() => setIsPlaying(false)}
             className="w-full h-full object-cover cursor-pointer"
             onClick={togglePlay}
           />
 
-          {/* Floating Sound Toggle Button (Top Right) */}
-          <div className="absolute top-4 right-4 sm:top-6 sm:right-6 z-30 pointer-events-auto">
+          {/* Top-Right Pill Controls (Play/Pause + Sound On/Tap for Sound) */}
+          <div className="absolute top-4 right-4 sm:top-6 sm:right-6 z-30 flex items-center gap-2.5 pointer-events-auto">
+            <button
+              type="button"
+              onClick={togglePlay}
+              aria-label={isPlaying ? "Pause video" : "Play video"}
+              className="flex items-center gap-1.5 px-3.5 py-1.5 sm:px-4 sm:py-2 rounded-full bg-black/70 hover:bg-black/90 border border-white/30 text-white text-xs font-sans font-semibold tracking-wide uppercase transition-all backdrop-blur-md shadow-xl cursor-pointer"
+            >
+              {isPlaying ? (
+                <>
+                  <Pause className="w-3.5 h-3.5 text-white" />
+                  <span>Pause</span>
+                </>
+              ) : (
+                <>
+                  <Play className="w-3.5 h-3.5 text-[#F97316] fill-current" />
+                  <span>Play</span>
+                </>
+              )}
+            </button>
+
             <button
               type="button"
               onClick={toggleMute}

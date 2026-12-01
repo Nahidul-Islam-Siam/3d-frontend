@@ -14,7 +14,7 @@ interface ServeBesideUsHeroSectionProps {
 export default function ServeBesideUsHeroSection({ onScrollClick }: ServeBesideUsHeroSectionProps) {
   const videoRef = useRef<HTMLVideoElement | null>(null);
   const [isPlaying, setIsPlaying] = useState<boolean>(true);
-  const [isMuted, setIsMuted] = useState<boolean>(true);
+  const [isMuted, setIsMuted] = useState<boolean>(false);
   const [isEnded, setIsEnded] = useState<boolean>(false);
   const content = officialPillars.serveBesideUs || {
     title: 'Serve Beside Us',
@@ -100,7 +100,6 @@ export default function ServeBesideUsHeroSection({ onScrollClick }: ServeBesideU
             poster={liveVideo.posterUrl}
             playsInline
             autoPlay
-            loop={!isEnded}
             muted={isMuted}
             onEnded={() => {
               setIsEnded(true);

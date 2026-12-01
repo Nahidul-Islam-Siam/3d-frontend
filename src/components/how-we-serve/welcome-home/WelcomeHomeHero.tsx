@@ -13,7 +13,7 @@ interface WelcomeHomeHeroProps {
 export default function WelcomeHomeHero({ onScrollClick }: WelcomeHomeHeroProps) {
   const videoRef = useRef<HTMLVideoElement | null>(null);
   const [isPlaying, setIsPlaying] = useState<boolean>(true);
-  const [isMuted, setIsMuted] = useState<boolean>(true);
+  const [isMuted, setIsMuted] = useState<boolean>(false);
   const [isEnded, setIsEnded] = useState<boolean>(false);
 
   // Auto pause & mute when scrolling past this hero section

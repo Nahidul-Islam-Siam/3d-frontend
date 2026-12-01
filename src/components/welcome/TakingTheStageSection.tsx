@@ -22,7 +22,7 @@ export default function TakingTheStageSection({
   const roles: RoleItem[] = [
     {
       title: "AUDITION",
-      description: "Bring your talent, creativity, and passion to the stage.",
+      description: "Bring your talent, creativity, and passion to the stage. Auditions: February 19th & 20th.",
       icon: (
         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40" fill="none" className="w-6 h-6">
           <path d="M9.07574 23.7918C9.34786 23.2828 9.80662 22.9107 10.3711 22.8088C10.9356 22.707 11.4911 22.8962 11.917 23.2793M18.7267 28.795C18.1823 29.813 17.2648 30.5573 16.1359 30.761C15.0069 30.9647 13.8959 30.5863 13.0442 29.8202M17.5993 22.2542C17.8715 21.7452 18.3303 21.3728 18.8948 21.271C19.4592 21.1692 20.0148 21.3585 20.4407 21.7415M21.7835 11.9037C19.8658 13.7138 16.9523 15.1533 13.5519 15.7668C10.1514 16.3803 6.93242 16.0472 4.52532 15.0173C4.37127 14.9514 4.20534 14.9289 4.04447 14.9579C3.57019 15.0435 3.25911 15.5388 3.34966 16.0642L4.91279 25.1345C6.07852 31.8988 11.7449 35.1472 14.3732 36.3093C15.2441 36.6945 16.2036 36.7437 17.1378 36.5752C18.0722 36.4065 18.9573 36.0245 19.6468 35.358C21.7283 33.346 25.967 28.3108 24.8013 21.5463L23.2382 12.4761C23.1477 11.9507 22.6898 11.5941 22.2155 11.6797C22.0547 11.7087 21.9062 11.7879 21.7835 11.9037Z" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" stroke="#F97316"/>
@@ -116,7 +116,7 @@ export default function TakingTheStageSection({
 
             {/* Orange Production Subtitle */}
             <p className="font-sans text-xs sm:text-[13px] text-[#F97316] font-medium mb-3">
-              Suicide Awareness Showdown: Where Are You Now? Letters to Etcetera
+              Suicide Awareness Showdown: Where Are You Now? Letters to Etcetera — Auditions: February 19th &amp; 20th
             </p>
 
             {/* Intro Hook Line */}

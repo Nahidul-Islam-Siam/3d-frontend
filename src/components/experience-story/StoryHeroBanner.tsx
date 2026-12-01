@@ -1,5 +1,5 @@
 import { useState, useRef } from "react";
-import { Volume2, VolumeX } from "lucide-react";
+import { Volume2, VolumeX, Play, Pause } from "lucide-react";
 import { useAutoPauseOnScroll } from "@/lib/hooks/useAutoPauseOnScroll";
 import { motion } from "framer-motion";
 import FigmaButton from "@/components/common/FigmaButton";
@@ -16,10 +16,11 @@ export default function StoryHeroBanner({
   className = "",
 }: StoryHeroBannerProps) {
   const videoRef = useRef<HTMLVideoElement | null>(null);
-  const [isMuted, setIsMuted] = useState(true);
+  const [isMuted, setIsMuted] = useState(false);
+  const [isPlaying, setIsPlaying] = useState(true);
 
-  // Auto pause & mute when scrolling past this hero section
-  useAutoPauseOnScroll(videoRef, undefined, setIsMuted, { autoResumeMuted: true });
+  // Auto pause when scrolling past; unmuted by default when visible
+  useAutoPauseOnScroll(videoRef, setIsPlaying, setIsMuted, { autoResumeMuted: true });
 
   const liveVideo = usePublicVideoSlot({
     pagePaths: ["/experience-the-story", "/experience-story", "/about"],
@@ -27,10 +28,29 @@ export default function StoryHeroBanner({
     fallbackUrl: storyVideo,
   });
 
-  const toggleMute = () => {
+  const togglePlay = (e?: React.MouseEvent) => {
+    if (e) e.stopPropagation();
+    const video = videoRef.current;
+    if (!video) return;
+    if (video.paused || video.ended) {
+      if (video.ended) video.currentTime = 0;
+      video.play().then(() => setIsPlaying(true)).catch(() => {});
+    } else {
+      video.pause();
+      setIsPlaying(false);
+    }
+  };
+
+  const toggleMute = (e?: React.MouseEvent) => {
+    if (e) e.stopPropagation();
     if (!videoRef.current) return;
-    videoRef.current.muted = !videoRef.current.muted;
-    setIsMuted(videoRef.current.muted);
+    const nextMuted = !videoRef.current.muted;
+    videoRef.current.muted = nextMuted;
+    setIsMuted(nextMuted);
+    if (!nextMuted && videoRef.current.paused) {
+      if (videoRef.current.ended) videoRef.current.currentTime = 0;
+      videoRef.current.play().then(() => setIsPlaying(true)).catch(() => {});
+    }
   };
 
   const handleExploreShow = () => {
@@ -117,29 +137,63 @@ export default function StoryHeroBanner({
                 src={liveVideo.videoUrl}
                 poster={liveVideo.posterUrl}
                 autoPlay
-                loop
-                muted
+                muted={isMuted}
                 playsInline
                 preload="auto"
-                className="w-full h-full object-cover"
+                onPlay={() => setIsPlaying(true)}
+                onPause={() => setIsPlaying(false)}
+                onEnded={() => setIsPlaying(false)}
+                onClick={togglePlay}
+                className="w-full h-full object-cover cursor-pointer"
               />
 
               {/* Cinematic Vignette */}
               <div className="absolute inset-0 pointer-events-none bg-[radial-gradient(circle_at_center,transparent_65%,rgba(0,0,0,0.18)_100%)]" />
 
-              {/* Audio Toggle */}
-              <button
-                type="button"
-                onClick={toggleMute}
-                className="absolute bottom-4 right-4 z-20 w-8 h-8 rounded-full bg-black/40 hover:bg-black/60 text-white/90 hover:text-white backdrop-blur-md flex items-center justify-center transition-all opacity-80 hover:opacity-100 cursor-pointer"
-                aria-label={isMuted ? "Unmute audio" : "Mute audio"}
-              >
-                {isMuted ? (
-                  <VolumeX className="w-4 h-4" />
-                ) : (
-                  <Volume2 className="w-4 h-4" />
-                )}
-              </button>
+              {/* Top-Right Pill Controls */}
+              <div className="absolute top-4 right-4 z-20 flex items-center gap-2 pointer-events-auto">
+                <button
+                  type="button"
+                  onClick={togglePlay}
+                  aria-label={isPlaying ? "Pause video" : "Play video"}
+                  className="flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-black/65 hover:bg-black/85 border border-white/25 text-white text-xs font-sans font-semibold uppercase tracking-wide backdrop-blur-md shadow-lg transition-all cursor-pointer"
+                >
+                  {isPlaying ? (
+                    <>
+                      <Pause className="w-3.5 h-3.5" />
+                      <span>Pause</span>
+                    </>
+                  ) : (
+                    <>
+                      <Play className="w-3.5 h-3.5 text-[#F97316] fill-current" />
+                      <span>Play</span>
+                    </>
+                  )}
+                </button>
+
+                <button
+                  type="button"
+                  onClick={toggleMute}
+                  className={`flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-sans font-semibold uppercase tracking-wide backdrop-blur-md shadow-lg transition-all cursor-pointer ${
+                    isMuted
+                      ? "bg-[#F97316] text-white animate-pulse hover:scale-105"
+                      : "bg-black/65 hover:bg-black/85 text-white border border-white/25"
+                  }`}
+                  aria-label={isMuted ? "Unmute audio" : "Mute audio"}
+                >
+                  {isMuted ? (
+                    <>
+                      <VolumeX className="w-3.5 h-3.5" />
+                      <span>Tap for Sound</span>
+                    </>
+                  ) : (
+                    <>
+                      <Volume2 className="w-3.5 h-3.5 text-[#F97316]" />
+                      <span>Sound On</span>
+                    </>
+                  )}
+                </button>
+              </div>
             </div>
           </motion.div>
 

@@ -15,7 +15,7 @@ export default function VeteranNewDoorSection({
 }: VeteranNewDoorSectionProps) {
   const videoRef = useRef<HTMLVideoElement | null>(null);
   const [isPlaying, setIsPlaying] = useState<boolean>(true);
-  const [isMuted, setIsMuted] = useState<boolean>(true);
+  const [isMuted, setIsMuted] = useState<boolean>(false);
   const [showPlayPulse, setShowPlayPulse] = useState<boolean>(false);
 
   // Auto pause & mute when scrolling past this section
@@ -68,8 +68,8 @@ export default function VeteranNewDoorSection({
             ref={videoRef}
             src={doorVideo}
             autoPlay
-            loop
             muted={isMuted}
+            onEnded={() => setIsPlaying(false)}
             playsInline
             preload="auto"
             className="w-full h-full object-cover object-center"

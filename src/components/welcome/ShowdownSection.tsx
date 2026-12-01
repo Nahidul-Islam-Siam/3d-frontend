@@ -11,7 +11,8 @@ import {
   Globe,
   Info,
   ChevronDown,
-  HeartHandshake
+  HeartHandshake,
+  Calendar
 } from 'lucide-react';
 import FigmaButton from '@/components/common/FigmaButton';
 import PublicUpcomingEventsStrip from '@/components/events/PublicUpcomingEventsStrip';
@@ -97,6 +98,12 @@ export default function ShowdownSection({
           <p className="text-xs sm:text-[13px] text-stone-300 font-sans leading-relaxed">
             {subtitle || "Sometimes hope begins with one conversation. Through storytelling, theatre, music, and dance, we break the silence and remind every person that tomorrow is worth seeing."}
           </p>
+          <div className="pt-1">
+            <span className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#F97316]/15 border border-[#F97316]/40 text-[#FDBA74] text-xs font-sans font-semibold tracking-wide">
+              <Calendar className="w-3.5 h-3.5 text-[#F97316]" />
+              Audition Dates: February 19th &amp; 20th
+            </span>
+          </div>
         </div>
 
         <div className="flex flex-wrap sm:flex-nowrap items-center gap-2.5 shrink-0 w-full lg:w-auto">
@@ -298,6 +305,11 @@ export default function ShowdownSection({
                       >
                         WE WOULD STILL LOVE TO SEE YOUR TALENT.
                       </h3>
+
+                      <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#F97316]/20 border border-[#F97316]/40 text-[#FDBA74] text-xs font-sans font-semibold tracking-wide">
+                        <Calendar className="w-3.5 h-3.5 text-[#F97316]" />
+                        <span>Audition Dates: February 19th &amp; 20th</span>
+                      </div>
 
                       <div className="space-y-1.5">
                         <p className="text-xs sm:text-sm font-semibold text-stone-200 font-sans">

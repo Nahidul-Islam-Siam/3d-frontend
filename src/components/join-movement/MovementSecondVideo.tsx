@@ -19,7 +19,7 @@ export default function MovementSecondVideo({
 }: MovementSecondVideoProps) {
   const videoRef = useRef<HTMLVideoElement | null>(null);
   const [isPlaying, setIsPlaying] = useState<boolean>(true);
-  const [isMuted, setIsMuted] = useState<boolean>(true);
+  const [isMuted, setIsMuted] = useState<boolean>(false);
   const [showPlayPulse, setShowPlayPulse] = useState<boolean>(false);
   const liveVideo = usePublicVideoSlot({
     pagePaths: ['/join-the-movement', '/movement'],
@@ -59,20 +59,33 @@ export default function MovementSecondVideo({
     }
   };
 
-  // Pause when scrolled out of view, resume when back in view
+  // Pause when scrolled out of view, resume unmuted with autoplay fallback when back in view
   useEffect(() => {
     const video = videoRef.current;
     if (!video) return;
+
+    const tryPlay = () => {
+      if (video.ended) return;
+      video.muted = false;
+      setIsMuted(false);
+      video.play().then(() => setIsPlaying(true)).catch(() => {
+        video.muted = true;
+        setIsMuted(true);
+        video.play().then(() => setIsPlaying(true)).catch(() => {});
+      });
+    };
 
     const observer = new IntersectionObserver(
       (entries) => {
         entries.forEach((entry) => {
           if (entry.isIntersecting) {
             if (isActive) {
-              video.play().then(() => setIsPlaying(true)).catch(() => {});
+              tryPlay();
             }
           } else {
             video.pause();
+            video.muted = true;
+            setIsMuted(true);
             setIsPlaying(false);
           }
         });
@@ -94,8 +107,8 @@ export default function MovementSecondVideo({
         src={liveVideo.videoUrl}
         poster={liveVideo.posterUrl}
         autoPlay
-        loop
         muted={isMuted}
+        onEnded={() => setIsPlaying(false)}
         playsInline
         preload="auto"
         className="w-full h-full object-cover"

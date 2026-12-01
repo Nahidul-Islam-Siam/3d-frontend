@@ -46,6 +46,7 @@ export default function MovementThirdVideo({
       (entries) => {
         entries.forEach((entry) => {
           if (entry.isIntersecting) {
+            if (video.ended) return;
             // Came back into view -> resume with sound
             video.muted = false;
             video.play().then(() => setIsPlaying(true)).catch(() => {
@@ -53,8 +54,9 @@ export default function MovementThirdVideo({
               video.play().catch(() => {});
             });
           } else {
-            // Passed by scroll -> stop/pause
+            // Passed by scroll -> stop/pause & mute
             video.pause();
+            video.muted = true;
             setIsPlaying(false);
           }
         });
@@ -84,8 +86,8 @@ export default function MovementThirdVideo({
           src={liveVideo.videoUrl}
           poster={liveVideo.posterUrl}
           autoPlay
-          loop
           playsInline
+          onEnded={() => setIsPlaying(false)}
           preload="auto"
           className="w-full h-full object-cover"
         />

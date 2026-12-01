@@ -20,12 +20,12 @@ export default function HowWeServeHero({
   className = '',
   videoSrc = defaultTableVideo,
   posterSrc,
-  loop = true,
+  loop = false,
 }: HowWeServeHeroProps) {
   const videoRef = useRef<HTMLVideoElement | null>(null);
 
   const [isPlaying, setIsPlaying] = useState<boolean>(true);
-  const [isMuted, setIsMuted] = useState<boolean>(true);
+  const [isMuted, setIsMuted] = useState<boolean>(false);
   const [isEnded, setIsEnded] = useState<boolean>(false);
   const [showPlayPulse, setShowPlayPulse] = useState<boolean>(false);
   const liveVideo = usePublicVideoSlot({
@@ -36,8 +36,8 @@ export default function HowWeServeHero({
 
   const effectiveVideoUrl = videoSrc || liveVideo.videoUrl || defaultTableVideo;
 
-  // Auto pause & mute when scrolling past this hero section
-  useAutoPauseOnScroll(videoRef, setIsPlaying, setIsMuted, { autoResumeMuted: loop });
+  // Auto pause when scrolling past; unmuted by default when visible
+  useAutoPauseOnScroll(videoRef, setIsPlaying, setIsMuted, { autoResumeMuted: true });
 
   const handleReplay = () => {
     const video = videoRef.current;
