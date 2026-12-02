@@ -112,7 +112,7 @@ export default function PurePhotographySection({
                 <div
                   className={`relative w-full h-[260px] sm:h-[340px] lg:h-[460px] rounded-[22px] sm:rounded-[28px] overflow-hidden bg-[#ECE0D0] transition-all duration-700 ease-out ${
                     isActive
-                      ? 'shadow-[0_20px_50px_rgba(44,36,29,0.16)] ring-1 ring-[#F97316]/30'
+                      ? 'shadow-[0_20px_50px_rgba(44,36,29,0.16)] ring-1 ring-[#970BCC]/30'
                       : 'shadow-[0_10px_28px_rgba(44,36,29,0.06)] opacity-90 hover:opacity-100'
                   }`}
                   style={{ transitionTimingFunction: 'cubic-bezier(0.16, 1, 0.3, 1)' }}

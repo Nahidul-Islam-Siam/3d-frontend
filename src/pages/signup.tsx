@@ -115,7 +115,7 @@ export default function Signup() {
                   type="text"
                   placeholder="Full Name"
                   {...register('name')}
-                  className="w-full h-11 pl-10 pr-4 rounded-xl bg-[#F4F3F1] border border-transparent focus:border-[#F97316]/50 focus:bg-white text-sm text-stone-800 placeholder-stone-400 outline-none transition-all"
+                  className="w-full h-11 pl-10 pr-4 rounded-xl bg-[#F4F3F1] border border-transparent focus:border-[#970BCC]/50 focus:bg-white text-sm text-stone-800 placeholder-stone-400 outline-none transition-all"
                 />
               </div>
               {errors.name && (
@@ -131,7 +131,7 @@ export default function Signup() {
                   type="email"
                   placeholder="Your Email"
                   {...register('email')}
-                  className="w-full h-11 pl-10 pr-4 rounded-xl bg-[#F4F3F1] border border-transparent focus:border-[#F97316]/50 focus:bg-white text-sm text-stone-800 placeholder-stone-400 outline-none transition-all"
+                  className="w-full h-11 pl-10 pr-4 rounded-xl bg-[#F4F3F1] border border-transparent focus:border-[#970BCC]/50 focus:bg-white text-sm text-stone-800 placeholder-stone-400 outline-none transition-all"
                 />
               </div>
               {errors.email && (
@@ -147,7 +147,7 @@ export default function Signup() {
                   type={showPassword ? 'text' : 'password'}
                   placeholder="Your Password"
                   {...register('password')}
-                  className="w-full h-11 pl-10 pr-10 rounded-xl bg-[#F4F3F1] border border-transparent focus:border-[#F97316]/50 focus:bg-white text-sm text-stone-800 placeholder-stone-400 outline-none transition-all"
+                  className="w-full h-11 pl-10 pr-10 rounded-xl bg-[#F4F3F1] border border-transparent focus:border-[#970BCC]/50 focus:bg-white text-sm text-stone-800 placeholder-stone-400 outline-none transition-all"
                 />
                 <button
                   type="button"
@@ -171,7 +171,7 @@ export default function Signup() {
                   type={showPassword ? 'text' : 'password'}
                   placeholder="Confirm Password"
                   {...register('confirmPassword')}
-                  className="w-full h-11 pl-10 pr-4 rounded-xl bg-[#F4F3F1] border border-transparent focus:border-[#F97316]/50 focus:bg-white text-sm text-stone-800 placeholder-stone-400 outline-none transition-all"
+                  className="w-full h-11 pl-10 pr-4 rounded-xl bg-[#F4F3F1] border border-transparent focus:border-[#970BCC]/50 focus:bg-white text-sm text-stone-800 placeholder-stone-400 outline-none transition-all"
                 />
               </div>
               {errors.confirmPassword && (
@@ -184,7 +184,7 @@ export default function Signup() {
             <button
               type="submit"
               disabled={loading}
-              className="w-full h-11 rounded-xl bg-[#F97316] hover:bg-[#ea580c] disabled:opacity-60 text-white text-sm font-semibold shadow-[0_8px_20px_rgba(249,115,22,0.28)] transition-all cursor-pointer mt-1"
+              className="w-full h-11 rounded-xl bg-[#970BCC] hover:bg-[#7E09AB] disabled:opacity-60 text-white text-sm font-semibold shadow-[0_8px_20px_rgba(151, 11, 204,0.28)] transition-all cursor-pointer mt-1"
             >
               {loading ? 'Creating account...' : 'Sign Up'}
             </button>

@@ -84,16 +84,16 @@ export default function CarryingAStorySection() {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true, margin: '-40px' }}
                 transition={{ duration: 0.7, delay: idx * 0.1, ease: [0.16, 1, 0.3, 1] }}
-                className={`relative group rounded-[22px] bg-white/85 backdrop-blur-sm border border-[#EADCC5] p-7 sm:p-8 flex flex-col justify-between min-h-[260px] sm:min-h-[290px] shadow-[0_6px_24px_rgba(44,38,30,0.05)] hover:border-[#F97316]/50 hover:bg-white transition-all duration-300 ${dim.staggerClass}`}
+                className={`relative group rounded-[22px] bg-white/85 backdrop-blur-sm border border-[#EADCC5] p-7 sm:p-8 flex flex-col justify-between min-h-[260px] sm:min-h-[290px] shadow-[0_6px_24px_rgba(44,38,30,0.05)] hover:border-[#970BCC]/50 hover:bg-white transition-all duration-300 ${dim.staggerClass}`}
               >
                 <div>
-                  <div className="w-10 h-10 rounded-full border border-[#F97316]/30 bg-[#F97316]/10 flex items-center justify-center mb-6">
-                    <Icon className="w-5 h-5 text-[#F97316]" strokeWidth={1.75} />
+                  <div className="w-10 h-10 rounded-full border border-[#970BCC]/30 bg-[#970BCC]/10 flex items-center justify-center mb-6">
+                    <Icon className="w-5 h-5 text-[#970BCC]" strokeWidth={1.75} />
                   </div>
 
                   <h4 
                     style={{ fontFamily: "'Playfair Display', Georgia, serif" }}
-                    className="text-lg sm:text-xl font-bold tracking-wider text-[#F97316] mb-3 uppercase"
+                    className="text-lg sm:text-xl font-bold tracking-wider text-[#970BCC] mb-3 uppercase"
                   >
                     {dim.title}
                   </h4>
@@ -118,7 +118,7 @@ export default function CarryingAStorySection() {
           <p className="text-[#5A5043] text-xs sm:text-sm lg:text-[15px] leading-relaxed font-sans">
             At Live Achieve Believe, we believe stories remind us that we are never as alone as we think we are.
           </p>
-          <p className="text-[#F97316] text-xs sm:text-sm lg:text-[15px] font-sans font-medium">
+          <p className="text-[#970BCC] text-xs sm:text-sm lg:text-[15px] font-sans font-medium">
             That is why we created Suicide Awareness Showdown, Where Are You Now? Letters to Etcetera.
           </p>
           <p className="text-[#5A5043] text-xs sm:text-sm lg:text-[15px] leading-relaxed font-sans">

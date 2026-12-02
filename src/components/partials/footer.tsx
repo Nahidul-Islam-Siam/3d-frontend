@@ -35,27 +35,27 @@ export default function Footer({ isHidden = false, className = '' }: FooterProps
 
           {/* Col 2: Pathways */}
           <div className="lg:col-span-2 xl:col-span-2 space-y-3">
-            <h4 className="text-xs font-bold tracking-[0.14em] text-[#F97316] uppercase font-sans">
+            <h4 className="text-xs font-bold tracking-[0.14em] text-[#970BCC] uppercase font-sans">
               PATHWAYS
             </h4>
             <ul className="space-y-2.5 text-xs sm:text-[13px] text-[#2C261E] font-sans">
               <li>
-                <Link to="/" className="hover:text-[#F97316] transition-colors">
+                <Link to="/" className="hover:text-[#970BCC] transition-colors">
                   Welcome
                 </Link>
               </li>
               <li>
-                <Link to="/experience-the-story" className="hover:text-[#F97316] transition-colors">
+                <Link to="/experience-the-story" className="hover:text-[#970BCC] transition-colors">
                   Our Story
                 </Link>
               </li>
               <li>
-                <Link to="/how-we-serve" className="hover:text-[#F97316] transition-colors">
+                <Link to="/how-we-serve" className="hover:text-[#970BCC] transition-colors">
                   How We Serve
                 </Link>
               </li>
               <li>
-                <Link to="/meet-us" className="hover:text-[#F97316] transition-colors">
+                <Link to="/meet-us" className="hover:text-[#970BCC] transition-colors">
                   Stewards &amp; Team
                 </Link>
               </li>
@@ -64,27 +64,27 @@ export default function Footer({ isHidden = false, className = '' }: FooterProps
 
           {/* Col 3: Engagement */}
           <div className="lg:col-span-2 xl:col-span-2 space-y-3">
-            <h4 className="text-xs font-bold tracking-[0.14em] text-[#F97316] uppercase font-sans">
+            <h4 className="text-xs font-bold tracking-[0.14em] text-[#970BCC] uppercase font-sans">
               ENGAGEMENT
             </h4>
             <ul className="space-y-2.5 text-xs sm:text-[13px] text-[#2C261E] font-sans">
               <li>
-                <Link to="/movement" className="hover:text-[#F97316] transition-colors">
+                <Link to="/movement" className="hover:text-[#970BCC] transition-colors">
                   The Show Broadcast
                 </Link>
               </li>
               <li>
-                <Link to="/#visitor-interest-form" className="hover:text-[#F97316] transition-colors">
+                <Link to="/#visitor-interest-form" className="hover:text-[#970BCC] transition-colors">
                   Volunteer &amp; Partner
                 </Link>
               </li>
               <li>
-                <Link to="/donate" className="hover:text-[#F97316] transition-colors">
+                <Link to="/donate" className="hover:text-[#970BCC] transition-colors">
                   Give Hope
                 </Link>
               </li>
               <li>
-                <Link to="/who-we-are" className="hover:text-[#F97316] transition-colors">
+                <Link to="/who-we-are" className="hover:text-[#970BCC] transition-colors">
                   About Us
                 </Link>
               </li>
@@ -93,8 +93,8 @@ export default function Footer({ isHidden = false, className = '' }: FooterProps
 
           {/* Col 4: Next Event Broadcast Box */}
           <div className="lg:col-span-4 xl:col-span-4">
-            <div className="rounded-[18px] sm:rounded-[20px] border border-[#F97316] bg-[#F9731614] p-5 sm:p-6 space-y-3">
-              <span className="block text-xs font-bold tracking-[0.14em] text-[#F97316] uppercase font-sans">
+            <div className="rounded-[18px] sm:rounded-[20px] border border-[#970BCC] bg-[#970BCC14] p-5 sm:p-6 space-y-3">
+              <span className="block text-xs font-bold tracking-[0.14em] text-[#970BCC] uppercase font-sans">
                 NEXT EVENT BROADCAST
               </span>
               
@@ -110,7 +110,7 @@ export default function Footer({ isHidden = false, className = '' }: FooterProps
               </p>
 
               <div className="pt-1 flex items-center gap-2 text-xs font-medium text-[#272624] font-sans">
-                <Calendar className="w-3.5 h-3.5 text-[#F97316] shrink-0" />
+                <Calendar className="w-3.5 h-3.5 text-[#970BCC] shrink-0" />
                 <span>November 14, 2026 • 7:00 PM EST</span>
               </div>
             </div>
@@ -125,10 +125,10 @@ export default function Footer({ isHidden = false, className = '' }: FooterProps
           </p>
 
           <div className="flex items-center gap-6 text-[#5A4F44] font-sans">
-            <Link to="/privacy" className="hover:text-[#F97316] transition-colors">
+            <Link to="/privacy" className="hover:text-[#970BCC] transition-colors">
               Privacy Policy
             </Link>
-            <Link to="/terms" className="hover:text-[#F97316] transition-colors">
+            <Link to="/terms" className="hover:text-[#970BCC] transition-colors">
               Terms and Condition
             </Link>
           </div>

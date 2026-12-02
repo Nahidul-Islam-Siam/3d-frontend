@@ -50,7 +50,7 @@ function CapsuleMouse() {
         {/* Animated 3D Scroll Bead */}
         <mesh ref={beadRef} position={[0, 0.28, 0]}>
           <sphereGeometry args={[0.08, 16, 16]} />
-          <meshBasicMaterial color="#F97316" transparent opacity={0.9} />
+          <meshBasicMaterial color="#970BCC" transparent opacity={0.9} />
         </mesh>
       </group>
     </Float>
@@ -76,7 +76,7 @@ export default function ScrollIndicator3D({ onClick }: ScrollIndicator3DProps) {
           gl={{ antialias: true, alpha: true }}
         >
           <ambientLight intensity={0.5} />
-          <pointLight position={[0, 2, 2]} intensity={2} color="#f97316" />
+          <pointLight position={[0, 2, 2]} intensity={2} color="#970BCC" />
           <CapsuleMouse />
         </Canvas>
       </div>

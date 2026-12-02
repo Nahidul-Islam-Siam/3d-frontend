@@ -45,7 +45,7 @@ export default function OurStoryStillWrittenSection({
               The founder, COO, and DOO each bring different experiences, gifts, and perspectives to this journey.
               <br className="hidden sm:inline" /> Together, they share a commitment to turning compassion into meaningful action.
             </p>
-            <p className="font-sans text-xs sm:text-[13.5px] text-[#F97316] font-medium mt-2">
+            <p className="font-sans text-xs sm:text-[13.5px] text-[#970BCC] font-medium mt-2">
               And the most exciting part?
             </p>
           </motion.div>

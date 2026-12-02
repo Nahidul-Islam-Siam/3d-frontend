@@ -76,7 +76,7 @@ export default function LookingBeyondSection() {
             <div className="text-center max-w-md space-y-2">
               <p
                 style={{ fontFamily: "'Playfair Display', Georgia, serif" }}
-                className="text-sm sm:text-base lg:text-[16.5px] font-normal text-[#F97316] leading-relaxed"
+                className="text-sm sm:text-base lg:text-[16.5px] font-normal text-[#970BCC] leading-relaxed"
               >
                 &ldquo;For every thousand hacking at the leaves of evil,<br />
                 there is one striking at the root.&rdquo;

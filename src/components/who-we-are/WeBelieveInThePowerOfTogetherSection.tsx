@@ -108,7 +108,7 @@ export function WeBelieveInThePowerOfTogetherSection({
               <p>
                 We don&apos;t have to think alike, look alike, or have lived the same experiences to work toward something meaningful together.
               </p>
-              <p className="pt-2 font-bold text-[#F97316] text-[14px] sm:text-[14.5px] lg:text-[15px] leading-snug">
+              <p className="pt-2 font-bold text-[#970BCC] text-[14px] sm:text-[14.5px] lg:text-[15px] leading-snug">
                 Our differences can become our strengths when our purpose brings us together.
               </p>
             </div>

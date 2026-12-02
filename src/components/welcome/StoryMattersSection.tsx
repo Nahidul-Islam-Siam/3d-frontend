@@ -33,7 +33,7 @@ const pillars: PillarCard[] = [
 
 export default function StoryMattersSection() {
   return (
-    <section className="relative w-full bg-[#FAF4E6] py-20 lg:py-28 px-6 sm:px-10 lg:px-16 overflow-hidden select-none border-b border-orange-200/60">
+    <section className="relative w-full bg-[#FAF4E6] py-20 lg:py-28 px-6 sm:px-10 lg:px-16 overflow-hidden select-none border-b border-purple-200/60">
       <div className="max-w-[1240px] mx-auto">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-14 items-center">
           
@@ -50,7 +50,7 @@ export default function StoryMattersSection() {
               className="text-4xl sm:text-5xl lg:text-[52px] font-bold tracking-tight uppercase leading-[1.08]"
             >
               <span className="text-[#18181B]">EVERY </span>
-              <span className="text-[#F97316]">STORY</span>
+              <span className="text-[#970BCC]">STORY</span>
               <br />
               <span className="text-[#18181B]">MATTERS.</span>
             </h2>
@@ -85,7 +85,7 @@ export default function StoryMattersSection() {
                 {/* Pillar Title */}
                 <h3 
                   style={{ fontFamily: "'Playfair Display', Georgia, serif" }}
-                  className="mt-5 text-xl sm:text-[22px] font-bold tracking-wider text-[#18181B] uppercase group-hover:text-[#F97316] transition-colors"
+                  className="mt-5 text-xl sm:text-[22px] font-bold tracking-wider text-[#18181B] uppercase group-hover:text-[#970BCC] transition-colors"
                 >
                   {pillar.title}
                 </h3>

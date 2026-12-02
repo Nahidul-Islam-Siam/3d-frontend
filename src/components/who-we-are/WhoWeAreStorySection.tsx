@@ -42,7 +42,7 @@ export default function WhoWeAreStorySection() {
             {/* Heading */}
             <h2 
               style={{ fontFamily: "'Playfair Display', Georgia, serif" }}
-              className="text-3xl sm:text-4xl lg:text-[46px] font-normal text-[#F97316] leading-tight tracking-tight"
+              className="text-3xl sm:text-4xl lg:text-[46px] font-normal text-[#970BCC] leading-tight tracking-tight"
             >
               Who We Are
             </h2>

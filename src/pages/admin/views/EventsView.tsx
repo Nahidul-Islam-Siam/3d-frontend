@@ -394,12 +394,12 @@ export default function EventsView({
                 width: 48,
                 height: 48,
                 borderRadius: 8,
-                backgroundColor: '#FFF7ED',
-                border: '1px solid #FED7AA',
+                backgroundColor: '#FAF5FF',
+                border: '1px solid #E9D5FF',
                 display: 'flex',
                 alignItems: 'center',
                 justifyContent: 'center',
-                color: '#EA580C',
+                color: '#7E09AB',
                 fontSize: 20,
                 flexShrink: 0,
               }}
@@ -485,7 +485,7 @@ export default function EventsView({
               percent={pct}
               size="small"
               showInfo={false}
-              strokeColor={pct >= 90 ? '#EA580C' : '#F97316'}
+              strokeColor={pct >= 90 ? '#7E09AB' : '#970BCC'}
               railColor="#F1F5F9"
             />
           </div>
@@ -785,9 +785,9 @@ export default function EventsView({
                 borderRadius: 8,
                 height: 38,
                 padding: '0 20px',
-                backgroundColor: '#F97316',
+                backgroundColor: '#970BCC',
                 fontWeight: 600,
-                boxShadow: '0 2px 8px rgba(249,115,22,0.3)',
+                boxShadow: '0 2px 8px rgba(151, 11, 204,0.3)',
               }}
             >
               {isEdit
@@ -965,8 +965,8 @@ export default function EventsView({
                         height: 180,
                         borderRadius: 12,
                         overflow: 'hidden',
-                        border: '1px solid #FED7AA',
-                        backgroundColor: '#FFF7ED',
+                        border: '1px solid #E9D5FF',
+                        backgroundColor: '#FAF5FF',
                       }}
                     >
                       <img
@@ -1029,7 +1029,7 @@ export default function EventsView({
                       }}
                     >
                       <p className="ant-upload-drag-icon" style={{ marginBottom: 6 }}>
-                        <InboxOutlined style={{ color: '#F97316', fontSize: 32 }} />
+                        <InboxOutlined style={{ color: '#970BCC', fontSize: 32 }} />
                       </p>
                       <p style={{ fontWeight: 600, color: '#0F172A', fontSize: 13, margin: '0 0 2px' }}>
                         {uploadingBanner ? 'Optimizing & uploading poster...' : 'Click to upload or drag & drop poster'}
@@ -1039,7 +1039,7 @@ export default function EventsView({
                       </p>
                       {uploadingBanner && (
                         <div style={{ marginTop: 10, paddingInline: 12 }}>
-                          <Progress percent={bannerUploadProgress} size="small" strokeColor="#F97316" />
+                          <Progress percent={bannerUploadProgress} size="small" strokeColor="#970BCC" />
                         </div>
                       )}
                     </Dragger>
@@ -1241,12 +1241,12 @@ export default function EventsView({
                 width: 44,
                 height: 44,
                 borderRadius: 12,
-                backgroundColor: '#FFF7ED',
-                border: '1px solid #FED7AA',
+                backgroundColor: '#FAF5FF',
+                border: '1px solid #E9D5FF',
                 display: 'flex',
                 alignItems: 'center',
                 justifyContent: 'center',
-                color: '#EA580C',
+                color: '#7E09AB',
                 fontSize: 22,
               }}
             >
@@ -1289,11 +1289,11 @@ export default function EventsView({
               onClick={handleStartCreate}
               style={{
                 borderRadius: 8,
-                backgroundColor: '#F97316',
+                backgroundColor: '#970BCC',
                 fontWeight: 600,
                 height: 38,
                 padding: '0 20px',
-                boxShadow: '0 2px 8px rgba(249,115,22,0.3)',
+                boxShadow: '0 2px 8px rgba(151, 11, 204,0.3)',
               }}
             >
               New Event
@@ -1396,7 +1396,7 @@ export default function EventsView({
                   : 'No events match your current filters.'
               }
             >
-              <Button type="primary" onClick={handleStartCreate} style={{ backgroundColor: '#F97316' }}>
+              <Button type="primary" onClick={handleStartCreate} style={{ backgroundColor: '#970BCC' }}>
                 Schedule New Event
               </Button>
             </Empty>
@@ -1522,7 +1522,7 @@ export default function EventsView({
                         <span style={{ fontWeight: 600 }}>{evt.rsvps_count} RSVPs</span>
                         <span style={{ color: '#94A3B8' }}>Cap: {evt.capacity}</span>
                       </div>
-                      <Progress percent={pct} strokeColor="#F97316" showInfo={false} size="small" />
+                      <Progress percent={pct} strokeColor="#970BCC" showInfo={false} size="small" />
                     </div>
 
                     <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 8 }}>
@@ -1563,7 +1563,7 @@ export default function EventsView({
                         onClick={() => handleStartEdit(evt)}
                         style={{
                           borderRadius: 8,
-                          backgroundColor: '#F97316',
+                          backgroundColor: '#970BCC',
                           fontSize: 12.5,
                         }}
                       >
@@ -1623,9 +1623,9 @@ export default function EventsView({
             <div
               style={{
                 padding: '16px 20px',
-                backgroundColor: '#FFF7ED',
+                backgroundColor: '#FAF5FF',
                 borderRadius: 12,
-                border: '1px solid #FFEDD5',
+                border: '1px solid #F3E8FF',
                 display: 'flex',
                 justifyContent: 'space-between',
                 alignItems: 'center',
@@ -1634,7 +1634,7 @@ export default function EventsView({
               }}
             >
               <div>
-                <div style={{ fontSize: 12, color: '#C2410C', fontWeight: 600 }}>SEATING OCCUPANCY</div>
+                <div style={{ fontSize: 12, color: '#660992', fontWeight: 600 }}>SEATING OCCUPANCY</div>
                 <div style={{ fontSize: 20, fontWeight: 800, color: '#0F172A', marginTop: 2 }}>
                   {selectedEvent.rsvps_count} of {selectedEvent.capacity} Seats Reserved
                 </div>
@@ -1642,7 +1642,7 @@ export default function EventsView({
               <Button
                 icon={<DownloadOutlined />}
                 disabled={eventRsvps.length === 0}
-                style={{ borderRadius: 8, backgroundColor: '#FFFFFF', borderColor: '#FED7AA', color: '#C2410C' }}
+                style={{ borderRadius: 8, backgroundColor: '#FFFFFF', borderColor: '#E9D5FF', color: '#660992' }}
                 onClick={handleExportRsvps}
               >
                 Export Guest List
@@ -1700,9 +1700,9 @@ export default function EventsView({
                         borderRadius: 9999,
                         fontSize: 11.5,
                         fontWeight: 600,
-                        backgroundColor: '#FFF7ED',
-                        color: '#C2410C',
-                        border: '1px solid #FFEDD5',
+                        backgroundColor: '#FAF5FF',
+                        color: '#660992',
+                        border: '1px solid #F3E8FF',
                       }}
                     >
                       {t} {t === 1 ? 'Seat' : 'Seats'}

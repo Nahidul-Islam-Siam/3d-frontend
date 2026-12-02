@@ -59,7 +59,7 @@ export function RoomForYourStorySection({
             <div className="space-y-1">
               <p
                 style={{ fontFamily: "'Playfair Display', Georgia, serif" }}
-                className="italic text-sm sm:text-base text-[#F97316] font-medium"
+                className="italic text-sm sm:text-base text-[#970BCC] font-medium"
               >
                 There&apos;s a Place for You Here.
               </p>

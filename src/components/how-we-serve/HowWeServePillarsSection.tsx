@@ -114,7 +114,7 @@ export function HowWeServePillarsSection({
                 to="/donate?category=supplies"
                 variant="outline"
                 size="md"
-                className="!border-[#DFCCA7] !text-[#121010] hover:!border-[#F97316] hover:!text-[#F97316] hover:!bg-[#F97316]/5"
+                className="!border-[#DFCCA7] !text-[#121010] hover:!border-[#970BCC] hover:!text-[#970BCC] hover:!bg-[#970BCC]/5"
               >
                 Donate Food
               </FigmaButton>
@@ -123,7 +123,7 @@ export function HowWeServePillarsSection({
                 to="/donate?category=meals"
                 variant="outline"
                 size="md"
-                className="!border-[#DFCCA7] !text-[#121010] hover:!border-[#F97316] hover:!text-[#F97316] hover:!bg-[#F97316]/5"
+                className="!border-[#DFCCA7] !text-[#121010] hover:!border-[#970BCC] hover:!text-[#970BCC] hover:!bg-[#970BCC]/5"
               >
                 Sponsor A Meal
               </FigmaButton>
@@ -132,7 +132,7 @@ export function HowWeServePillarsSection({
                 to="/contact?subject=partnership"
                 variant="outline"
                 size="md"
-                className="!border-[#DFCCA7] !text-[#121010] hover:!border-[#F97316] hover:!text-[#F97316] hover:!bg-[#F97316]/5"
+                className="!border-[#DFCCA7] !text-[#121010] hover:!border-[#970BCC] hover:!text-[#970BCC] hover:!bg-[#970BCC]/5"
               >
                 Partner With Us
               </FigmaButton>
@@ -280,7 +280,7 @@ export function HowWeServePillarsSection({
                 to="/movement?tab=volunteer"
                 variant="outline"
                 size="md"
-                className="!border-[#DFCCA7] !text-[#121010] hover:!border-[#F97316] hover:!text-[#F97316] hover:!bg-[#F97316]/5"
+                className="!border-[#DFCCA7] !text-[#121010] hover:!border-[#970BCC] hover:!text-[#970BCC] hover:!bg-[#970BCC]/5"
               >
                 Volunteer
               </FigmaButton>
@@ -289,7 +289,7 @@ export function HowWeServePillarsSection({
                 to="/donate?category=youth-sponsor"
                 variant="outline"
                 size="md"
-                className="!border-[#DFCCA7] !text-[#121010] hover:!border-[#F97316] hover:!text-[#F97316] hover:!bg-[#F97316]/5"
+                className="!border-[#DFCCA7] !text-[#121010] hover:!border-[#970BCC] hover:!text-[#970BCC] hover:!bg-[#970BCC]/5"
               >
                 Become A Sponsor
               </FigmaButton>
@@ -396,7 +396,7 @@ export function HowWeServePillarsSection({
                 to="/movement?tab=volunteer"
                 variant="outline"
                 size="md"
-                className="!border-[#DFCCA7] !text-[#121010] hover:!border-[#F97316] hover:!text-[#F97316] hover:!bg-[#F97316]/5"
+                className="!border-[#DFCCA7] !text-[#121010] hover:!border-[#970BCC] hover:!text-[#970BCC] hover:!bg-[#970BCC]/5"
               >
                 Volunteer
               </FigmaButton>
@@ -405,7 +405,7 @@ export function HowWeServePillarsSection({
                 to="/suicide-awareness-showdown#sponsor"
                 variant="outline"
                 size="md"
-                className="!border-[#DFCCA7] !text-[#121010] hover:!border-[#F97316] hover:!text-[#F97316] hover:!bg-[#F97316]/5"
+                className="!border-[#DFCCA7] !text-[#121010] hover:!border-[#970BCC] hover:!text-[#970BCC] hover:!bg-[#970BCC]/5"
               >
                 Sponsor
               </FigmaButton>
@@ -414,7 +414,7 @@ export function HowWeServePillarsSection({
                 to="/contact?subject=partnership"
                 variant="outline"
                 size="md"
-                className="!border-[#DFCCA7] !text-[#121010] hover:!border-[#F97316] hover:!text-[#F97316] hover:!bg-[#F97316]/5"
+                className="!border-[#DFCCA7] !text-[#121010] hover:!border-[#970BCC] hover:!text-[#970BCC] hover:!bg-[#970BCC]/5"
               >
                 Partner
               </FigmaButton>
@@ -423,7 +423,7 @@ export function HowWeServePillarsSection({
                 to="/donate"
                 variant="outline"
                 size="md"
-                className="!border-[#DFCCA7] !text-[#121010] hover:!border-[#F97316] hover:!text-[#F97316] hover:!bg-[#F97316]/5"
+                className="!border-[#DFCCA7] !text-[#121010] hover:!border-[#970BCC] hover:!text-[#970BCC] hover:!bg-[#970BCC]/5"
               >
                 Donate
               </FigmaButton>
@@ -567,7 +567,7 @@ export function HowWeServePillarsSection({
                 to="/donate?category=furnishings"
                 variant="outline"
                 size="md"
-                className="!border-[#DFCCA7] !text-[#121010] hover:!border-[#F97316] hover:!text-[#F97316] hover:!bg-[#F97316]/5"
+                className="!border-[#DFCCA7] !text-[#121010] hover:!border-[#970BCC] hover:!text-[#970BCC] hover:!bg-[#970BCC]/5"
               >
                 Donate Furnishings
               </FigmaButton>
@@ -576,7 +576,7 @@ export function HowWeServePillarsSection({
                 to="/donate?category=home-sponsor"
                 variant="outline"
                 size="md"
-                className="!border-[#DFCCA7] !text-[#121010] hover:!border-[#F97316] hover:!text-[#F97316] hover:!bg-[#F97316]/5"
+                className="!border-[#DFCCA7] !text-[#121010] hover:!border-[#970BCC] hover:!text-[#970BCC] hover:!bg-[#970BCC]/5"
               >
                 Sponsor A Home
               </FigmaButton>
@@ -682,7 +682,7 @@ export function HowWeServePillarsSection({
                 to="/contact?subject=drive"
                 variant="outline"
                 size="md"
-                className="!border-[#DFCCA7] !text-[#121010] hover:!border-[#F97316] hover:!text-[#F97316] hover:!bg-[#F97316]/5"
+                className="!border-[#DFCCA7] !text-[#121010] hover:!border-[#970BCC] hover:!text-[#970BCC] hover:!bg-[#970BCC]/5"
               >
                 Organize A Collection Drive
               </FigmaButton>
@@ -691,7 +691,7 @@ export function HowWeServePillarsSection({
                 to="/movement?tab=volunteer"
                 variant="outline"
                 size="md"
-                className="!border-[#DFCCA7] !text-[#121010] hover:!border-[#F97316] hover:!text-[#F97316] hover:!bg-[#F97316]/5"
+                className="!border-[#DFCCA7] !text-[#121010] hover:!border-[#970BCC] hover:!text-[#970BCC] hover:!bg-[#970BCC]/5"
               >
                 Volunteer
               </FigmaButton>
@@ -835,7 +835,7 @@ export function HowWeServePillarsSection({
                 to="/contact?subject=group-volunteer"
                 variant="outline"
                 size="md"
-                className="!border-[#DFCCA7] !text-[#121010] hover:!border-[#F97316] hover:!text-[#F97316] hover:!bg-[#F97316]/5"
+                className="!border-[#DFCCA7] !text-[#121010] hover:!border-[#970BCC] hover:!text-[#970BCC] hover:!bg-[#970BCC]/5"
               >
                 Bring Your Group
               </FigmaButton>
@@ -844,7 +844,7 @@ export function HowWeServePillarsSection({
                 to="/contact?subject=talents"
                 variant="outline"
                 size="md"
-                className="!border-[#DFCCA7] !text-[#121010] hover:!border-[#F97316] hover:!text-[#F97316] hover:!bg-[#F97316]/5"
+                className="!border-[#DFCCA7] !text-[#121010] hover:!border-[#970BCC] hover:!text-[#970BCC] hover:!bg-[#970BCC]/5"
               >
                 Share Your Talents
               </FigmaButton>
@@ -959,7 +959,7 @@ export function HowWeServePillarsSection({
                 to="/contact?subject=partner"
                 variant="outline"
                 size="md"
-                className="!border-[#DFCCA7] !text-[#121010] hover:!border-[#F97316] hover:!text-[#F97316] hover:!bg-[#F97316]/5"
+                className="!border-[#DFCCA7] !text-[#121010] hover:!border-[#970BCC] hover:!text-[#970BCC] hover:!bg-[#970BCC]/5"
               >
                 Partner
               </FigmaButton>
@@ -968,7 +968,7 @@ export function HowWeServePillarsSection({
                 to="/donate"
                 variant="outline"
                 size="md"
-                className="!border-[#DFCCA7] !text-[#121010] hover:!border-[#F97316] hover:!text-[#F97316] hover:!bg-[#F97316]/5"
+                className="!border-[#DFCCA7] !text-[#121010] hover:!border-[#970BCC] hover:!text-[#970BCC] hover:!bg-[#970BCC]/5"
               >
                 Sponsor
               </FigmaButton>
@@ -977,7 +977,7 @@ export function HowWeServePillarsSection({
                 to="/donate"
                 variant="outline"
                 size="md"
-                className="!border-[#DFCCA7] !text-[#121010] hover:!border-[#F97316] hover:!text-[#F97316] hover:!bg-[#F97316]/5"
+                className="!border-[#DFCCA7] !text-[#121010] hover:!border-[#970BCC] hover:!text-[#970BCC] hover:!bg-[#970BCC]/5"
               >
                 Donate
               </FigmaButton>
@@ -986,7 +986,7 @@ export function HowWeServePillarsSection({
                 to="/movement"
                 variant="outline"
                 size="md"
-                className="!border-[#DFCCA7] !text-[#121010] hover:!border-[#F97316] hover:!text-[#F97316] hover:!bg-[#F97316]/5"
+                className="!border-[#DFCCA7] !text-[#121010] hover:!border-[#970BCC] hover:!text-[#970BCC] hover:!bg-[#970BCC]/5"
               >
                 Connect With LAB
               </FigmaButton>

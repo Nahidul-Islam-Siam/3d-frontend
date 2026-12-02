@@ -180,7 +180,7 @@ export default function SideNav({ isOpen, handleClose }: SideNavProps) {
               <Link 
                 to="/donate" 
                 onClick={handleClose}
-                className="w-full flex items-center justify-center gap-2.5 py-3 px-5 rounded-full bg-[#F97316] hover:bg-[#ea580c] active:scale-[0.99] text-white text-[14px] font-serif font-bold tracking-wider shadow-[0_4px_16px_rgba(249,115,22,0.25)] transition-all"
+                className="w-full flex items-center justify-center gap-2.5 py-3 px-5 rounded-full bg-[#970BCC] hover:bg-[#7E09AB] active:scale-[0.99] text-white text-[14px] font-serif font-bold tracking-wider shadow-[0_4px_16px_rgba(151, 11, 204,0.25)] transition-all"
               >
                 <span>Give Hope / Donate</span>
                 <img src={btnArrow} alt="" className="h-3.5 w-auto object-contain" />

@@ -100,7 +100,7 @@ export default function OneMovementSection({
             background: useTransform(
               [mouseScreenX, mouseScreenY],
               ([x, y]) =>
-                `radial-gradient(circle 560px at ${x}% ${y}%, rgba(249,115,22,0.34) 0%, rgba(255,180,120,0.12) 35%, transparent 75%)`
+                `radial-gradient(circle 560px at ${x}% ${y}%, rgba(151, 11, 204,0.34) 0%, rgba(255,180,120,0.12) 35%, transparent 75%)`
             ),
           }}
           aria-hidden="true"
@@ -126,7 +126,7 @@ export default function OneMovementSection({
             <span className="block text-white transition-transform duration-300 hover:scale-[1.01]">
               WE ARE MANY PEOPLE.
             </span>
-            <span className="block text-[#F97316] mt-2.5 sm:mt-3.5 drop-shadow-[0_0_35px_rgba(249,115,22,0.45)]">
+            <span className="block text-[#970BCC] mt-2.5 sm:mt-3.5 drop-shadow-[0_0_35px_rgba(151, 11, 204,0.45)]">
               ONE MOVEMENT.
             </span>
           </motion.h2>

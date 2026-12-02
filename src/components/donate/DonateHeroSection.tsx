@@ -79,7 +79,7 @@ export default function DonateHeroSection({
             <button
               type="button"
               onClick={onDonateClick}
-              className="group inline-flex items-center gap-3 pl-6 pr-3.5 py-2.5 rounded-full bg-[#F97316] hover:bg-[#ea580c] text-white hover:scale-[1.02] active:scale-[0.98] transition-all duration-300 cursor-pointer"
+              className="group inline-flex items-center gap-3 pl-6 pr-3.5 py-2.5 rounded-full bg-[#970BCC] hover:bg-[#7E09AB] text-white hover:scale-[1.02] active:scale-[0.98] transition-all duration-300 cursor-pointer"
             >
               <span className="font-serif font-bold text-[13px] sm:text-[14px] uppercase tracking-wider text-white leading-none">
                 DONATE NOW
@@ -99,8 +99,8 @@ export default function DonateHeroSection({
       // ─── PREVIOUS CODE WITH 3D COIN CANVAS (COMMENTED OUT) ───
       // <div className="relative z-10 w-full max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center my-auto">
       //   <motion.div className="lg:col-span-5 space-y-6 sm:space-y-8">
-      //     <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-orange-500/10 border border-orange-500/20 text-[#F97316] text-[11px] uppercase tracking-widest font-sans font-semibold">
-      //       <Sparkles className="w-3.5 h-3.5 text-[#F97316]" />
+      //     <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-purple-500/10 border border-purple-500/20 text-[#970BCC] text-[11px] uppercase tracking-widest font-sans font-semibold">
+      //       <Sparkles className="w-3.5 h-3.5 text-[#970BCC]" />
       //       <span>Minted For Human Dignity</span>
       //     </div>
       //     <h1 style={{ fontFamily: "'Playfair Display', Georgia, serif" }} className="text-5xl sm:text-6xl lg:text-7xl xl:text-[80px] font-bold text-white tracking-tight leading-[1.04]">

@@ -93,12 +93,12 @@ function ScrollCueButton({
       id={id}
       type="button"
       onClick={onClick}
-      className="mt-5 sm:mt-7 inline-flex items-center gap-2.5 min-h-[36px] px-3 py-1.5 rounded-full cursor-pointer select-none group text-stone-200 hover:text-white transition-colors focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#FDBA74]"
+      className="mt-5 sm:mt-7 inline-flex items-center gap-2.5 min-h-[36px] px-3 py-1.5 rounded-full cursor-pointer select-none group text-stone-200 hover:text-white transition-colors focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#D8B4FE]"
     >
-      <span className="w-5 h-5 rounded-full border border-white/50 group-hover:border-[#FDBA74] flex items-center justify-center shrink-0 transition-colors bg-white/5 backdrop-blur-sm group-hover:scale-110 duration-200">
+      <span className="w-5 h-5 rounded-full border border-white/50 group-hover:border-[#D8B4FE] flex items-center justify-center shrink-0 transition-colors bg-white/5 backdrop-blur-sm group-hover:scale-110 duration-200">
         <Plus
           aria-hidden="true"
-          className="w-3 h-3 text-white group-hover:text-[#FDBA74] transition-transform duration-300 group-hover:rotate-90"
+          className="w-3 h-3 text-white group-hover:text-[#D8B4FE] transition-transform duration-300 group-hover:rotate-90"
         />
       </span>
       <span
@@ -140,7 +140,7 @@ function LeaderSpotlightSlide({
       {/* Left Column: Leader Identity, Motto & Quote */}
       <div className="text-left">
         <div id={isDesktopMotion ? `leader-title-${idx}` : undefined}>
-          <p className="text-xs font-mono uppercase tracking-[0.2em] text-[#FDBA74]">
+          <p className="text-xs font-mono uppercase tracking-[0.2em] text-[#D8B4FE]">
             {leader.indexLabel} / {leader.role}
           </p>
           <h3
@@ -168,7 +168,7 @@ function LeaderSpotlightSlide({
                 <p key={lineIdx}>{line}</p>
               ))}
             </blockquote>
-            <figcaption className="mt-1.5 text-xs font-sans text-[#FDBA74]">
+            <figcaption className="mt-1.5 text-xs font-sans text-[#D8B4FE]">
               {leader.quoteAttribution}
             </figcaption>
           </figure>
@@ -421,7 +421,7 @@ export default function LeadershipSpotlightSection({
       if (isHovering && glare) {
         const glareX = ((e.clientX - rect.left) / rect.width) * 100;
         const glareY = ((e.clientY - rect.top) / rect.height) * 100;
-        glare.style.background = `radial-gradient(circle at ${glareX}% ${glareY}%, rgba(255,255,255,0.28) 0%, rgba(249,115,22,0.18) 40%, transparent 75%)`;
+        glare.style.background = `radial-gradient(circle at ${glareX}% ${glareY}%, rgba(255,255,255,0.28) 0%, rgba(151, 11, 204,0.18) 40%, transparent 75%)`;
       }
     };
 
@@ -429,7 +429,7 @@ export default function LeadershipSpotlightSection({
       isHovering = true;
       if (glare) gsap.to(glare, { opacity: 1, duration: 0.35 });
       gsap.to(card, {
-        boxShadow: '0 38px 95px rgba(249, 115, 22, 0.32), 0 25px 65px rgba(0,0,0,0.95)',
+        boxShadow: '0 38px 95px rgba(151, 11, 204, 0.32), 0 25px 65px rgba(0,0,0,0.95)',
         duration: 0.35,
         ease: 'power2.out',
       });
@@ -553,7 +553,7 @@ export default function LeadershipSpotlightSection({
           className="absolute bottom-0 inset-x-0 h-64 sm:h-80 lg:h-[420px] pointer-events-none z-0"
           style={{
             background:
-              'radial-gradient(ellipse 95% 70% at 50% 100%, rgba(234, 88, 12, 0.4) 0%, rgba(74, 29, 11, 0.2) 50%, transparent 80%)',
+              'radial-gradient(ellipse 95% 70% at 50% 100%, rgba(126, 9, 171, 0.4) 0%, rgba(74, 29, 11, 0.2) 50%, transparent 80%)',
           }}
           aria-hidden="true"
         />
@@ -561,7 +561,7 @@ export default function LeadershipSpotlightSection({
         {/* Top Pre-heading & Direct Leadership Switcher */}
         <div className="max-w-[1520px] w-full mx-auto flex flex-col md:flex-row md:items-start md:justify-between gap-4 relative z-20 pt-1">
           <div className="text-left">
-            <p className="text-xs font-mono uppercase tracking-[0.22em] text-[#FDBA74]">
+            <p className="text-xs font-mono uppercase tracking-[0.22em] text-[#D8B4FE]">
               {meetUsLeadership.eyebrow}
             </p>
             <p className="mt-1 text-sm sm:text-base lg:text-[17px] text-stone-200 font-sans tracking-wide leading-snug">
@@ -574,9 +574,9 @@ export default function LeadershipSpotlightSection({
               type="button"
               onClick={() => jumpToAct(-1)}
               aria-current={isDesktopMotion && activeLeaderIndex === -1 ? 'step' : undefined}
-              className={`min-h-[32px] px-3 py-1 text-[11px] font-mono uppercase tracking-[0.16em] border transition-colors cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#FDBA74] ${
+              className={`min-h-[32px] px-3 py-1 text-[11px] font-mono uppercase tracking-[0.16em] border transition-colors cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#D8B4FE] ${
                 isDesktopMotion && activeLeaderIndex === -1
-                  ? 'border-[#FDBA74] text-[#FDBA74] bg-white/10'
+                  ? 'border-[#D8B4FE] text-[#D8B4FE] bg-white/10'
                   : 'border-white/25 text-stone-200 hover:border-white/60 hover:text-white bg-black/30'
               }`}
             >
@@ -590,9 +590,9 @@ export default function LeadershipSpotlightSection({
                   type="button"
                   onClick={() => jumpToAct(idx)}
                   aria-current={isActive ? 'step' : undefined}
-                  className={`min-h-[32px] px-3 py-1 text-[11px] font-mono uppercase tracking-[0.16em] border transition-colors cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#FDBA74] ${
+                  className={`min-h-[32px] px-3 py-1 text-[11px] font-mono uppercase tracking-[0.16em] border transition-colors cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#D8B4FE] ${
                     isActive
-                      ? 'border-[#FDBA74] text-[#FDBA74] bg-white/10'
+                      ? 'border-[#D8B4FE] text-[#D8B4FE] bg-white/10'
                       : 'border-white/25 text-stone-200 hover:border-white/60 hover:text-white bg-black/30'
                   }`}
                 >

@@ -109,7 +109,7 @@ export default function StaircaseProgressionSection() {
             tl.to(
               num,
               {
-                color: '#F97316',
+                color: '#970BCC',
                 duration: stepDuration,
                 ease: 'power2.out',
               },
@@ -147,7 +147,7 @@ export default function StaircaseProgressionSection() {
               line,
               {
                 width: 36,
-                backgroundColor: '#F97316',
+                backgroundColor: '#970BCC',
                 duration: stepDuration,
                 ease: 'power2.out',
               },
@@ -231,7 +231,7 @@ export default function StaircaseProgressionSection() {
         <div 
           className="absolute top-1/4 left-10 w-[750px] h-[750px] rounded-full pointer-events-none"
           style={{
-            background: 'radial-gradient(circle, rgba(249, 115, 22, 0.1) 0%, transparent 65%)',
+            background: 'radial-gradient(circle, rgba(151, 11, 204, 0.1) 0%, transparent 65%)',
             filter: 'blur(100px)',
           }}
           aria-hidden="true"
@@ -322,9 +322,9 @@ export default function StaircaseProgressionSection() {
                   ref={(el) => {
                     stepCardRefs.current[idx] = el;
                   }}
-                  className="pl-4 border-l-2 border-[#F97316]/60 space-y-1.5"
+                  className="pl-4 border-l-2 border-[#970BCC]/60 space-y-1.5"
                 >
-                  <span className="text-xs font-serif font-bold text-[#F97316] tracking-widest">
+                  <span className="text-xs font-serif font-bold text-[#970BCC] tracking-widest">
                     {step.number}
                   </span>
                   <h3
@@ -347,7 +347,7 @@ export default function StaircaseProgressionSection() {
             className="w-full text-center pb-2"
           >
             <span 
-              className="text-[#F97316] text-sm sm:text-base font-sans font-medium tracking-wide"
+              className="text-[#970BCC] text-sm sm:text-base font-sans font-medium tracking-wide"
             >
               Strong foundations are built.
             </span>

@@ -25,7 +25,7 @@ export default function ServeBesideUsPage() {
         description="Sometimes purpose begins with saying yes. Discover how volunteers from every walk of life serve together to bring hope, dignity, and compassion to our community." 
       />
 
-      <div className="w-full bg-[#FAF4E6] text-[#2C261E] selection:bg-[#F97316] selection:text-white overflow-x-hidden">
+      <div className="w-full bg-[#FAF4E6] text-[#2C261E] selection:bg-[#970BCC] selection:text-white overflow-x-hidden">
         {/* ─── 1. VIDEO HERO CINEMA CARD (Figma Frame 1) ─── */}
         <HowWeServeHero 
           id="serve-beside-us-hero"

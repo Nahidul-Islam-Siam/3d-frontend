@@ -58,7 +58,7 @@ export default function YourStoryHeroSection({
 
           <Link
             to="/movement"
-            className="inline-flex items-center gap-2.5 px-6 sm:px-7 py-3 rounded-full bg-[#F97316] hover:bg-[#EA580C] text-white text-xs sm:text-[13px] font-medium tracking-wide shadow-[0_4px_20px_rgba(249,115,22,0.3)] transition-all duration-200 hover:scale-105 active:scale-95"
+            className="inline-flex items-center gap-2.5 px-6 sm:px-7 py-3 rounded-full bg-[#970BCC] hover:bg-[#7E09AB] text-white text-xs sm:text-[13px] font-medium tracking-wide shadow-[0_4px_20px_rgba(151, 11, 204,0.3)] transition-all duration-200 hover:scale-105 active:scale-95"
           >
             <span>Join the Movement</span>
             <ArrowRight className="w-3.5 h-3.5" />

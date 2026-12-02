@@ -37,7 +37,7 @@ export default function CosmicClimaxSection() {
         <div 
           className="absolute bottom-0 left-0 right-0 h-[380px] pointer-events-none"
           style={{
-            background: 'radial-gradient(ellipse 90% 55% at 50% 100%, rgba(249, 115, 22, 0.32) 0%, rgba(217, 119, 6, 0.12) 45%, transparent 80%)',
+            background: 'radial-gradient(ellipse 90% 55% at 50% 100%, rgba(151, 11, 204, 0.32) 0%, rgba(217, 119, 6, 0.12) 45%, transparent 80%)',
           }}
         />
       </div>
@@ -67,7 +67,7 @@ export default function CosmicClimaxSection() {
           viewport={{ once: true }}
           transition={{ duration: 0.95, ease: [0.16, 1, 0.3, 1] }}
           style={{ fontFamily: "'Playfair Display', Georgia, serif" }}
-          className="text-4xl sm:text-5xl md:text-6xl lg:text-[56px] font-bold tracking-tight text-[#F97316] uppercase leading-none select-none drop-shadow-[0_8px_30px_rgba(249,115,22,0.4)]"
+          className="text-4xl sm:text-5xl md:text-6xl lg:text-[56px] font-bold tracking-tight text-[#970BCC] uppercase leading-none select-none drop-shadow-[0_8px_30px_rgba(151, 11, 204,0.4)]"
         >
           YOU MATTER.
         </motion.h2>

@@ -26,7 +26,7 @@ export default function StrongFoundationsPage() {
         description="Our children and young adults are the future of our families, our communities, and our world. Discover how we partner with LEADS to build strong foundations for middle and high school students." 
       />
 
-      <div className="w-full bg-[#FAF4E6] text-[#2C261E] selection:bg-[#F97316] selection:text-white">
+      <div className="w-full bg-[#FAF4E6] text-[#2C261E] selection:bg-[#970BCC] selection:text-white">
         
         {/* ─── 1. Cinematic Hero Video / Image Cinema Card ─── */}
         <HowWeServeHero 

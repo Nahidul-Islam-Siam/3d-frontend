@@ -399,7 +399,7 @@ export default function AdminDashboard() {
           {pendingVolunteersCount > 0 && (
             <Badge
               count={pendingVolunteersCount}
-              style={{ backgroundColor: '#F97316', boxShadow: 'none' }}
+              style={{ backgroundColor: '#970BCC', boxShadow: 'none' }}
             />
           )}
         </span>
@@ -639,7 +639,7 @@ export default function AdminDashboard() {
                   ? '#F59E0B'
                   : item.isRead
                     ? '#94A3B8'
-                    : '#F97316';
+                    : '#970BCC';
             return (
               <button
                 key={item.id}
@@ -701,7 +701,7 @@ export default function AdminDashboard() {
       theme={{
         algorithm: theme.defaultAlgorithm,
         token: {
-          colorPrimary: '#F97316',
+          colorPrimary: '#970BCC',
           colorSuccess: '#10B981',
           colorWarning: '#F59E0B',
           colorError: '#EF4444',
@@ -720,35 +720,35 @@ export default function AdminDashboard() {
           Menu: {
             darkItemBg: 'transparent',
             darkSubMenuItemBg: 'transparent',
-            darkItemSelectedBg: 'rgba(249, 115, 22, 0.2)',
-            darkItemSelectedColor: '#F97316',
+            darkItemSelectedBg: 'rgba(151, 11, 204, 0.2)',
+            darkItemSelectedColor: '#970BCC',
             darkItemHoverBg: 'rgba(255, 255, 255, 0.05)',
             darkItemColor: '#94A3B8',
             itemBorderRadius: 8,
             itemMarginBlock: 4,
           },
           Button: {
-            colorPrimary: '#F97316',
-            colorPrimaryHover: '#EA580C',
-            colorPrimaryActive: '#C2410C',
+            colorPrimary: '#970BCC',
+            colorPrimaryHover: '#7E09AB',
+            colorPrimaryActive: '#660992',
             borderRadius: 8,
             controlHeight: 38,
             controlHeightSM: 32,
             fontWeight: 600,
-            primaryShadow: '0 2px 8px rgba(249, 115, 22, 0.25)',
+            primaryShadow: '0 2px 8px rgba(151, 11, 204, 0.25)',
             defaultBorderColor: '#CBD5E1',
             defaultColor: '#1E293B',
             defaultBg: '#FFFFFF',
             defaultHoverBg: '#F8FAFC',
-            defaultHoverBorderColor: '#F97316',
-            defaultHoverColor: '#F97316',
+            defaultHoverBorderColor: '#970BCC',
+            defaultHoverColor: '#970BCC',
             dangerColor: '#EF4444',
           },
           Radio: {
-            colorPrimary: '#F97316',
-            buttonSolidCheckedBg: '#F97316',
-            buttonSolidCheckedHoverBg: '#EA580C',
-            buttonSolidCheckedActiveBg: '#C2410C',
+            colorPrimary: '#970BCC',
+            buttonSolidCheckedBg: '#970BCC',
+            buttonSolidCheckedHoverBg: '#7E09AB',
+            buttonSolidCheckedActiveBg: '#660992',
             buttonSolidCheckedColor: '#FFFFFF',
             borderRadius: 8,
           },
@@ -768,9 +768,9 @@ export default function AdminDashboard() {
             fontSize: 13,
           },
           Pagination: {
-            colorPrimary: '#F97316',
-            colorPrimaryHover: '#EA580C',
-            itemActiveBg: '#F97316',
+            colorPrimary: '#970BCC',
+            colorPrimaryHover: '#7E09AB',
+            itemActiveBg: '#970BCC',
             borderRadius: 8,
             colorText: '#64748B',
             fontSize: 13,
@@ -974,7 +974,7 @@ export default function AdminDashboard() {
                 >
                   <Avatar
                     src={user?.avatar || undefined}
-                    style={{ backgroundColor: '#EA580C', fontWeight: 600 }}
+                    style={{ backgroundColor: '#7E09AB', fontWeight: 600 }}
                     size={34}
                   >
                     {(user?.name || 'Admin')

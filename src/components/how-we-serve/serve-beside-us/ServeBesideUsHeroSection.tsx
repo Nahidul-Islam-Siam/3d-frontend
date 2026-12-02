@@ -186,7 +186,7 @@ export default function ServeBesideUsHeroSection({ onScrollClick }: ServeBesideU
         <div 
           className="absolute inset-0 w-full h-full pointer-events-none"
           style={{
-            background: 'radial-gradient(ellipse at 40% 50%, rgba(249,115,22,0.12) 0%, rgba(234,88,12,0.04) 45%, transparent 75%)',
+            background: 'radial-gradient(ellipse at 40% 50%, rgba(151, 11, 204,0.12) 0%, rgba(126, 9, 171,0.04) 45%, transparent 75%)',
           }}
         />
 
@@ -236,11 +236,11 @@ export default function ServeBesideUsHeroSection({ onScrollClick }: ServeBesideU
               {fourPills.map((pill) => (
                 <div
                   key={pill.id}
-                  className="px-6 py-3 rounded-full bg-[#F4EBD9] border border-[#DBCAB0] shadow-sm flex items-center justify-center text-center transition-all duration-300 hover:border-[#F97316] hover:bg-[#FAF4E6] hover:scale-105"
+                  className="px-6 py-3 rounded-full bg-[#F4EBD9] border border-[#DBCAB0] shadow-sm flex items-center justify-center text-center transition-all duration-300 hover:border-[#970BCC] hover:bg-[#FAF4E6] hover:scale-105"
                 >
                   <span 
                     style={{ fontFamily: "'Playfair Display', Georgia, serif" }}
-                    className="text-[#F97316] text-sm sm:text-[15px] font-semibold tracking-wide"
+                    className="text-[#970BCC] text-sm sm:text-[15px] font-semibold tracking-wide"
                   >
                     {pill.label}
                   </span>

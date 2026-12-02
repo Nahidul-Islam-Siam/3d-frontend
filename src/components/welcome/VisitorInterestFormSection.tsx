@@ -147,7 +147,7 @@ export function VisitorInterestFormSection({
               animate={{ opacity: 1, scale: 1 }}
               className="bg-[#241334]/80 border border-purple-400/30 text-white rounded-[16px] p-8 sm:p-12 text-center max-w-xl mx-auto shadow-sm"
             >
-              <div className="w-12 h-12 rounded-full bg-[#F97316]/20 text-[#F97316] flex items-center justify-center mx-auto mb-4">
+              <div className="w-12 h-12 rounded-full bg-[#970BCC]/20 text-[#970BCC] flex items-center justify-center mx-auto mb-4">
                 <Check className="w-6 h-6" />
               </div>
               <h3
@@ -172,7 +172,7 @@ export function VisitorInterestFormSection({
                   setMessage("");
                   setAgreed(false);
                 }}
-                className="text-xs font-semibold text-[#F97316] underline hover:text-[#EA580C]"
+                className="text-xs font-semibold text-[#970BCC] underline hover:text-[#7E09AB]"
               >
                 Submit another inquiry
               </button>
@@ -204,8 +204,8 @@ export function VisitorInterestFormSection({
                         <div
                           className={`w-4 h-4 mt-0.5 rounded-[3px] border transition-colors flex items-center justify-center shrink-0 ${
                             isChecked
-                              ? "bg-[#F97316] border-[#F97316] text-white"
-                              : "bg-[#241334]/80 border-purple-400/30 group-hover:border-[#F97316]"
+                              ? "bg-[#970BCC] border-[#970BCC] text-white"
+                              : "bg-[#241334]/80 border-purple-400/30 group-hover:border-[#970BCC]"
                           }`}
                         >
                           {isChecked && (
@@ -234,7 +234,7 @@ export function VisitorInterestFormSection({
                       value={fullName}
                       onChange={(e) => setFullName(e.target.value)}
                       required
-                      className="w-full bg-[#241334]/80 border border-purple-400/20 text-white placeholder-stone-400 rounded-[8px] px-3.5 py-2 sm:py-2.5 text-xs sm:text-[13px] focus:border-[#F97316] focus:outline-none transition-colors"
+                      className="w-full bg-[#241334]/80 border border-purple-400/20 text-white placeholder-stone-400 rounded-[8px] px-3.5 py-2 sm:py-2.5 text-xs sm:text-[13px] focus:border-[#970BCC] focus:outline-none transition-colors"
                     />
                   </div>
 
@@ -246,7 +246,7 @@ export function VisitorInterestFormSection({
                       type="email"
                       value={email}
                       onChange={(e) => setEmail(e.target.value)}
-                      className="w-full bg-[#241334]/80 border border-purple-400/20 text-white placeholder-stone-400 rounded-[8px] px-3.5 py-2 sm:py-2.5 text-xs sm:text-[13px] focus:border-[#F97316] focus:outline-none transition-colors"
+                      className="w-full bg-[#241334]/80 border border-purple-400/20 text-white placeholder-stone-400 rounded-[8px] px-3.5 py-2 sm:py-2.5 text-xs sm:text-[13px] focus:border-[#970BCC] focus:outline-none transition-colors"
                     />
                   </div>
                 </div>
@@ -261,7 +261,7 @@ export function VisitorInterestFormSection({
                       type="tel"
                       value={phone}
                       onChange={(e) => setPhone(e.target.value)}
-                      className="w-full bg-[#241334]/80 border border-purple-400/20 text-white placeholder-stone-400 rounded-[8px] px-3.5 py-2 sm:py-2.5 text-xs sm:text-[13px] focus:border-[#F97316] focus:outline-none transition-colors"
+                      className="w-full bg-[#241334]/80 border border-purple-400/20 text-white placeholder-stone-400 rounded-[8px] px-3.5 py-2 sm:py-2.5 text-xs sm:text-[13px] focus:border-[#970BCC] focus:outline-none transition-colors"
                     />
                   </div>
 
@@ -273,7 +273,7 @@ export function VisitorInterestFormSection({
                       type="text"
                       value={organization}
                       onChange={(e) => setOrganization(e.target.value)}
-                      className="w-full bg-[#241334]/80 border border-purple-400/20 text-white placeholder-stone-400 rounded-[8px] px-3.5 py-2 sm:py-2.5 text-xs sm:text-[13px] focus:border-[#F97316] focus:outline-none transition-colors"
+                      className="w-full bg-[#241334]/80 border border-purple-400/20 text-white placeholder-stone-400 rounded-[8px] px-3.5 py-2 sm:py-2.5 text-xs sm:text-[13px] focus:border-[#970BCC] focus:outline-none transition-colors"
                     />
                   </div>
                 </div>
@@ -287,7 +287,7 @@ export function VisitorInterestFormSection({
                     rows={4}
                     value={message}
                     onChange={(e) => setMessage(e.target.value)}
-                    className="w-full bg-[#241334]/80 border border-purple-400/20 text-white placeholder-stone-400 rounded-[8px] px-3.5 py-2.5 text-xs sm:text-[13px] focus:border-[#F97316] focus:outline-none transition-colors resize-y"
+                    className="w-full bg-[#241334]/80 border border-purple-400/20 text-white placeholder-stone-400 rounded-[8px] px-3.5 py-2.5 text-xs sm:text-[13px] focus:border-[#970BCC] focus:outline-none transition-colors resize-y"
                   />
                 </div>
 
@@ -299,8 +299,8 @@ export function VisitorInterestFormSection({
                   <div
                     className={`w-4 h-4 mt-0.5 rounded-[3px] border transition-colors flex items-center justify-center shrink-0 ${
                       agreed
-                        ? "bg-[#F97316] border-[#F97316] text-white"
-                        : "bg-[#241334]/80 border-purple-400/30 hover:border-[#F97316]"
+                        ? "bg-[#970BCC] border-[#970BCC] text-white"
+                        : "bg-[#241334]/80 border-purple-400/30 hover:border-[#970BCC]"
                     }`}
                   >
                     {agreed && (
@@ -329,8 +329,8 @@ export function VisitorInterestFormSection({
                           <div
                             className={`w-4 h-4 rounded-[3px] border transition-colors flex items-center justify-center shrink-0 ${
                               isChecked
-                                ? "bg-[#F97316] border-[#F97316] text-white"
-                                : "bg-[#241334]/80 border-purple-400/30 hover:border-[#F97316]"
+                                ? "bg-[#970BCC] border-[#970BCC] text-white"
+                                : "bg-[#241334]/80 border-purple-400/30 hover:border-[#970BCC]"
                             }`}
                           >
                             {isChecked && (

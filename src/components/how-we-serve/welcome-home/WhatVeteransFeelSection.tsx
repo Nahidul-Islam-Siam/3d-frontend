@@ -123,10 +123,10 @@ export default function WhatVeteransFeelSection({
                   whileInView={{ opacity: 1, y: 0 }}
                   viewport={{ once: true, margin: '-40px' }}
                   transition={{ duration: 0.7, delay: index * 0.1, ease: [0.16, 1, 0.3, 1] }}
-                  className="bg-[#FFF3D9] rounded-[24px] p-6 sm:p-7 border border-[#F97316] shadow-[0_4px_20px_rgba(249,115,22,0.06)] hover:shadow-[0_10px_30px_rgba(249,115,22,0.14)] transition-all duration-300 flex flex-col justify-between"
+                  className="bg-[#FFF3D9] rounded-[24px] p-6 sm:p-7 border border-[#970BCC] shadow-[0_4px_20px_rgba(151, 11, 204,0.06)] hover:shadow-[0_10px_30px_rgba(151, 11, 204,0.14)] transition-all duration-300 flex flex-col justify-between"
                 >
                   <div>
-                    <div className="w-10 h-10 flex items-center justify-center text-[#F97316] mb-4">
+                    <div className="w-10 h-10 flex items-center justify-center text-[#970BCC] mb-4">
                       {card.icon}
                     </div>
                     <h3 className="text-[#E06D1A] font-bold text-xs sm:text-[13px] tracking-wider uppercase mb-2 font-sans">
@@ -151,10 +151,10 @@ export default function WhatVeteransFeelSection({
                   whileInView={{ opacity: 1, y: 0 }}
                   viewport={{ once: true, margin: '-40px' }}
                   transition={{ duration: 0.7, delay: 0.3 + index * 0.1, ease: [0.16, 1, 0.3, 1] }}
-                  className="bg-[#FFF3D9] rounded-[24px] p-6 sm:p-7 border border-[#F97316] shadow-[0_4px_20px_rgba(249,115,22,0.06)] hover:shadow-[0_10px_30px_rgba(249,115,22,0.14)] transition-all duration-300 flex flex-col justify-between"
+                  className="bg-[#FFF3D9] rounded-[24px] p-6 sm:p-7 border border-[#970BCC] shadow-[0_4px_20px_rgba(151, 11, 204,0.06)] hover:shadow-[0_10px_30px_rgba(151, 11, 204,0.14)] transition-all duration-300 flex flex-col justify-between"
                 >
                   <div>
-                    <div className="w-10 h-10 flex items-center justify-center text-[#F97316] mb-4">
+                    <div className="w-10 h-10 flex items-center justify-center text-[#970BCC] mb-4">
                       {card.icon}
                     </div>
                     <h3 className="text-[#E06D1A] font-bold text-xs sm:text-[13px] tracking-wider uppercase mb-2 font-sans">

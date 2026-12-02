@@ -76,7 +76,7 @@ export default function StepInsideWelcomeSection({
             initial={{ opacity: 0, y: 16 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6, delay: 0.24, ease: [0.16, 1, 0.3, 1] }}
-            className="font-sans text-xs sm:text-[13.5px] lg:text-[14px] text-[#F97316] font-medium mt-5 sm:mt-6 mb-7 sm:mb-8 text-center"
+            className="font-sans text-xs sm:text-[13.5px] lg:text-[14px] text-[#970BCC] font-medium mt-5 sm:mt-6 mb-7 sm:mb-8 text-center"
           >
             People Matter. It&apos;s That Simple.
           </motion.p>

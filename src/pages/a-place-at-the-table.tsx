@@ -22,7 +22,7 @@ export default function APlaceAtTheTablePage() {
         description="Sometimes hope begins with a meal. Sharing meals, listening, and restoring human dignity one conversation at a time." 
       />
 
-      <div className="w-full bg-[#FAF4E6] text-[#2C261E] selection:bg-[#F97316] selection:text-white">
+      <div className="w-full bg-[#FAF4E6] text-[#2C261E] selection:bg-[#970BCC] selection:text-white">
         {/* ─── 1. Cinematic Dining Hero Video ─── */}
         <HowWeServeHero videoSrc={tableHeroVideo} />
 

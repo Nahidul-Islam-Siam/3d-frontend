@@ -211,11 +211,11 @@ export default function Navbar() {
                     className={`group/nav relative py-1.5 flex items-center gap-1.5 whitespace-nowrap transition-colors font-normal text-[16px] leading-[24px] ${
                       isDarkTheme
                         ? isActive
-                          ? 'text-[#F97316] font-medium'
+                          ? 'text-[#970BCC] font-medium'
                           : 'text-white/80 hover:text-white'
                         : isActive 
-                          ? 'text-[#ea580c] font-medium' 
-                          : 'text-[#746343] hover:text-[#ea580c]'
+                          ? 'text-[#7E09AB] font-medium' 
+                          : 'text-[#746343] hover:text-[#7E09AB]'
                     }`}
                   >
                     <span className="whitespace-nowrap">{item.label}</span>
@@ -225,15 +225,15 @@ export default function Navbar() {
                           isDropdownOpen ? 'rotate-180' : 'rotate-0'
                         } ${
                           isDarkTheme 
-                            ? isActive ? 'text-[#F97316]' : 'text-white/60 group-hover/nav:text-white' 
-                            : isActive ? 'text-[#ea580c]' : 'text-[#746343]/70 group-hover/nav:text-[#ea580c]'
+                            ? isActive ? 'text-[#970BCC]' : 'text-white/60 group-hover/nav:text-white' 
+                            : isActive ? 'text-[#7E09AB]' : 'text-[#746343]/70 group-hover/nav:text-[#7E09AB]'
                         }`} 
                       />
                     )}
                     {isActive && (
                       <motion.span 
                         layoutId="activeNavDot"
-                        className="absolute -bottom-1 left-1/2 -translate-x-1/2 w-1.5 h-1.5 rounded-full bg-[#F97316] shadow-[0_0_8px_1.5px_rgba(249,115,22,0.6)]" 
+                        className="absolute -bottom-1 left-1/2 -translate-x-1/2 w-1.5 h-1.5 rounded-full bg-[#970BCC] shadow-[0_0_8px_1.5px_rgba(151, 11, 204,0.6)]" 
                       />
                     )}
                   </Link>
@@ -299,13 +299,13 @@ export default function Navbar() {
                 className={`group inline-flex items-center gap-3.5 pl-6 pr-4 py-2 rounded-full transition-all whitespace-nowrap ${
                   isDarkTheme
                     ? isDonatePage
-                      ? 'border border-[#F97316]/80 text-[#F97316] bg-transparent hover:bg-[#F97316]/10 shadow-none'
+                      ? 'border border-[#970BCC]/80 text-[#970BCC] bg-transparent hover:bg-[#970BCC]/10 shadow-none'
                       : 'border border-white/50 hover:border-white text-white bg-transparent hover:bg-white/10 shadow-none'
-                    : 'bg-[#F97316] hover:bg-[#ea580c] text-white shadow-sm border border-transparent'
+                    : 'bg-[#970BCC] hover:bg-[#7E09AB] text-white shadow-sm border border-transparent'
                 }`}
               >
                 <span className={`font-serif font-bold text-[15px] tracking-wide leading-none whitespace-nowrap ${
-                  isDarkTheme && isDonatePage ? 'text-[#F97316]' : 'text-white'
+                  isDarkTheme && isDonatePage ? 'text-[#970BCC]' : 'text-white'
                 }`}>
                   Donate
                 </span>
@@ -325,8 +325,8 @@ export default function Navbar() {
             aria-label="Open navigation menu"
             className={`lg:hidden ml-3 sm:ml-4 p-2 rounded-xl transition-all cursor-pointer ${
               isDarkTheme 
-                ? 'text-white hover:text-[#F97316] hover:bg-white/10 active:scale-95' 
-                : 'text-[#1A1612] hover:text-[#ea580c] hover:bg-[#F2E5CA] active:scale-95'
+                ? 'text-white hover:text-[#970BCC] hover:bg-white/10 active:scale-95' 
+                : 'text-[#1A1612] hover:text-[#7E09AB] hover:bg-[#F2E5CA] active:scale-95'
             }`}
           >
             <Menu className="w-6 h-6 stroke-[2.2]" />

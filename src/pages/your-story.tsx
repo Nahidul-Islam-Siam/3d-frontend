@@ -22,7 +22,7 @@ export default function YourStoryPage() {
         description="Every story has the power to change another. Discover how you can share your gifts, volunteer, partner, sponsor, and become an essential part of Live Achieve Believe." 
       />
 
-      <div className="w-full bg-[#FAF4E6] text-[#2C261E] selection:bg-[#F97316] selection:text-white overflow-x-hidden">
+      <div className="w-full bg-[#FAF4E6] text-[#2C261E] selection:bg-[#970BCC] selection:text-white overflow-x-hidden">
         {/* ─── 1. Photo Cinema Hero Card & Intro (Figma Frame 1) ─── */}
         <YourStoryHeroSection />
 

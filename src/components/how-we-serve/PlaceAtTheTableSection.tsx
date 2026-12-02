@@ -27,7 +27,7 @@ export default function PlaceAtTheTableSection({
           viewport={{ once: true, margin: '-50px' }}
           transition={{ duration: 0.75, ease: [0.16, 1, 0.3, 1] }}
           style={{ fontFamily: "'Playfair Display', Georgia, serif" }}
-          className="text-2xl sm:text-3xl md:text-5xl lg:text-[48px] font-bold text-[#F97316] uppercase tracking-[0.02em] leading-tight"
+          className="text-2xl sm:text-3xl md:text-5xl lg:text-[48px] font-bold text-[#970BCC] uppercase tracking-[0.02em] leading-tight"
         >
           {content.title.toUpperCase()}
         </motion.h2>
@@ -68,7 +68,7 @@ export default function PlaceAtTheTableSection({
           <p className="font-medium text-[#2C261E]">{content.intro}</p>
           <p>{content.whatWeDo}</p>
           <p>{content.howYouCanHelp}</p>
-          <p className="text-xs sm:text-sm font-serif italic text-[#EA580C] pt-1">
+          <p className="text-xs sm:text-sm font-serif italic text-[#7E09AB] pt-1">
             {content.tagline}
           </p>
         </motion.div>
@@ -80,7 +80,7 @@ export default function PlaceAtTheTableSection({
               to={cta.href}
               className={`px-5 py-2.5 rounded-full text-xs font-semibold uppercase tracking-wider transition-all ${
                 cta.primary
-                  ? 'bg-[#F97316] hover:bg-[#ea580c] text-white shadow-md'
+                  ? 'bg-[#970BCC] hover:bg-[#7E09AB] text-white shadow-md'
                   : 'border border-[#D4C3A3] text-[#2C261E] hover:bg-[#EFE2C8]'
               }`}
             >

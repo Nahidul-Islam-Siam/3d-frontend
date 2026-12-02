@@ -6,7 +6,7 @@ interface WeSeePeopleDifferentlySectionProps {
 }
 
 const valueBadges = [
-  { text: "To be seen.", bg: "rgba(249, 115, 22, 0.15)" },
+  { text: "To be seen.", bg: "rgba(151, 11, 204, 0.15)" },
   { text: "To be heard.", bg: "#23940026" },
   { text: "To be valued.", bg: "#104DD226" },
   { text: "To know that their presence matters.", bg: "#007DBC26" },

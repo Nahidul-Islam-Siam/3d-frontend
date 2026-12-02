@@ -65,12 +65,12 @@ export default function WhenCurtainClosesSection() {
                 whileInView={{ opacity: 1, x: 0 }}
                 viewport={{ once: true, margin: '-40px' }}
                 transition={{ duration: 0.7, delay: idx * 0.08, ease: [0.16, 1, 0.3, 1] }}
-                className="group relative rounded-[18px] bg-white/90 backdrop-blur-sm border border-[#EADBBD] p-5 sm:p-6 shadow-[0_4px_16px_rgba(44,38,30,0.04)] hover:border-[#F97316]/50 hover:bg-white transition-all duration-300"
+                className="group relative rounded-[18px] bg-white/90 backdrop-blur-sm border border-[#EADBBD] p-5 sm:p-6 shadow-[0_4px_16px_rgba(44,38,30,0.04)] hover:border-[#970BCC]/50 hover:bg-white transition-all duration-300"
               >
                 <div className="flex flex-col gap-1">
                   <h3
                     style={{ fontFamily: "'Playfair Display', Georgia, serif" }}
-                    className="text-base sm:text-lg font-bold tracking-wider text-[#121010] group-hover:text-[#F97316] transition-colors uppercase"
+                    className="text-base sm:text-lg font-bold tracking-wider text-[#121010] group-hover:text-[#970BCC] transition-colors uppercase"
                   >
                     {card.role}
                   </h3>

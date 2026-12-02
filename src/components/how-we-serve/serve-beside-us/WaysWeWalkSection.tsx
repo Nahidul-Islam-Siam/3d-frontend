@@ -119,7 +119,7 @@ export default function WaysWeWalkSection() {
       viewport={{ once: true, margin: '-40px' }}
       transition={{ duration: 0.7, delay: (idx % 3) * 0.08, ease: [0.16, 1, 0.3, 1] }}
       onClick={() => setActiveCardIdx(idx)}
-      className="group relative rounded-[22px] sm:rounded-[26px] bg-[#F8ECDD] border border-[#EBD6C1] hover:border-[#F97316] shadow-[0_4px_24px_rgba(44,38,30,0.06)] hover:shadow-[0_12px_40px_rgba(249,115,22,0.12)] transition-all duration-300 overflow-hidden flex flex-col justify-between cursor-pointer"
+      className="group relative rounded-[22px] sm:rounded-[26px] bg-[#F8ECDD] border border-[#EBD6C1] hover:border-[#970BCC] shadow-[0_4px_24px_rgba(44,38,30,0.06)] hover:shadow-[0_12px_40px_rgba(151, 11, 204,0.12)] transition-all duration-300 overflow-hidden flex flex-col justify-between cursor-pointer"
     >
       {/* Card Photo with Hover Zoom */}
       <div className={`w-full ${imgAspectClass} overflow-hidden bg-black/10 relative`}>
@@ -141,7 +141,7 @@ export default function WaysWeWalkSection() {
         <div>
           <h3
             style={{ fontFamily: "'Playfair Display', Georgia, serif" }}
-            className="text-lg sm:text-xl font-medium tracking-tight text-[#2C261E] group-hover:text-[#F97316] transition-colors mb-2"
+            className="text-lg sm:text-xl font-medium tracking-tight text-[#2C261E] group-hover:text-[#970BCC] transition-colors mb-2"
           >
             {item.title}
           </h3>
@@ -151,7 +151,7 @@ export default function WaysWeWalkSection() {
         </div>
 
         {/* Bottom Accent */}
-        <div className="w-8 h-0.5 rounded-full bg-[#F97316]/40 group-hover:w-16 group-hover:bg-[#F97316] transition-all duration-300 mt-5" />
+        <div className="w-8 h-0.5 rounded-full bg-[#970BCC]/40 group-hover:w-16 group-hover:bg-[#970BCC] transition-all duration-300 mt-5" />
       </div>
     </motion.div>
   );
@@ -165,7 +165,7 @@ export default function WaysWeWalkSection() {
       <div 
         className="absolute top-1/2 right-1/4 -translate-y-1/2 w-[700px] h-[700px] rounded-full pointer-events-none"
         style={{
-          background: 'radial-gradient(circle, rgba(249,115,22,0.08) 0%, transparent 70%)',
+          background: 'radial-gradient(circle, rgba(151, 11, 204,0.08) 0%, transparent 70%)',
           filter: 'blur(90px)',
         }}
       />
@@ -285,7 +285,7 @@ export default function WaysWeWalkSection() {
 
               {/* Modal Text Content */}
               <div className="p-6 sm:p-8 space-y-4">
-                <div className="flex items-center justify-between text-xs text-[#F97316] font-semibold tracking-widest uppercase">
+                <div className="flex items-center justify-between text-xs text-[#970BCC] font-semibold tracking-widest uppercase">
                   <span>Pathway {activeCardIdx + 1} of {walkWays.length}</span>
                   <span className="text-[#8F6629]">Serve Beside Us</span>
                 </div>
@@ -297,7 +297,7 @@ export default function WaysWeWalkSection() {
                   {walkWays[activeCardIdx].title}
                 </h3>
 
-                <p className="text-[#F97316] text-sm font-medium">
+                <p className="text-[#970BCC] text-sm font-medium">
                   {walkWays[activeCardIdx].description}
                 </p>
 
@@ -309,7 +309,7 @@ export default function WaysWeWalkSection() {
                   <Link
                     to={walkWays[activeCardIdx].ctaLink}
                     onClick={() => setActiveCardIdx(null)}
-                    className="inline-flex items-center gap-2 px-6 py-2.5 rounded-full bg-[#F97316] hover:bg-[#EA580C] text-white text-xs sm:text-sm font-medium tracking-wide shadow-md transition-all hover:scale-105"
+                    className="inline-flex items-center gap-2 px-6 py-2.5 rounded-full bg-[#970BCC] hover:bg-[#7E09AB] text-white text-xs sm:text-sm font-medium tracking-wide shadow-md transition-all hover:scale-105"
                   >
                     <span>{walkWays[activeCardIdx].ctaText}</span>
                     <ArrowRight className="w-3.5 h-3.5" />

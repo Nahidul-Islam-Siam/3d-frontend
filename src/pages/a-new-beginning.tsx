@@ -23,7 +23,7 @@ export default function ANewBeginningPage() {
         description="Good things have a way of finding their place. Connecting individuals and families with clothing, shoes, household essentials, and everyday necessities." 
       />
 
-      <div className="w-full bg-[#FAF4E6] text-[#2C261E] selection:bg-[#F97316] selection:text-white overflow-x-hidden">
+      <div className="w-full bg-[#FAF4E6] text-[#2C261E] selection:bg-[#970BCC] selection:text-white overflow-x-hidden">
         {/* ─── 1. Photo Cinema Hero Card & Manifesto (Figma Frame 1) ─── */}
         <NewBeginningHeroSection />
 

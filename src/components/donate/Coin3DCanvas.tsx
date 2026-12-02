@@ -126,7 +126,7 @@ function ScrollCoinCanvas({ progressRef, className = '' }: {
     key.position.set(-3, 4, 6);
     const warm = new THREE.DirectionalLight('#FFA500', 2);
     warm.position.set(5, 1, -3);
-    const rimLight = new THREE.DirectionalLight('#F97316', 2.5);
+    const rimLight = new THREE.DirectionalLight('#970BCC', 2.5);
     rimLight.position.set(-4, -2, -2);
     scene.add(key, warm, rimLight);
 

@@ -95,7 +95,7 @@ export function TheLabWaySection({
                 delay: idx * 0.1,
                 ease: [0.16, 1, 0.3, 1],
               }}
-              className="bg-[#FFEBBE] border-l-[3.5px] border-l-[#F97316] rounded-r-[10px] p-6 sm:p-7 flex flex-col justify-start shadow-xs hover:bg-[#FFECCC]/85 transition-colors"
+              className="bg-[#FFEBBE] border-l-[3.5px] border-l-[#970BCC] rounded-r-[10px] p-6 sm:p-7 flex flex-col justify-start shadow-xs hover:bg-[#FFECCC]/85 transition-colors"
             >
               {/* Card Title */}
               <h3

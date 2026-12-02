@@ -222,9 +222,9 @@ export default function VolunteersView({
                     borderRadius: 9999,
                     fontSize: 11,
                     fontWeight: 500,
-                    backgroundColor: '#FFF7ED',
-                    color: '#EA580C',
-                    border: '1px solid #FFEDD5',
+                    backgroundColor: '#FAF5FF',
+                    color: '#7E09AB',
+                    border: '1px solid #F3E8FF',
                   }}
                 >
                   +{interests.length - 1} more
@@ -310,9 +310,9 @@ export default function VolunteersView({
               transition: 'all 0.15s ease',
             }}
             onMouseEnter={(e) => {
-              e.currentTarget.style.color = '#C2410C';
-              e.currentTarget.style.borderColor = '#FED7AA';
-              e.currentTarget.style.backgroundColor = '#FFF7ED';
+              e.currentTarget.style.color = '#660992';
+              e.currentTarget.style.borderColor = '#E9D5FF';
+              e.currentTarget.style.backgroundColor = '#FAF5FF';
             }}
             onMouseLeave={(e) => {
               e.currentTarget.style.color = '#475569';
@@ -454,12 +454,12 @@ export default function VolunteersView({
                 width: 42,
                 height: 42,
                 borderRadius: 12,
-                backgroundColor: '#FFF7ED',
-                border: '1px solid #FED7AA',
+                backgroundColor: '#FAF5FF',
+                border: '1px solid #E9D5FF',
                 display: 'flex',
                 alignItems: 'center',
                 justifyContent: 'center',
-                color: '#EA580C',
+                color: '#7E09AB',
                 fontSize: 20,
               }}
             >
@@ -555,7 +555,7 @@ export default function VolunteersView({
                 setSearchText('');
                 setStatusFilter('All');
               }}
-              style={{ color: '#F97316', fontWeight: 500, padding: 0 }}
+              style={{ color: '#970BCC', fontWeight: 500, padding: 0 }}
             >
               Clear filters
             </Button>
@@ -612,9 +612,9 @@ export default function VolunteersView({
                   width: 54,
                   height: 54,
                   borderRadius: 14,
-                  backgroundColor: '#FFF7ED',
-                  color: '#EA580C',
-                  border: '1px solid #FED7AA',
+                  backgroundColor: '#FAF5FF',
+                  color: '#7E09AB',
+                  border: '1px solid #E9D5FF',
                   display: 'flex',
                   alignItems: 'center',
                   justifyContent: 'center',
@@ -653,9 +653,9 @@ export default function VolunteersView({
                           borderRadius: 9999,
                           fontSize: 12,
                           fontWeight: 600,
-                          backgroundColor: '#FFF7ED',
-                          color: '#C2410C',
-                          border: '1px solid #FED7AA',
+                          backgroundColor: '#FAF5FF',
+                          color: '#660992',
+                          border: '1px solid #E9D5FF',
                         }}
                       >
                         {item}
@@ -698,7 +698,7 @@ export default function VolunteersView({
               {selectedVolunteer.status !== 'Approved' && (
                 <Button
                   type="primary"
-                  style={{ backgroundColor: '#F97316' }}
+                  style={{ backgroundColor: '#970BCC' }}
                   onClick={() =>
                     void handleStatusChange(
                       selectedVolunteer,

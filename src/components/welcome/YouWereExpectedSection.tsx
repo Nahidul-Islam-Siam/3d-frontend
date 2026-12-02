@@ -35,7 +35,7 @@ export default function YouWereExpectedSection() {
           className="text-3xl sm:text-4xl lg:text-5xl font-bold tracking-tight uppercase"
         >
           <span className="text-[#18181B]">YOU WERE </span>
-          <span className="text-[#F97316]">EXPECTED.</span>
+          <span className="text-[#970BCC]">EXPECTED.</span>
         </motion.h2>
 
         {/* Narrative Copy */}

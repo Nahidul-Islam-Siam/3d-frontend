@@ -295,7 +295,7 @@ export default function LivingMovementSection({
                 gradientTransform="translate(29.6348 28.2488) scale(29.6348 28.2488)"
               >
                 <stop stopColor="#FFC8B5" stopOpacity="0.95" />
-                <stop offset="0.65" stopColor="#F97316" stopOpacity="0.55" />
+                <stop offset="0.65" stopColor="#970BCC" stopOpacity="0.55" />
                 <stop offset="1" stopColor="#FF4E0B" stopOpacity="0.30" />
               </radialGradient>
             </defs>
@@ -326,7 +326,7 @@ export default function LivingMovementSection({
                       y1={nodeA.y}
                       x2={nodeB.x}
                       y2={nodeB.y}
-                      stroke={isEdgeActive ? '#F97316' : '#746343'}
+                      stroke={isEdgeActive ? '#970BCC' : '#746343'}
                       strokeWidth={isEdgeActive ? 1.6 : 1}
                       strokeDasharray="2 3.8"
                       className="transition-colors duration-300"
@@ -375,7 +375,7 @@ export default function LivingMovementSection({
                         />
                       </motion.g>
 
-                      {/* Solid Center Dot from Figma SVG (10x10 centered at 0, 0 with #F97316) */}
+                      {/* Solid Center Dot from Figma SVG (10x10 centered at 0, 0 with #970BCC) */}
                       <motion.g
                         initial={{ scale: 0 }}
                         animate={{ scale: isHovered ? 1.3 : 1 }}
@@ -384,7 +384,7 @@ export default function LivingMovementSection({
                         <path
                           d="M0 5C0 7.75957 2.24042 10 5 10C7.75957 10 10 7.75957 10 5C10 2.24042 7.75957 0 5 0C2.24042 0 0 2.24042 0 5V5"
                           transform="translate(-5, -5)"
-                          fill="#F97316"
+                          fill="#970BCC"
                         />
                       </motion.g>
 
@@ -427,7 +427,7 @@ export default function LivingMovementSection({
         </div>
 
         {/* ─── Bottom Category Pills Container (Exact Orange Rounded Box from Figma) ─── */}
-        <div className="w-full max-w-[1100px] mx-auto mt-4 sm:mt-6 border border-[#F8A161] rounded-[20px] sm:rounded-[24px] p-3 sm:p-4.5 bg-[#FAF4E6] shadow-[0_4px_20px_rgba(234,88,12,0.04)]">
+        <div className="w-full max-w-[1100px] mx-auto mt-4 sm:mt-6 border border-[#F8A161] rounded-[20px] sm:rounded-[24px] p-3 sm:p-4.5 bg-[#FAF4E6] shadow-[0_4px_20px_rgba(126, 9, 171,0.04)]">
           <div className="flex flex-wrap items-center justify-center gap-2 sm:gap-2.5 lg:gap-3">
             {categories.map((cat) => {
               const Icon = cat.icon;
@@ -440,13 +440,13 @@ export default function LivingMovementSection({
                   onClick={() => setActiveCategory(cat.name)}
                   className={`flex items-center gap-2 px-3.5 sm:px-4.5 py-1.5 sm:py-2 rounded-full text-xs sm:text-[13px] font-sans transition-all duration-300 cursor-pointer border ${
                     isActive
-                      ? 'border-[#F97316] text-[#F97316] bg-[#FFF6EE] font-semibold shadow-sm scale-[1.02]'
+                      ? 'border-[#970BCC] text-[#970BCC] bg-[#FFF6EE] font-semibold shadow-sm scale-[1.02]'
                       : 'border-[#C9BFB0] text-[#3F3730] hover:border-[#9C8C7A] hover:bg-[#F0E5D3]/50 font-medium'
                   }`}
                 >
                   <Icon 
                     className={`w-3.5 h-3.5 sm:w-4 sm:h-4 stroke-[1.8] ${
-                      isActive ? 'text-[#F97316]' : 'text-[#3F3730]'
+                      isActive ? 'text-[#970BCC]' : 'text-[#3F3730]'
                     }`} 
                   />
                   <span>{cat.name}</span>

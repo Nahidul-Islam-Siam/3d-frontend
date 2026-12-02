@@ -4,7 +4,7 @@ import cooImg from "@/assets/experience-story/coo-portrait.png";
 import dooImg from "@/assets/experience-story/doo-portrait.png";
 
 function CheckHandsIcon({
-  className = "w-7 h-7 sm:w-8 sm:h-8 text-[#F97316]",
+  className = "w-7 h-7 sm:w-8 sm:h-8 text-[#970BCC]",
   strokeWidth = 1.5,
 }: {
   className?: string;
@@ -132,7 +132,7 @@ export default function PeopleWhoChangedLivesSection({
             <div className="relative isolate w-full max-w-[460px] sm:max-w-[500px] lg:max-w-[540px] group">
               {/* Figma Orange Accent Card (z-0 inside isolate prevents vanishing after animation) */}
               <div
-                className="absolute top-2.5 sm:top-3.5 bottom-8 sm:bottom-12 left-2.5 sm:left-3.5 right-2.5 sm:right-3.5 bg-[#F97316] rounded-[30px] sm:rounded-[42px] z-0 shadow-sm pointer-events-none"
+                className="absolute top-2.5 sm:top-3.5 bottom-8 sm:bottom-12 left-2.5 sm:left-3.5 right-2.5 sm:right-3.5 bg-[#970BCC] rounded-[30px] sm:rounded-[42px] z-0 shadow-sm pointer-events-none"
                 aria-hidden="true"
               />
 
@@ -163,7 +163,7 @@ export default function PeopleWhoChangedLivesSection({
             <div className="relative isolate w-full max-w-[460px] sm:max-w-[500px] lg:max-w-[540px] group">
               {/* Figma Orange Accent Card (z-0 inside isolate prevents vanishing after animation) */}
               <div
-                className="absolute top-2.5 sm:top-3.5 bottom-8 sm:bottom-12 left-2.5 sm:left-3.5 right-2.5 sm:right-3.5 bg-[#F97316] rounded-[30px] sm:rounded-[42px] z-0 shadow-sm pointer-events-none"
+                className="absolute top-2.5 sm:top-3.5 bottom-8 sm:bottom-12 left-2.5 sm:left-3.5 right-2.5 sm:right-3.5 bg-[#970BCC] rounded-[30px] sm:rounded-[42px] z-0 shadow-sm pointer-events-none"
                 aria-hidden="true"
               />
 
@@ -263,7 +263,7 @@ export default function PeopleWhoChangedLivesSection({
                   className="p-6 sm:p-7 lg:p-8 shadow-sm hover:shadow-md transition-shadow flex flex-col justify-start items-start text-left"
                 >
                   <div className="mb-4 sm:mb-5">
-                    <IconComponent className="w-7 h-7 sm:w-8 sm:h-8 text-[#F97316]" strokeWidth={1.5} />
+                    <IconComponent className="w-7 h-7 sm:w-8 sm:h-8 text-[#970BCC]" strokeWidth={1.5} />
                   </div>
                   <span className="font-sans text-xs sm:text-[13px] text-[#555555] font-medium tracking-normal mb-1.5 block">
                     {pillar.title}
@@ -287,7 +287,7 @@ export default function PeopleWhoChangedLivesSection({
         className="w-full bg-[rgba(242,226,203,0.30)] py-14 sm:py-16 lg:py-20 px-6 sm:px-10 text-center mt-16 sm:mt-24"
       >
         <div className="flex flex-col items-center max-w-5xl mx-auto">
-          <Quote className="w-5 h-5 sm:w-6 sm:h-6 text-[#F97316] fill-[#F97316] mb-3.5" />
+          <Quote className="w-5 h-5 sm:w-6 sm:h-6 text-[#970BCC] fill-[#970BCC] mb-3.5" />
           <h3 className="font-serif font-bold text-lg sm:text-xl md:text-2xl lg:text-[26px] xl:text-[28px] text-[#141414] leading-snug">
             Because Every Person We Encounter Has A Story We May Not Fully Know.
           </h3>

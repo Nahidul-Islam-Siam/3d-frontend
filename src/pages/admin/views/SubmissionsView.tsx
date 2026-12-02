@@ -241,7 +241,7 @@ export default function SubmissionsView({
       key: 'mediaLink',
       render: (url: string) =>
         url ? (
-          <a href={url} target="_blank" rel="noopener noreferrer" style={{ color: '#C2410C', fontWeight: 500 }}>
+          <a href={url} target="_blank" rel="noopener noreferrer" style={{ color: '#660992', fontWeight: 500 }}>
             View Reel
           </a>
         ) : (
@@ -639,7 +639,7 @@ export default function SubmissionsView({
                         href={selected.item.mediaLink}
                         target="_blank"
                         rel="noopener noreferrer"
-                        style={{ color: '#C2410C', fontWeight: 500 }}
+                        style={{ color: '#660992', fontWeight: 500 }}
                       >
                         {selected.item.mediaLink}
                       </a>

@@ -140,8 +140,8 @@ export default function FourDoorsSection({
             <defs>
               {/* Brand Orange Luminous Glow Filter */}
               <filter id="doors-glow-filter" x="-20%" y="-20%" width="140%" height="140%">
-                <feDropShadow dx="0" dy="0" stdDeviation="5" floodColor="#F97316" floodOpacity="0.85" />
-                <feDropShadow dx="0" dy="0" stdDeviation="14" floodColor="#F97316" floodOpacity="0.45" />
+                <feDropShadow dx="0" dy="0" stdDeviation="5" floodColor="#970BCC" floodOpacity="0.85" />
+                <feDropShadow dx="0" dy="0" stdDeviation="14" floodColor="#970BCC" floodOpacity="0.45" />
               </filter>
             </defs>
 
@@ -157,7 +157,7 @@ export default function FourDoorsSection({
                   rx={d.rx}
                   ry={d.rx}
                   fill="transparent"
-                  stroke="#F97316"
+                  stroke="#970BCC"
                   strokeWidth="3.5"
                   strokeLinejoin="round"
                   strokeLinecap="round"
@@ -174,7 +174,7 @@ export default function FourDoorsSection({
                   key={d.id}
                   points={d.points}
                   fill="transparent"
-                  stroke="#F97316"
+                  stroke="#970BCC"
                   strokeWidth="3.5"
                   strokeLinejoin="round"
                   strokeLinecap="round"

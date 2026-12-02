@@ -96,8 +96,8 @@ export default function LeadsPartnershipSection() {
             {
               autoAlpha: 1,
               x: 0,
-              borderColor: '#F97316',
-              boxShadow: '0 12px 35px rgba(249, 115, 22, 0.16)',
+              borderColor: '#970BCC',
+              boxShadow: '0 12px 35px rgba(151, 11, 204, 0.16)',
               duration: stepDuration,
               ease: 'power2.out',
             },
@@ -121,7 +121,7 @@ export default function LeadsPartnershipSection() {
             tl.to(
               title,
               {
-                color: '#F97316',
+                color: '#970BCC',
                 duration: stepDuration,
                 ease: 'power2.out',
               },
@@ -209,7 +209,7 @@ export default function LeadsPartnershipSection() {
         <div 
           className="absolute top-1/2 right-1/4 -translate-y-1/2 w-[800px] h-[800px] rounded-full pointer-events-none"
           style={{
-            background: 'radial-gradient(circle, rgba(249, 115, 22, 0.1) 0%, transparent 65%)',
+            background: 'radial-gradient(circle, rgba(151, 11, 204, 0.1) 0%, transparent 65%)',
             filter: 'blur(100px)',
           }}
           aria-hidden="true"
@@ -242,7 +242,7 @@ export default function LeadsPartnershipSection() {
                   }}
                   className="absolute -inset-3 rounded-[28px] pointer-events-none"
                   style={{
-                    background: 'radial-gradient(circle, rgba(249, 115, 22, 0.22) 0%, transparent 70%)',
+                    background: 'radial-gradient(circle, rgba(151, 11, 204, 0.22) 0%, transparent 70%)',
                     filter: 'blur(25px)',
                   }}
                   aria-hidden="true"

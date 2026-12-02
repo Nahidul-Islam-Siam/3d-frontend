@@ -169,16 +169,16 @@ export default function SuicideAwarenessShowdownPage() {
         description="Where Are You Now? Letters to Etcetera. A transformative theatrical production using storytelling, theatre, music, and dance to break the silence and save lives."
       />
 
-      <div className="w-full min-h-screen bg-[#12071C] text-stone-100 selection:bg-[#F97316] selection:text-white pt-24 pb-20 overflow-hidden">
+      <div className="w-full min-h-screen bg-[#12071C] text-stone-100 selection:bg-[#970BCC] selection:text-white pt-24 pb-20 overflow-hidden">
         {/* Ambient Stage Lights */}
-        <div className="absolute top-0 left-1/2 -translate-x-1/2 w-[800px] h-[500px] bg-[radial-gradient(ellipse_at_top,_rgba(249,115,22,0.25)_0%,_rgba(139,92,246,0.18)_45%,_transparent_75%)] blur-[120px] pointer-events-none" />
-        <div className="absolute top-1/3 -left-32 w-[500px] h-[600px] bg-[radial-gradient(ellipse_at_center,_rgba(249,115,22,0.18)_0%,_transparent_70%)] blur-[100px] pointer-events-none" />
+        <div className="absolute top-0 left-1/2 -translate-x-1/2 w-[800px] h-[500px] bg-[radial-gradient(ellipse_at_top,_rgba(151, 11, 204,0.25)_0%,_rgba(139,92,246,0.18)_45%,_transparent_75%)] blur-[120px] pointer-events-none" />
+        <div className="absolute top-1/3 -left-32 w-[500px] h-[600px] bg-[radial-gradient(ellipse_at_center,_rgba(151, 11, 204,0.18)_0%,_transparent_70%)] blur-[100px] pointer-events-none" />
 
         <div className="relative z-10 max-w-7xl mx-auto px-6 sm:px-10 lg:px-16 space-y-16">
           {/* ─── 1. HERO BANNER & INTRO ─── */}
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
             <div className="lg:col-span-7 space-y-6 text-left">
-              <span className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#F97316]/20 border border-[#F97316]/40 text-[#F97316] text-xs font-semibold uppercase tracking-widest">
+              <span className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#970BCC]/20 border border-[#970BCC]/40 text-[#970BCC] text-xs font-semibold uppercase tracking-widest">
                 <HeartHandshake className="w-4 h-4" /> Door 3: Stories That Save Lives
               </span>
 
@@ -204,8 +204,8 @@ export default function SuicideAwarenessShowdownPage() {
 
               {/* Quick Event Pills */}
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-2">
-                <div className="flex items-center gap-3 p-3.5 rounded-xl bg-white/5 border border-[#F97316]/30">
-                  <Calendar className="w-5 h-5 text-[#F97316] shrink-0" />
+                <div className="flex items-center gap-3 p-3.5 rounded-xl bg-white/5 border border-[#970BCC]/30">
+                  <Calendar className="w-5 h-5 text-[#970BCC] shrink-0" />
                   <div>
                     <p className="text-xs text-stone-400 font-medium">Audition Dates</p>
                     <p className="text-xs sm:text-sm font-semibold text-white">February 19th &amp; 20th</p>
@@ -213,7 +213,7 @@ export default function SuicideAwarenessShowdownPage() {
                 </div>
 
                 <div className="flex items-center gap-3 p-3.5 rounded-xl bg-white/5 border border-white/10">
-                  <MapPin className="w-5 h-5 text-[#F97316] shrink-0" />
+                  <MapPin className="w-5 h-5 text-[#970BCC] shrink-0" />
                   <div>
                     <p className="text-xs text-stone-400 font-medium">Mainstage Venue</p>
                     <p className="text-xs sm:text-sm font-semibold text-white">Tampa Bay Regional Theatre</p>
@@ -237,8 +237,8 @@ export default function SuicideAwarenessShowdownPage() {
           {/* ─── 2. CRISIS LIFELINE BANNER ─── */}
           <div className="rounded-2xl bg-gradient-to-r from-purple-900/40 via-black/40 to-purple-900/40 border border-purple-500/30 p-5 sm:p-6 flex flex-col sm:flex-row items-center justify-between gap-4">
             <div className="flex items-center gap-4 text-left">
-              <div className="w-12 h-12 rounded-full bg-[#F97316]/20 border border-[#F97316]/40 flex items-center justify-center shrink-0">
-                <Phone className="w-5 h-5 text-[#F97316]" />
+              <div className="w-12 h-12 rounded-full bg-[#970BCC]/20 border border-[#970BCC]/40 flex items-center justify-center shrink-0">
+                <Phone className="w-5 h-5 text-[#970BCC]" />
               </div>
               <div>
                 <h4 className="text-sm sm:text-base font-semibold text-white">Need immediate support or someone to talk to?</h4>
@@ -259,7 +259,7 @@ export default function SuicideAwarenessShowdownPage() {
           {/* ─── 3. TABBED PARTICIPATION FORMS (Volunteer, Audition, Sponsor, Donate) ─── */}
           <div id="forms-section" className="rounded-3xl bg-[#1B0B2B]/90 border border-purple-500/30 p-6 sm:p-10 lg:p-12 shadow-2xl backdrop-blur-xl space-y-8">
             <div className="text-center max-w-2xl mx-auto space-y-2">
-              <span className="text-xs uppercase tracking-widest font-bold text-[#F97316]">
+              <span className="text-xs uppercase tracking-widest font-bold text-[#970BCC]">
                 Take Part In The Movement
               </span>
               <h2
@@ -280,7 +280,7 @@ export default function SuicideAwarenessShowdownPage() {
                 onClick={() => { setActiveTab('audition'); setIsSubmitted(false); setSubmitError(null); }}
                 className={`flex items-center gap-2 px-5 py-2.5 rounded-xl text-xs font-semibold uppercase tracking-wider transition-all cursor-pointer ${
                   activeTab === 'audition'
-                    ? 'bg-[#F97316] text-white shadow-lg'
+                    ? 'bg-[#970BCC] text-white shadow-lg'
                     : 'text-stone-300 hover:text-white hover:bg-white/5'
                 }`}
               >
@@ -293,7 +293,7 @@ export default function SuicideAwarenessShowdownPage() {
                 onClick={() => { setActiveTab('volunteer'); setIsSubmitted(false); setSubmitError(null); }}
                 className={`flex items-center gap-2 px-5 py-2.5 rounded-xl text-xs font-semibold uppercase tracking-wider transition-all cursor-pointer ${
                   activeTab === 'volunteer'
-                    ? 'bg-[#F97316] text-white shadow-lg'
+                    ? 'bg-[#970BCC] text-white shadow-lg'
                     : 'text-stone-300 hover:text-white hover:bg-white/5'
                 }`}
               >
@@ -306,7 +306,7 @@ export default function SuicideAwarenessShowdownPage() {
                 onClick={() => { setActiveTab('sponsor'); setIsSubmitted(false); setSubmitError(null); }}
                 className={`flex items-center gap-2 px-5 py-2.5 rounded-xl text-xs font-semibold uppercase tracking-wider transition-all cursor-pointer ${
                   activeTab === 'sponsor'
-                    ? 'bg-[#F97316] text-white shadow-lg'
+                    ? 'bg-[#970BCC] text-white shadow-lg'
                     : 'text-stone-300 hover:text-white hover:bg-white/5'
                 }`}
               >
@@ -319,7 +319,7 @@ export default function SuicideAwarenessShowdownPage() {
                 onClick={() => { setActiveTab('donate'); setIsSubmitted(false); setSubmitError(null); }}
                 className={`flex items-center gap-2 px-5 py-2.5 rounded-xl text-xs font-semibold uppercase tracking-wider transition-all cursor-pointer ${
                   activeTab === 'donate'
-                    ? 'bg-[#F97316] text-white shadow-lg'
+                    ? 'bg-[#970BCC] text-white shadow-lg'
                     : 'text-stone-300 hover:text-white hover:bg-white/5'
                 }`}
               >
@@ -354,8 +354,8 @@ export default function SuicideAwarenessShowdownPage() {
             {/* ─── TAB 1: AUDITION FORM ─── */}
             {activeTab === 'audition' && !isSubmitted && (
               <form onSubmit={handleAuditionSubmit} className="max-w-2xl mx-auto space-y-5 text-left">
-                <div className="flex items-center gap-2.5 px-4 py-2.5 rounded-xl bg-[#F97316]/15 border border-[#F97316]/35 text-xs sm:text-sm font-medium text-[#FDBA74]">
-                  <Calendar className="w-4 h-4 text-[#F97316] shrink-0" />
+                <div className="flex items-center gap-2.5 px-4 py-2.5 rounded-xl bg-[#970BCC]/15 border border-[#970BCC]/35 text-xs sm:text-sm font-medium text-[#D8B4FE]">
+                  <Calendar className="w-4 h-4 text-[#970BCC] shrink-0" />
                   <span>Audition Dates: <strong className="text-white">February 19th &amp; 20th</strong></span>
                 </div>
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
@@ -367,7 +367,7 @@ export default function SuicideAwarenessShowdownPage() {
                       value={auditionData.name}
                       onChange={(e) => setAuditionData({ ...auditionData, name: e.target.value })}
                       placeholder="e.g. Maya Lin"
-                      className="w-full px-4 py-2.5 rounded-xl bg-black/40 border border-white/15 text-white placeholder-stone-500 text-sm focus:border-[#F97316] focus:outline-none"
+                      className="w-full px-4 py-2.5 rounded-xl bg-black/40 border border-white/15 text-white placeholder-stone-500 text-sm focus:border-[#970BCC] focus:outline-none"
                     />
                   </div>
 
@@ -379,7 +379,7 @@ export default function SuicideAwarenessShowdownPage() {
                       value={auditionData.email}
                       onChange={(e) => setAuditionData({ ...auditionData, email: e.target.value })}
                       placeholder="performer@example.com"
-                      className="w-full px-4 py-2.5 rounded-xl bg-black/40 border border-white/15 text-white placeholder-stone-500 text-sm focus:border-[#F97316] focus:outline-none"
+                      className="w-full px-4 py-2.5 rounded-xl bg-black/40 border border-white/15 text-white placeholder-stone-500 text-sm focus:border-[#970BCC] focus:outline-none"
                     />
                   </div>
                 </div>
@@ -393,7 +393,7 @@ export default function SuicideAwarenessShowdownPage() {
                       value={auditionData.phone}
                       onChange={(e) => setAuditionData({ ...auditionData, phone: e.target.value })}
                       placeholder="(555) 000-0000"
-                      className="w-full px-4 py-2.5 rounded-xl bg-black/40 border border-white/15 text-white placeholder-stone-500 text-sm focus:border-[#F97316] focus:outline-none"
+                      className="w-full px-4 py-2.5 rounded-xl bg-black/40 border border-white/15 text-white placeholder-stone-500 text-sm focus:border-[#970BCC] focus:outline-none"
                     />
                   </div>
 
@@ -407,7 +407,7 @@ export default function SuicideAwarenessShowdownPage() {
                           talentType: e.target.value as typeof auditionData.talentType,
                         })
                       }
-                      className="w-full px-4 py-2.5 rounded-xl bg-black/60 border border-white/15 text-white text-sm focus:border-[#F97316] focus:outline-none"
+                      className="w-full px-4 py-2.5 rounded-xl bg-black/60 border border-white/15 text-white text-sm focus:border-[#970BCC] focus:outline-none"
                     >
                       <option value="acting">Acting / Monologue</option>
                       <option value="singing">Vocal / Singing</option>
@@ -425,7 +425,7 @@ export default function SuicideAwarenessShowdownPage() {
                     value={auditionData.mediaLink}
                     onChange={(e) => setAuditionData({ ...auditionData, mediaLink: e.target.value })}
                     placeholder="https://..."
-                    className="w-full px-4 py-2.5 rounded-xl bg-black/40 border border-white/15 text-white placeholder-stone-500 text-sm focus:border-[#F97316] focus:outline-none"
+                    className="w-full px-4 py-2.5 rounded-xl bg-black/40 border border-white/15 text-white placeholder-stone-500 text-sm focus:border-[#970BCC] focus:outline-none"
                   />
                 </div>
 
@@ -436,7 +436,7 @@ export default function SuicideAwarenessShowdownPage() {
                     value={auditionData.experience}
                     onChange={(e) => setAuditionData({ ...auditionData, experience: e.target.value })}
                     placeholder="Share why this production matters to you and any relevant experience..."
-                    className="w-full px-4 py-2.5 rounded-xl bg-black/40 border border-white/15 text-white placeholder-stone-500 text-sm focus:border-[#F97316] focus:outline-none resize-none"
+                    className="w-full px-4 py-2.5 rounded-xl bg-black/40 border border-white/15 text-white placeholder-stone-500 text-sm focus:border-[#970BCC] focus:outline-none resize-none"
                   />
                 </div>
 
@@ -446,7 +446,7 @@ export default function SuicideAwarenessShowdownPage() {
                     id="rehearsals"
                     checked={auditionData.confirmRehearsals}
                     onChange={(e) => setAuditionData({ ...auditionData, confirmRehearsals: e.target.checked })}
-                    className="w-4 h-4 rounded border-white/20 bg-black/40 text-[#F97316] focus:ring-[#F97316]"
+                    className="w-4 h-4 rounded border-white/20 bg-black/40 text-[#970BCC] focus:ring-[#970BCC]"
                   />
                   <label htmlFor="rehearsals" className="text-xs text-stone-300 select-none">
                     I confirm my availability for weekend rehearsals leading up to show dates.
@@ -456,7 +456,7 @@ export default function SuicideAwarenessShowdownPage() {
                 <button
                   type="submit"
                   disabled={isSubmitting}
-                  className="w-full py-3.5 rounded-xl bg-[#F97316] hover:bg-[#ea580c] disabled:opacity-60 text-white font-semibold text-sm uppercase tracking-wider transition-all shadow-lg hover:shadow-[#F97316]/25 cursor-pointer flex items-center justify-center gap-2"
+                  className="w-full py-3.5 rounded-xl bg-[#970BCC] hover:bg-[#7E09AB] disabled:opacity-60 text-white font-semibold text-sm uppercase tracking-wider transition-all shadow-lg hover:shadow-[#970BCC]/25 cursor-pointer flex items-center justify-center gap-2"
                 >
                   <Send className="w-4 h-4" />
                   <span>{isSubmitting ? 'Submitting...' : 'Submit Audition Registration'}</span>
@@ -476,7 +476,7 @@ export default function SuicideAwarenessShowdownPage() {
                       value={volunteerData.name}
                       onChange={(e) => setVolunteerData({ ...volunteerData, name: e.target.value })}
                       placeholder="Jane Doe"
-                      className="w-full px-4 py-2.5 rounded-xl bg-black/40 border border-white/15 text-white placeholder-stone-500 text-sm focus:border-[#F97316] focus:outline-none"
+                      className="w-full px-4 py-2.5 rounded-xl bg-black/40 border border-white/15 text-white placeholder-stone-500 text-sm focus:border-[#970BCC] focus:outline-none"
                     />
                   </div>
 
@@ -488,7 +488,7 @@ export default function SuicideAwarenessShowdownPage() {
                       value={volunteerData.email}
                       onChange={(e) => setVolunteerData({ ...volunteerData, email: e.target.value })}
                       placeholder="jane@example.com"
-                      className="w-full px-4 py-2.5 rounded-xl bg-black/40 border border-white/15 text-white placeholder-stone-500 text-sm focus:border-[#F97316] focus:outline-none"
+                      className="w-full px-4 py-2.5 rounded-xl bg-black/40 border border-white/15 text-white placeholder-stone-500 text-sm focus:border-[#970BCC] focus:outline-none"
                     />
                   </div>
                 </div>
@@ -502,7 +502,7 @@ export default function SuicideAwarenessShowdownPage() {
                       value={volunteerData.phone}
                       onChange={(e) => setVolunteerData({ ...volunteerData, phone: e.target.value })}
                       placeholder="(555) 000-0000"
-                      className="w-full px-4 py-2.5 rounded-xl bg-black/40 border border-white/15 text-white placeholder-stone-500 text-sm focus:border-[#F97316] focus:outline-none"
+                      className="w-full px-4 py-2.5 rounded-xl bg-black/40 border border-white/15 text-white placeholder-stone-500 text-sm focus:border-[#970BCC] focus:outline-none"
                     />
                   </div>
 
@@ -511,7 +511,7 @@ export default function SuicideAwarenessShowdownPage() {
                     <select
                       value={volunteerData.role}
                       onChange={(e) => setVolunteerData({ ...volunteerData, role: e.target.value })}
-                      className="w-full px-4 py-2.5 rounded-xl bg-black/60 border border-white/15 text-white text-sm focus:border-[#F97316] focus:outline-none"
+                      className="w-full px-4 py-2.5 rounded-xl bg-black/60 border border-white/15 text-white text-sm focus:border-[#970BCC] focus:outline-none"
                     >
                       <option value="event-operations">Event Operations & Setup</option>
                       <option value="ushers-hospitality">Guest Reception & Ushering</option>
@@ -529,14 +529,14 @@ export default function SuicideAwarenessShowdownPage() {
                     value={volunteerData.message}
                     onChange={(e) => setVolunteerData({ ...volunteerData, message: e.target.value })}
                     placeholder="Tell us about your background or specific dates you can help..."
-                    className="w-full px-4 py-2.5 rounded-xl bg-black/40 border border-white/15 text-white placeholder-stone-500 text-sm focus:border-[#F97316] focus:outline-none resize-none"
+                    className="w-full px-4 py-2.5 rounded-xl bg-black/40 border border-white/15 text-white placeholder-stone-500 text-sm focus:border-[#970BCC] focus:outline-none resize-none"
                   />
                 </div>
 
                 <button
                   type="submit"
                   disabled={isSubmitting}
-                  className="w-full py-3.5 rounded-xl bg-[#F97316] hover:bg-[#ea580c] disabled:opacity-60 text-white font-semibold text-sm uppercase tracking-wider transition-all shadow-lg hover:shadow-[#F97316]/25 cursor-pointer flex items-center justify-center gap-2"
+                  className="w-full py-3.5 rounded-xl bg-[#970BCC] hover:bg-[#7E09AB] disabled:opacity-60 text-white font-semibold text-sm uppercase tracking-wider transition-all shadow-lg hover:shadow-[#970BCC]/25 cursor-pointer flex items-center justify-center gap-2"
                 >
                   <Send className="w-4 h-4" />
                   <span>{isSubmitting ? 'Submitting...' : 'Join As Event Volunteer'}</span>
@@ -556,7 +556,7 @@ export default function SuicideAwarenessShowdownPage() {
                       value={sponsorData.organizationName}
                       onChange={(e) => setSponsorData({ ...sponsorData, organizationName: e.target.value })}
                       placeholder="Acme Health Inc."
-                      className="w-full px-4 py-2.5 rounded-xl bg-black/40 border border-white/15 text-white placeholder-stone-500 text-sm focus:border-[#F97316] focus:outline-none"
+                      className="w-full px-4 py-2.5 rounded-xl bg-black/40 border border-white/15 text-white placeholder-stone-500 text-sm focus:border-[#970BCC] focus:outline-none"
                     />
                   </div>
 
@@ -568,7 +568,7 @@ export default function SuicideAwarenessShowdownPage() {
                       value={sponsorData.contactName}
                       onChange={(e) => setSponsorData({ ...sponsorData, contactName: e.target.value })}
                       placeholder="Alex Taylor"
-                      className="w-full px-4 py-2.5 rounded-xl bg-black/40 border border-white/15 text-white placeholder-stone-500 text-sm focus:border-[#F97316] focus:outline-none"
+                      className="w-full px-4 py-2.5 rounded-xl bg-black/40 border border-white/15 text-white placeholder-stone-500 text-sm focus:border-[#970BCC] focus:outline-none"
                     />
                   </div>
                 </div>
@@ -582,7 +582,7 @@ export default function SuicideAwarenessShowdownPage() {
                       value={sponsorData.email}
                       onChange={(e) => setSponsorData({ ...sponsorData, email: e.target.value })}
                       placeholder="alex@company.com"
-                      className="w-full px-4 py-2.5 rounded-xl bg-black/40 border border-white/15 text-white placeholder-stone-500 text-sm focus:border-[#F97316] focus:outline-none"
+                      className="w-full px-4 py-2.5 rounded-xl bg-black/40 border border-white/15 text-white placeholder-stone-500 text-sm focus:border-[#970BCC] focus:outline-none"
                     />
                   </div>
 
@@ -594,7 +594,7 @@ export default function SuicideAwarenessShowdownPage() {
                       value={sponsorData.phone}
                       onChange={(e) => setSponsorData({ ...sponsorData, phone: e.target.value })}
                       placeholder="(555) 000-0000"
-                      className="w-full px-4 py-2.5 rounded-xl bg-black/40 border border-white/15 text-white placeholder-stone-500 text-sm focus:border-[#F97316] focus:outline-none"
+                      className="w-full px-4 py-2.5 rounded-xl bg-black/40 border border-white/15 text-white placeholder-stone-500 text-sm focus:border-[#970BCC] focus:outline-none"
                     />
                   </div>
                 </div>
@@ -609,7 +609,7 @@ export default function SuicideAwarenessShowdownPage() {
                         tier: e.target.value as typeof sponsorData.tier,
                       })
                     }
-                    className="w-full px-4 py-2.5 rounded-xl bg-black/60 border border-white/15 text-white text-sm focus:border-[#F97316] focus:outline-none"
+                    className="w-full px-4 py-2.5 rounded-xl bg-black/60 border border-white/15 text-white text-sm focus:border-[#970BCC] focus:outline-none"
                   >
                     <option value="presenting">Presenting Title Partner ($10,000)</option>
                     <option value="platinum">Platinum Stage Sponsor ($5,000)</option>
@@ -626,14 +626,14 @@ export default function SuicideAwarenessShowdownPage() {
                     value={sponsorData.notes}
                     onChange={(e) => setSponsorData({ ...sponsorData, notes: e.target.value })}
                     placeholder="Tell us about your organization's mission and how you'd like to collaborate..."
-                    className="w-full px-4 py-2.5 rounded-xl bg-black/40 border border-white/15 text-white placeholder-stone-500 text-sm focus:border-[#F97316] focus:outline-none resize-none"
+                    className="w-full px-4 py-2.5 rounded-xl bg-black/40 border border-white/15 text-white placeholder-stone-500 text-sm focus:border-[#970BCC] focus:outline-none resize-none"
                   />
                 </div>
 
                 <button
                   type="submit"
                   disabled={isSubmitting}
-                  className="w-full py-3.5 rounded-xl bg-[#F97316] hover:bg-[#ea580c] disabled:opacity-60 text-white font-semibold text-sm uppercase tracking-wider transition-all shadow-lg hover:shadow-[#F97316]/25 cursor-pointer flex items-center justify-center gap-2"
+                  className="w-full py-3.5 rounded-xl bg-[#970BCC] hover:bg-[#7E09AB] disabled:opacity-60 text-white font-semibold text-sm uppercase tracking-wider transition-all shadow-lg hover:shadow-[#970BCC]/25 cursor-pointer flex items-center justify-center gap-2"
                 >
                   <Send className="w-4 h-4" />
                   <span>{isSubmitting ? 'Submitting...' : 'Submit Sponsorship Inquiry'}</span>
@@ -654,7 +654,7 @@ export default function SuicideAwarenessShowdownPage() {
                         onClick={() => setDonateData({ ...donateData, amount: val, customAmount: '' })}
                         className={`py-3 rounded-xl border text-sm font-bold transition-all cursor-pointer ${
                           donateData.amount === val && !donateData.customAmount
-                            ? 'bg-[#F97316] border-[#F97316] text-white shadow-lg'
+                            ? 'bg-[#970BCC] border-[#970BCC] text-white shadow-lg'
                             : 'bg-black/40 border-white/15 text-stone-300 hover:border-white/30 hover:text-white'
                         }`}
                       >
@@ -673,7 +673,7 @@ export default function SuicideAwarenessShowdownPage() {
                     value={donateData.customAmount}
                     onChange={(e) => setDonateData({ ...donateData, customAmount: e.target.value })}
                     placeholder="Enter custom amount..."
-                    className="w-full px-4 py-2.5 rounded-xl bg-black/40 border border-white/15 text-white placeholder-stone-500 text-sm focus:border-[#F97316] focus:outline-none"
+                    className="w-full px-4 py-2.5 rounded-xl bg-black/40 border border-white/15 text-white placeholder-stone-500 text-sm focus:border-[#970BCC] focus:outline-none"
                   />
                 </div>
 
@@ -685,7 +685,7 @@ export default function SuicideAwarenessShowdownPage() {
                       value={donateData.donorName}
                       onChange={(e) => setDonateData({ ...donateData, donorName: e.target.value })}
                       placeholder="e.g. John or Anonymous"
-                      className="w-full px-4 py-2.5 rounded-xl bg-black/40 border border-white/15 text-white placeholder-stone-500 text-sm focus:border-[#F97316] focus:outline-none"
+                      className="w-full px-4 py-2.5 rounded-xl bg-black/40 border border-white/15 text-white placeholder-stone-500 text-sm focus:border-[#970BCC] focus:outline-none"
                     />
                   </div>
 
@@ -696,7 +696,7 @@ export default function SuicideAwarenessShowdownPage() {
                       value={donateData.email}
                       onChange={(e) => setDonateData({ ...donateData, email: e.target.value })}
                       placeholder="donor@example.com"
-                      className="w-full px-4 py-2.5 rounded-xl bg-black/40 border border-white/15 text-white placeholder-stone-500 text-sm focus:border-[#F97316] focus:outline-none"
+                      className="w-full px-4 py-2.5 rounded-xl bg-black/40 border border-white/15 text-white placeholder-stone-500 text-sm focus:border-[#970BCC] focus:outline-none"
                     />
                   </div>
                 </div>
@@ -708,13 +708,13 @@ export default function SuicideAwarenessShowdownPage() {
                     value={donateData.dedication}
                     onChange={(e) => setDonateData({ ...donateData, dedication: e.target.value })}
                     placeholder="e.g. In loving memory of David..."
-                    className="w-full px-4 py-2.5 rounded-xl bg-black/40 border border-white/15 text-white placeholder-stone-500 text-sm focus:border-[#F97316] focus:outline-none"
+                    className="w-full px-4 py-2.5 rounded-xl bg-black/40 border border-white/15 text-white placeholder-stone-500 text-sm focus:border-[#970BCC] focus:outline-none"
                   />
                 </div>
 
                 <button
                   type="submit"
-                  className="w-full py-3.5 rounded-xl bg-[#F97316] hover:bg-[#ea580c] text-white font-semibold text-sm uppercase tracking-wider transition-all shadow-lg hover:shadow-[#F97316]/25 cursor-pointer flex items-center justify-center gap-2"
+                  className="w-full py-3.5 rounded-xl bg-[#970BCC] hover:bg-[#7E09AB] text-white font-semibold text-sm uppercase tracking-wider transition-all shadow-lg hover:shadow-[#970BCC]/25 cursor-pointer flex items-center justify-center gap-2"
                 >
                   <Heart className="w-4 h-4 fill-white" />
                   <span>Complete Secure Donation (${donateData.customAmount || donateData.amount})</span>
