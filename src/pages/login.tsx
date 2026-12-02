@@ -125,14 +125,14 @@ export default function Login() {
                 value={forgotEmail}
                 onChange={(e) => setForgotEmail(e.target.value)}
                 placeholder="Your Email"
-                className="w-full h-11 pl-10 pr-4 rounded-xl bg-[#F4F3F1] border border-transparent focus:border-[#F97316]/50 focus:bg-white text-sm text-stone-800 placeholder-stone-400 outline-none transition-all"
+                className="w-full h-11 pl-10 pr-4 rounded-xl bg-[#F4F3F1] border border-transparent focus:border-[#970BCC]/50 focus:bg-white text-sm text-stone-800 placeholder-stone-400 outline-none transition-all"
               />
             </div>
 
             <button
               type="submit"
               disabled={forgotStatus === 'sending'}
-              className="w-full h-11 rounded-xl bg-[#F97316] hover:bg-[#ea580c] disabled:opacity-60 text-white text-sm font-semibold shadow-[0_8px_20px_rgba(249,115,22,0.28)] transition-all cursor-pointer"
+              className="w-full h-11 rounded-xl bg-[#970BCC] hover:bg-[#7E09AB] disabled:opacity-60 text-white text-sm font-semibold shadow-[0_8px_20px_rgba(151, 11, 204,0.28)] transition-all cursor-pointer"
             >
               {forgotStatus === 'sending' ? 'Sending...' : 'Send Reset Link'}
             </button>
@@ -165,7 +165,7 @@ export default function Login() {
                   type="email"
                   placeholder="Your Email"
                   {...register('email')}
-                  className="w-full h-11 pl-10 pr-4 rounded-xl bg-[#F4F3F1] border border-transparent focus:border-[#F97316]/50 focus:bg-white text-sm text-stone-800 placeholder-stone-400 outline-none transition-all"
+                  className="w-full h-11 pl-10 pr-4 rounded-xl bg-[#F4F3F1] border border-transparent focus:border-[#970BCC]/50 focus:bg-white text-sm text-stone-800 placeholder-stone-400 outline-none transition-all"
                 />
               </div>
               {errors.email && (
@@ -181,7 +181,7 @@ export default function Login() {
                   type={showPassword ? 'text' : 'password'}
                   placeholder="Your Password"
                   {...register('password')}
-                  className="w-full h-11 pl-10 pr-10 rounded-xl bg-[#F4F3F1] border border-transparent focus:border-[#F97316]/50 focus:bg-white text-sm text-stone-800 placeholder-stone-400 outline-none transition-all"
+                  className="w-full h-11 pl-10 pr-10 rounded-xl bg-[#F4F3F1] border border-transparent focus:border-[#970BCC]/50 focus:bg-white text-sm text-stone-800 placeholder-stone-400 outline-none transition-all"
                 />
                 <button
                   type="button"
@@ -201,7 +201,7 @@ export default function Login() {
               <button
                 type="button"
                 onClick={() => setForgotMode(true)}
-                className="text-xs text-stone-500 hover:text-[#F97316] transition-colors cursor-pointer"
+                className="text-xs text-stone-500 hover:text-[#970BCC] transition-colors cursor-pointer"
               >
                 Forgot password?
               </button>
@@ -210,7 +210,7 @@ export default function Login() {
             <button
               type="submit"
               disabled={loading}
-              className="w-full h-11 rounded-xl bg-[#F97316] hover:bg-[#ea580c] disabled:opacity-60 text-white text-sm font-semibold shadow-[0_8px_20px_rgba(249,115,22,0.28)] transition-all cursor-pointer"
+              className="w-full h-11 rounded-xl bg-[#970BCC] hover:bg-[#7E09AB] disabled:opacity-60 text-white text-sm font-semibold shadow-[0_8px_20px_rgba(151, 11, 204,0.28)] transition-all cursor-pointer"
             >
               {loading ? 'Signing in...' : 'Sign In'}
             </button>

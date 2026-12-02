@@ -470,14 +470,14 @@ export default function VideosView({
                     loading={uploadingVideo || uploadingThumbnail}
                     onClick={() => form.submit()}
                     style={{
-                      backgroundColor: '#F97316',
-                      borderColor: '#F97316',
+                      backgroundColor: '#970BCC',
+                      borderColor: '#970BCC',
                       borderRadius: 8,
                       height: 40,
                       fontWeight: 600,
                       color: '#FFFFFF',
                       padding: '0 24px',
-                      boxShadow: '0 2px 8px rgba(249, 115, 22, 0.28)',
+                      boxShadow: '0 2px 8px rgba(151, 11, 204, 0.28)',
                     }}
                   >
                     {submitLabel}
@@ -646,7 +646,7 @@ export default function VideosView({
                   }}
                 >
                   <Text strong style={{ fontSize: 15, display: 'block', marginBottom: 4, color: '#0F172A' }}>
-                    <VideoCameraOutlined style={{ color: '#F97316', marginRight: 6 }} /> Video Media Upload
+                    <VideoCameraOutlined style={{ color: '#970BCC', marginRight: 6 }} /> Video Media Upload
                   </Text>
                   <Paragraph type="secondary" style={{ fontSize: 12.5, marginBottom: 14 }}>
                     Select MP4/MOV file or paste direct YouTube/Vimeo embed URL.
@@ -670,7 +670,7 @@ export default function VideosView({
                               style={{ padding: '22px 14px', background: '#F8FAFC', borderRadius: 10, borderColor: '#CBD5E1' }}
                             >
                               <p className="ant-upload-drag-icon">
-                                <InboxOutlined style={{ color: '#F97316', fontSize: 36 }} />
+                                <InboxOutlined style={{ color: '#970BCC', fontSize: 36 }} />
                               </p>
                               <p style={{ fontWeight: 600, color: '#0F172A', fontSize: 13, margin: 0 }}>
                                 {uploadingVideo ? 'Uploading & optimizing video...' : 'Drop video file here or click to browse'}
@@ -680,7 +680,7 @@ export default function VideosView({
                               </p>
                               {uploadingVideo && (
                                 <div style={{ marginTop: 10, paddingInline: 12 }}>
-                                  <Progress percent={videoUploadProgress} size="small" strokeColor="#F97316" />
+                                  <Progress percent={videoUploadProgress} size="small" strokeColor="#970BCC" />
                                 </div>
                               )}
                               {!uploadingVideo && uploadedVideoFileName && (
@@ -768,7 +768,7 @@ export default function VideosView({
                   }}
                 >
                   <Text strong style={{ fontSize: 15, display: 'block', marginBottom: 4, color: '#0F172A' }}>
-                    <PictureOutlined style={{ color: '#F97316', marginRight: 6 }} /> Poster & Thumbnail Image
+                    <PictureOutlined style={{ color: '#970BCC', marginRight: 6 }} /> Poster & Thumbnail Image
                   </Text>
                   <Paragraph type="secondary" style={{ fontSize: 12.5, marginBottom: 14 }}>
                     Cover photo shown before film starts playing.
@@ -782,7 +782,7 @@ export default function VideosView({
                     showUploadList={false}
                     style={{ padding: '16px 12px', background: '#F8FAFC', borderRadius: 10, borderColor: '#CBD5E1' }}
                   >
-                    <PictureOutlined style={{ fontSize: 28, color: '#F97316', marginBottom: 4 }} />
+                    <PictureOutlined style={{ fontSize: 28, color: '#970BCC', marginBottom: 4 }} />
                     <div style={{ fontSize: 13, fontWeight: 600 }}>
                       {uploadingThumbnail ? 'Optimizing & uploading poster...' : 'Click or drag thumbnail image'}
                     </div>
@@ -926,14 +926,14 @@ export default function VideosView({
             icon={<CloudUploadOutlined />}
             onClick={handleOpenCreatePage}
             style={{
-              backgroundColor: '#F97316',
-              borderColor: '#F97316',
+              backgroundColor: '#970BCC',
+              borderColor: '#970BCC',
               borderRadius: 8,
               height: 40,
               fontWeight: 600,
               padding: '0 20px',
               color: '#FFFFFF',
-              boxShadow: '0 2px 8px rgba(249, 115, 22, 0.28)',
+              boxShadow: '0 2px 8px rgba(151, 11, 204, 0.28)',
               display: 'inline-flex',
               alignItems: 'center',
               gap: 6,
@@ -990,7 +990,7 @@ export default function VideosView({
                 : 'No video slots match your current filter.'
             }
           >
-            <Button type="primary" onClick={handleOpenCreatePage} style={{ backgroundColor: '#F97316' }}>
+            <Button type="primary" onClick={handleOpenCreatePage} style={{ backgroundColor: '#970BCC' }}>
               Upload First Video
             </Button>
           </Empty>
@@ -1018,7 +1018,7 @@ export default function VideosView({
                 title={
                   <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
                     <Space>
-                      <VideoCameraOutlined style={{ color: '#F97316' }} />
+                      <VideoCameraOutlined style={{ color: '#970BCC' }} />
                       <Text strong style={{ fontSize: 14 }}>{slot.slot_label}</Text>
                     </Space>
                     <Tag
@@ -1094,11 +1094,11 @@ export default function VideosView({
                             width: 52,
                             height: 52,
                             borderRadius: '50%',
-                            backgroundColor: 'rgba(249, 115, 22, 0.9)',
+                            backgroundColor: 'rgba(151, 11, 204, 0.9)',
                             display: 'flex',
                             alignItems: 'center',
                             justifyContent: 'center',
-                            boxShadow: '0 4px 14px rgba(249, 115, 22, 0.4)',
+                            boxShadow: '0 4px 14px rgba(151, 11, 204, 0.4)',
                           }}
                         >
                           <PlayCircleOutlined style={{ fontSize: 28, color: '#FFFFFF', marginLeft: 2 }} />
@@ -1139,7 +1139,7 @@ export default function VideosView({
                           e.stopPropagation();
                           handleOpenEditPage(slot);
                         }}
-                        style={{ marginTop: 8, backgroundColor: '#F97316', borderColor: '#F97316', borderRadius: 6, fontSize: 12 }}
+                        style={{ marginTop: 8, backgroundColor: '#970BCC', borderColor: '#970BCC', borderRadius: 6, fontSize: 12 }}
                       >
                         Upload Video
                       </Button>
@@ -1219,7 +1219,7 @@ export default function VideosView({
                         display: 'inline-flex',
                         alignItems: 'center',
                         gap: 3,
-                        color: '#F97316',
+                        color: '#970BCC',
                         fontWeight: 600,
                         fontSize: 11.5,
                       }}
@@ -1271,14 +1271,14 @@ export default function VideosView({
                               }
                             : {
                                 borderRadius: 8,
-                                backgroundColor: '#F97316',
-                                borderColor: '#F97316',
+                                backgroundColor: '#970BCC',
+                                borderColor: '#970BCC',
                                 color: '#FFFFFF',
                                 fontWeight: 600,
                                 fontSize: 12,
                                 height: 32,
                                 padding: '0 12px',
-                                boxShadow: '0 2px 6px rgba(249,115,22,0.25)',
+                                boxShadow: '0 2px 6px rgba(151, 11, 204,0.25)',
                               }
                         }
                         onClick={() => handleTogglePublish(slot)}
@@ -1367,7 +1367,7 @@ export default function VideosView({
       <Modal
         title={
           <div style={{ display: 'flex', alignItems: 'center', gap: 8 }}>
-            <VideoCameraOutlined style={{ color: '#F97316' }} />
+            <VideoCameraOutlined style={{ color: '#970BCC' }} />
             <span>{selectedVideo?.title}</span>
           </div>
         }
@@ -1386,7 +1386,7 @@ export default function VideosView({
               }
               target="_blank"
               rel="noopener noreferrer"
-              style={{ color: '#F97316', fontWeight: 600, fontSize: 13, display: 'inline-flex', alignItems: 'center', gap: 4 }}
+              style={{ color: '#970BCC', fontWeight: 600, fontSize: 13, display: 'inline-flex', alignItems: 'center', gap: 4 }}
             >
               Open public page <ExportOutlined style={{ fontSize: 11 }} />
             </a>
@@ -1422,7 +1422,7 @@ export default function VideosView({
                   setIsPreviewModalOpen(false);
                   if (selectedVideo) handleOpenEditPage(selectedVideo);
                 }}
-                style={{ backgroundColor: '#F97316', borderColor: '#F97316', borderRadius: 8, fontWeight: 600 }}
+                style={{ backgroundColor: '#970BCC', borderColor: '#970BCC', borderRadius: 8, fontWeight: 600 }}
               >
                 Edit This Film Page
               </Button>

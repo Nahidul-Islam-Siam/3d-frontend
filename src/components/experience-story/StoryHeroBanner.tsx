@@ -165,7 +165,7 @@ export default function StoryHeroBanner({
                     </>
                   ) : (
                     <>
-                      <Play className="w-3.5 h-3.5 text-[#F97316] fill-current" />
+                      <Play className="w-3.5 h-3.5 text-[#970BCC] fill-current" />
                       <span>Play</span>
                     </>
                   )}
@@ -176,7 +176,7 @@ export default function StoryHeroBanner({
                   onClick={toggleMute}
                   className={`flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-sans font-semibold uppercase tracking-wide backdrop-blur-md shadow-lg transition-all cursor-pointer ${
                     isMuted
-                      ? "bg-[#F97316] text-white animate-pulse hover:scale-105"
+                      ? "bg-[#970BCC] text-white animate-pulse hover:scale-105"
                       : "bg-black/65 hover:bg-black/85 text-white border border-white/25"
                   }`}
                   aria-label={isMuted ? "Unmute audio" : "Mute audio"}
@@ -188,7 +188,7 @@ export default function StoryHeroBanner({
                     </>
                   ) : (
                     <>
-                      <Volume2 className="w-3.5 h-3.5 text-[#F97316]" />
+                      <Volume2 className="w-3.5 h-3.5 text-[#970BCC]" />
                       <span>Sound On</span>
                     </>
                   )}

@@ -66,7 +66,7 @@ export default function ProtectedAdminRoute({ children }: ProtectedAdminRoutePro
   if (isVerifying) {
     return (
       <div className="min-h-screen w-full bg-[#EFECE6] flex flex-col items-center justify-center gap-3 text-stone-700">
-        <div className="w-10 h-10 rounded-full border-[3px] border-stone-300 border-t-[#F97316] animate-spin" />
+        <div className="w-10 h-10 rounded-full border-[3px] border-stone-300 border-t-[#970BCC] animate-spin" />
         <p className="text-xs font-medium uppercase tracking-widest text-stone-500">
           Verifying Session...
         </p>
@@ -98,7 +98,7 @@ export default function ProtectedAdminRoute({ children }: ProtectedAdminRoutePro
             </Link>
             <Link
               to="/login"
-              className="inline-flex items-center gap-1.5 px-5 py-2.5 rounded-xl bg-[#F97316] hover:bg-[#ea580c] text-white text-xs font-semibold"
+              className="inline-flex items-center gap-1.5 px-5 py-2.5 rounded-xl bg-[#970BCC] hover:bg-[#7E09AB] text-white text-xs font-semibold"
             >
               <Lock className="w-3.5 h-3.5" />
               <span>Sign In with Admin</span>

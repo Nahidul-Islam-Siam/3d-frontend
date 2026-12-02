@@ -148,11 +148,11 @@ body::-webkit-scrollbar,
   border-radius: 9999px;
 }
 .custom-modal-scrollbar::-webkit-scrollbar-thumb {
-  background: rgba(249, 115, 22, 0.6);
+  background: rgba(151, 11, 204, 0.6);
   border-radius: 9999px;
 }
 .custom-modal-scrollbar::-webkit-scrollbar-thumb:hover {
-  background: rgba(249, 115, 22, 0.9);
+  background: rgba(151, 11, 204, 0.9);
 }
 
 
@@ -210,8 +210,8 @@ body::-webkit-scrollbar,
 }
 
 .admin-sider-footer-btn:hover {
-  background: rgba(249, 115, 22, 0.14);
-  border-color: rgba(249, 115, 22, 0.35);
+  background: rgba(151, 11, 204, 0.14);
+  border-color: rgba(151, 11, 204, 0.35);
   color: #FFFFFF;
 }
 
@@ -251,7 +251,7 @@ body::-webkit-scrollbar,
 }
 
 .admin-breadcrumb-btn:hover {
-  color: #F97316;
+  color: #970BCC;
 }
 
 .admin-notif-item {
@@ -269,7 +269,7 @@ body::-webkit-scrollbar,
 }
 
 .admin-notif-item:hover {
-  background: #FFF7ED;
+  background: #FAF5FF;
 }
 
 .admin-notif-footer-btn {
@@ -278,13 +278,13 @@ body::-webkit-scrollbar,
   padding: 4px 8px;
   border-radius: 6px;
   font-size: 12px;
-  color: #C2410C;
+  color: #660992;
   cursor: pointer;
   font-weight: 600;
 }
 
 .admin-notif-footer-btn:hover {
-  background: #FFEDD5;
+  background: #F3E8FF;
 }
 
 .admin-brand-trigger:focus-visible,
@@ -295,7 +295,7 @@ body::-webkit-scrollbar,
 .admin-notif-footer-btn:focus-visible,
 .admin-saas-card button:focus-visible,
 .admin-saas-card a:focus-visible {
-  outline: 2px solid #F97316 !important;
+  outline: 2px solid #970BCC !important;
   outline-offset: 2px !important;
 }
 
@@ -369,8 +369,8 @@ body::-webkit-scrollbar,
 }
 
 .ant-pagination-item-active {
-  background: #F97316 !important;
-  border-color: #F97316 !important;
+  background: #970BCC !important;
+  border-color: #970BCC !important;
 }
 
 .ant-pagination-item-active a,
@@ -419,8 +419,8 @@ body::-webkit-scrollbar,
 }
 
 .ant-menu-dark .ant-menu-sub .ant-menu-item-selected {
-  background: rgba(249, 115, 22, 0.15) !important;
-  color: #F97316 !important;
+  background: rgba(151, 11, 204, 0.15) !important;
+  color: #970BCC !important;
   font-weight: 600 !important;
 }
 

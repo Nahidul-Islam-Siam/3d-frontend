@@ -106,8 +106,8 @@ export default function InvestingInFutureSection() {
             {
               autoAlpha: 1,
               y: 0,
-              borderColor: '#F97316',
-              boxShadow: '0 18px 45px rgba(249, 115, 22, 0.18)',
+              borderColor: '#970BCC',
+              boxShadow: '0 18px 45px rgba(151, 11, 204, 0.18)',
               duration: stepDuration,
               ease: 'power2.out',
             },
@@ -144,7 +144,7 @@ export default function InvestingInFutureSection() {
             tl.to(
               title,
               {
-                color: '#F97316',
+                color: '#970BCC',
                 duration: stepDuration,
                 ease: 'power2.out',
               },
@@ -246,7 +246,7 @@ export default function InvestingInFutureSection() {
         <div 
           className="absolute top-1/3 left-1/3 w-[800px] h-[800px] rounded-full pointer-events-none"
           style={{
-            background: 'radial-gradient(circle, rgba(249, 115, 22, 0.1) 0%, transparent 70%)',
+            background: 'radial-gradient(circle, rgba(151, 11, 204, 0.1) 0%, transparent 70%)',
             filter: 'blur(100px)',
           }}
           aria-hidden="true"
@@ -301,7 +301,7 @@ export default function InvestingInFutureSection() {
                     }}
                     className="absolute -inset-4 rounded-[32px] pointer-events-none"
                     style={{
-                      background: 'radial-gradient(circle, rgba(249, 115, 22, 0.25) 0%, transparent 70%)',
+                      background: 'radial-gradient(circle, rgba(151, 11, 204, 0.25) 0%, transparent 70%)',
                       filter: 'blur(30px)',
                     }}
                     aria-hidden="true"
@@ -320,7 +320,7 @@ export default function InvestingInFutureSection() {
                         iconRefs.current[idx] = el;
                       }}
                     >
-                      <Icon className="w-7 h-7 text-[#F97316] stroke-[1.6]" />
+                      <Icon className="w-7 h-7 text-[#970BCC] stroke-[1.6]" />
                     </div>
 
                     {/* Pillar Title */}
@@ -350,7 +350,7 @@ export default function InvestingInFutureSection() {
             className="text-center pb-2"
           >
             <p 
-              className="text-[#F97316] text-xs sm:text-sm lg:text-base font-sans font-medium tracking-wide"
+              className="text-[#970BCC] text-xs sm:text-sm lg:text-base font-sans font-medium tracking-wide"
             >
               We want to help them build those tools before life asks them to use them.
             </p>

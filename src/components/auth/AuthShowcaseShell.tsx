@@ -59,8 +59,8 @@ function LeftEditorialIllustration() {
 
       {/* Arms reaching to coral/orange laptop */}
       <path d="M138 89 L158 103 L172 103" stroke="#18181B" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
-      <path d="M174 103 L188 86 L190 86 L177 104 Z" fill="#F97316" stroke="#F97316" strokeWidth="1" />
-      <line x1="158" y1="105" x2="180" y2="105" stroke="#F97316" strokeWidth="2.2" strokeLinecap="round" />
+      <path d="M174 103 L188 86 L190 86 L177 104 Z" fill="#970BCC" stroke="#970BCC" strokeWidth="1" />
+      <line x1="158" y1="105" x2="180" y2="105" stroke="#970BCC" strokeWidth="2.2" strokeLinecap="round" />
 
       {/* Wide-leg trousers sitting across blocks */}
       <path
@@ -106,10 +106,10 @@ function RightEditorialIllustration() {
 
       {/* Minimalist Inner Doorway Motif (Live Achieve Believe Signature) */}
       <rect x="166" y="128" width="44" height="90" fill="#FFFFFF" stroke="#18181B" strokeWidth="1.4" />
-      <circle cx="201" cy="176" r="2.6" fill="#F97316" />
+      <circle cx="201" cy="176" r="2.6" fill="#970BCC" />
 
       {/* Tiny diamond sparkle */}
-      <path d="M115 84 L118 92 L126 95 L118 98 L115 106 L112 98 L104 95 L112 92 Z" fill="#F97316" opacity="0.85" />
+      <path d="M115 84 L118 92 L126 95 L118 98 L115 106 L112 98 L104 95 L112 92 Z" fill="#970BCC" opacity="0.85" />
     </svg>
   );
 }
@@ -123,7 +123,7 @@ export default function AuthShowcaseShell({
   footerLinkTo,
 }: AuthShowcaseShellProps) {
   return (
-    <div className="min-h-screen w-full bg-[#EFECE6] flex items-center justify-center p-3 sm:p-6 md:p-10 selection:bg-[#F97316] selection:text-white">
+    <div className="min-h-screen w-full bg-[#EFECE6] flex items-center justify-center p-3 sm:p-6 md:p-10 selection:bg-[#970BCC] selection:text-white">
       {/* Main Rounded Light Canvas */}
       <div className="relative w-full max-w-[1160px] min-h-[680px] rounded-[28px] sm:rounded-[36px] bg-[#FAF9F6] border border-stone-200/80 shadow-[0_24px_80px_rgba(24,24,27,0.08)] overflow-hidden flex flex-col justify-between p-6 sm:p-10 md:p-12">
         {/* Top Header Bar */}
@@ -141,7 +141,7 @@ export default function AuthShowcaseShell({
               to="/"
               aria-label="Back to website"
               title="Back to Live Website"
-              className="w-10 h-10 rounded-full border border-stone-300 bg-white/80 hover:bg-white text-stone-700 hover:text-[#F97316] flex items-center justify-center transition-all shadow-xs"
+              className="w-10 h-10 rounded-full border border-stone-300 bg-white/80 hover:bg-white text-stone-700 hover:text-[#970BCC] flex items-center justify-center transition-all shadow-xs"
             >
               <Globe className="w-4 h-4" />
             </Link>
@@ -149,7 +149,7 @@ export default function AuthShowcaseShell({
               to="/contact"
               aria-label="Contact Live Achieve Believe"
               title="Contact Us"
-              className="w-10 h-10 rounded-full bg-[#1C1917] hover:bg-[#F97316] text-white flex items-center justify-center transition-all shadow-sm"
+              className="w-10 h-10 rounded-full bg-[#1C1917] hover:bg-[#970BCC] text-white flex items-center justify-center transition-all shadow-sm"
             >
               <Send className="w-4 h-4" />
             </Link>
@@ -187,7 +187,7 @@ export default function AuthShowcaseShell({
               {footerPrompt}{' '}
               <Link
                 to={footerLinkTo}
-                className="font-semibold text-stone-800 hover:text-[#F97316] transition-colors"
+                className="font-semibold text-stone-800 hover:text-[#970BCC] transition-colors"
               >
                 {footerLinkLabel}
               </Link>

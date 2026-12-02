@@ -25,7 +25,7 @@ export default function StoriesThatSaveLivesPage() {
         description="Sometimes hope begins with one conversation. Discover how Live Achieve Believe elevates documentary storytelling, theatrical vulnerability, and community presence to save lives." 
       />
 
-      <div className="w-full bg-[#FAF4E6] text-[#2C261E] selection:bg-[#F97316] selection:text-white overflow-x-hidden">
+      <div className="w-full bg-[#FAF4E6] text-[#2C261E] selection:bg-[#970BCC] selection:text-white overflow-x-hidden">
         
         {/* ─── 1. Cinematic Dining / Indoor Hero Video Cinema Card ─── */}
         <HowWeServeHero 

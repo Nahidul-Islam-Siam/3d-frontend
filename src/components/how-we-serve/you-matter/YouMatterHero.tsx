@@ -166,7 +166,7 @@ export default function YouMatterHero({ onScrollClick: _onScrollClick }: YouMatt
         <div 
           className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[900px] h-[900px] rounded-full pointer-events-none"
           style={{
-            background: 'radial-gradient(circle, rgba(249, 115, 22, 0.16) 0%, rgba(217, 119, 6, 0.05) 50%, transparent 75%)',
+            background: 'radial-gradient(circle, rgba(151, 11, 204, 0.16) 0%, rgba(217, 119, 6, 0.05) 50%, transparent 75%)',
             filter: 'blur(90px)',
           }}
           aria-hidden="true"
@@ -182,7 +182,7 @@ export default function YouMatterHero({ onScrollClick: _onScrollClick }: YouMatt
             viewport={{ once: true }}
             transition={{ duration: 1.1, ease: [0.16, 1, 0.3, 1] }}
             style={{ fontFamily: "'Playfair Display', Georgia, serif" }}
-            className="text-6xl sm:text-8xl md:text-9xl lg:text-[128px] xl:text-[144px] font-bold text-[#F97316] tracking-tight leading-none uppercase drop-shadow-[0_8px_30px_rgba(249,115,22,0.2)]"
+            className="text-6xl sm:text-8xl md:text-9xl lg:text-[128px] xl:text-[144px] font-bold text-[#970BCC] tracking-tight leading-none uppercase drop-shadow-[0_8px_30px_rgba(151, 11, 204,0.2)]"
           >
             YOU MATTER
           </motion.h1>

@@ -146,7 +146,7 @@ export default function ServingCommunityTogetherSection({
                   href={partner.mapUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-1.5 text-xs sm:text-[13px] font-sans font-medium text-[#F97316] hover:text-[#ea580c] transition-colors mt-4 self-start"
+                  className="inline-flex items-center gap-1.5 text-xs sm:text-[13px] font-sans font-medium text-[#970BCC] hover:text-[#7E09AB] transition-colors mt-4 self-start"
                 >
                   <span>View map</span>
                   <ExternalLink className="w-3.5 h-3.5" />

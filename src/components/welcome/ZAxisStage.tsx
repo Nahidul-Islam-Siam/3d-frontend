@@ -341,11 +341,11 @@ export default function ZAxisStage() {
           <div className="max-w-[1200px] w-full mx-auto space-y-12">
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
               <div className="lg:col-span-5 space-y-4">
-                <div className="inline-flex items-center gap-1.5 text-xs font-serif text-[#F97316] uppercase tracking-wider">
+                <div className="inline-flex items-center gap-1.5 text-xs font-serif text-[#970BCC] uppercase tracking-wider">
                   <Sparkles className="w-3.5 h-3.5" />
                   <span>Chapter 01</span>
                 </div>
-                <h2 style={{ fontFamily: "'Playfair Display', Georgia, serif" }} className="text-4xl sm:text-5xl font-bold text-[#F97316] leading-tight uppercase">
+                <h2 style={{ fontFamily: "'Playfair Display', Georgia, serif" }} className="text-4xl sm:text-5xl font-bold text-[#970BCC] leading-tight uppercase">
                   WE’VE BEEN<br />EXPECTING YOU.
                 </h2>
                 <div className="space-y-1.5 text-sm sm:text-base text-[#6E6259]">
@@ -366,7 +366,7 @@ export default function ZAxisStage() {
                 </div>
               </div>
             </div>
-            <div className="grid grid-cols-2 lg:grid-cols-4 gap-6 pt-4 border-t border-orange-200">
+            <div className="grid grid-cols-2 lg:grid-cols-4 gap-6 pt-4 border-t border-purple-200">
               {stats.map((s) => (
                 <div key={s.label} className="flex items-center gap-3.5">
                   <img src={s.icon} alt="" className="w-11 h-11 object-contain" />
@@ -394,7 +394,7 @@ export default function ZAxisStage() {
                 className="font-serif text-4xl sm:text-5xl lg:text-[46px] xl:text-[52px] font-bold uppercase leading-[1.08] tracking-[12px]"
               >
                 <span className="font-serif text-[#18181B]">EVERY </span>
-                <span className="font-serif text-[#F97316]">STORY</span>
+                <span className="font-serif text-[#970BCC]">STORY</span>
                 <br />
                 <span className="font-serif text-[#18181B]">MATTERS.</span>
               </h2>
@@ -519,13 +519,13 @@ export default function ZAxisStage() {
                 
                 {/* Left Column */}
                 <div className="ch1-left-col lg:col-span-5 space-y-4">
-                  <div className="inline-flex items-center gap-1.5 text-xs font-serif text-[#F97316] uppercase tracking-wider">
+                  <div className="inline-flex items-center gap-1.5 text-xs font-serif text-[#970BCC] uppercase tracking-wider">
                     <Sparkles className="w-3.5 h-3.5" />
                     <span>Chapter 01</span>
                   </div>
                   <h2 
                     style={{ fontFamily: "'Playfair Display', Georgia, serif" }} 
-                    className="text-4xl sm:text-5xl lg:text-[54px] font-bold text-[#F97316] leading-[1.08] uppercase"
+                    className="text-4xl sm:text-5xl lg:text-[54px] font-bold text-[#970BCC] leading-[1.08] uppercase"
                   >
                     WE’VE BEEN<br />EXPECTING YOU.
                   </h2>
@@ -560,7 +560,7 @@ export default function ZAxisStage() {
               </div>
 
               {/* 4 Stat Badges */}
-              <div className="grid grid-cols-2 lg:grid-cols-4 gap-6 pt-4 border-t border-orange-200">
+              <div className="grid grid-cols-2 lg:grid-cols-4 gap-6 pt-4 border-t border-purple-200">
                 {stats.map((s) => (
                   <div key={s.label} className="ch1-stat-item flex items-center gap-3.5">
                     <img src={s.icon} alt="" className="w-11 h-11 object-contain" />
@@ -603,7 +603,7 @@ export default function ZAxisStage() {
               className="font-serif text-4xl sm:text-5xl lg:text-[46px] xl:text-[52px] font-bold tracking-tight uppercase leading-[1.08]"
             >
               <span className="font-serif text-[#18181B]">EVERY </span>
-              <span className="font-serif text-[#F97316]">STORY</span>
+              <span className="font-serif text-[#970BCC]">STORY</span>
               <br />
               <span className="font-serif text-[#18181B]">MATTERS.</span>
             </h2>
@@ -669,7 +669,7 @@ export default function ZAxisStage() {
 
         {/* Main Sanctuary Invitation Card */}
         <div className="max-w-[760px] mx-auto text-center space-y-6 relative z-10 px-4 my-auto">
-          <div className="inline-flex items-center gap-1.5 text-xs font-serif text-[#F97316] uppercase tracking-wider">
+          <div className="inline-flex items-center gap-1.5 text-xs font-serif text-[#970BCC] uppercase tracking-wider">
             <Sparkles className="w-3.5 h-3.5" />
             <span>Chapter 05 • Welcome Home</span>
           </div>
@@ -679,7 +679,7 @@ export default function ZAxisStage() {
             className="text-4xl sm:text-5xl lg:text-6xl font-bold tracking-tight uppercase"
           >
             <span className="text-[#18181B]">YOU WERE </span>
-            <span className="text-[#F97316]">EXPECTED.</span>
+            <span className="text-[#970BCC]">EXPECTED.</span>
           </h2>
 
           <div className="space-y-2.5 text-sm sm:text-base text-[#6E6259] font-sans leading-relaxed max-w-xl mx-auto">

@@ -20,7 +20,7 @@ export default function DonateFinaleSection({
         className="absolute inset-0 pointer-events-none"
         style={{
           background:
-            'radial-gradient(ellipse 60% 50% at 50% 60%, rgba(249, 115, 22, 0.18) 0%, rgba(217, 119, 6, 0.05) 45%, transparent 75%)',
+            'radial-gradient(ellipse 60% 50% at 50% 60%, rgba(151, 11, 204, 0.18) 0%, rgba(217, 119, 6, 0.05) 45%, transparent 75%)',
         }}
         aria-hidden="true"
       />
@@ -80,7 +80,7 @@ export default function DonateFinaleSection({
             onClick={onDonateClick}
             variant="primary"
             size="lg"
-            className="shadow-[0_8px_30px_rgba(249,115,22,0.4)]"
+            className="shadow-[0_8px_30px_rgba(151, 11, 204,0.4)]"
           >
             DONATE NOW
           </FigmaButton>

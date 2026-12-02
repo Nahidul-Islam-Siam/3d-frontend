@@ -61,7 +61,7 @@ export function TheHeartOfLabSection({
               </p>
               <p
                 style={{ fontFamily: "'Playfair Display', Georgia, serif" }}
-                className="pt-2 font-bold text-[#F97316] text-[16px] sm:text-[17px] lg:text-[18px] leading-snug tracking-tight"
+                className="pt-2 font-bold text-[#970BCC] text-[16px] sm:text-[17px] lg:text-[18px] leading-snug tracking-tight"
               >
                 A person. And that person matters.
               </p>

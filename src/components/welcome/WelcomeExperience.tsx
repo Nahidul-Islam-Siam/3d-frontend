@@ -313,7 +313,7 @@ export default function WelcomeExperience({ onEnterHallway: _onEnterHallway }: W
               aria-label={isMuted ? "Unmute Welcome Video" : "Mute Welcome Video"}
               className={`flex items-center gap-2 px-3.5 sm:px-4 py-2 rounded-full text-xs sm:text-[13px] font-sans font-semibold tracking-wide uppercase transition-all backdrop-blur-md shadow-2xl cursor-pointer ${
                 isMuted
-                  ? 'bg-gradient-to-r from-[#F97316] to-[#ea580c] text-white shadow-[0_0_25px_rgba(249,115,22,0.6)] hover:scale-105 animate-pulse'
+                  ? 'bg-gradient-to-r from-[#970BCC] to-[#7E09AB] text-white shadow-[0_0_25px_rgba(151, 11, 204,0.6)] hover:scale-105 animate-pulse'
                   : 'bg-black/70 hover:bg-black/90 text-white border border-white/30 hover:border-white/60'
               }`}
             >
@@ -324,7 +324,7 @@ export default function WelcomeExperience({ onEnterHallway: _onEnterHallway }: W
                 </>
               ) : (
                 <>
-                  <Volume2 className="w-4 h-4 text-[#F97316]" />
+                  <Volume2 className="w-4 h-4 text-[#970BCC]" />
                   <span>Sound On</span>
                 </>
               )}
@@ -349,7 +349,7 @@ export default function WelcomeExperience({ onEnterHallway: _onEnterHallway }: W
                     transition={{ duration: 0.4 }}
                     className="absolute pointer-events-none w-20 h-20 rounded-full bg-black/60 backdrop-blur-md border border-white/20 flex items-center justify-center text-white shadow-2xl"
                   >
-                    {isPlaying ? <Play className="w-8 h-8 ml-1 text-[#F97316]" /> : <Pause className="w-8 h-8 text-white" />}
+                    {isPlaying ? <Play className="w-8 h-8 ml-1 text-[#970BCC]" /> : <Pause className="w-8 h-8 text-white" />}
                   </motion.div>
                 )}
               </AnimatePresence>
@@ -374,7 +374,7 @@ export default function WelcomeExperience({ onEnterHallway: _onEnterHallway }: W
                     aria-label="Play video"
                     className="absolute z-20 w-16 h-16 md:w-20 md:h-20 rounded-full bg-black/60 hover:bg-black/80 border border-white/30 backdrop-blur-md text-white flex items-center justify-center shadow-2xl transition-transform hover:scale-110"
                   >
-                    <Play className="w-7 h-7 md:w-9 md:h-9 translate-x-0.5 text-[#F97316]" />
+                    <Play className="w-7 h-7 md:w-9 md:h-9 translate-x-0.5 text-[#970BCC]" />
                   </motion.button>
                 )}
               </AnimatePresence>
@@ -396,9 +396,9 @@ export default function WelcomeExperience({ onEnterHallway: _onEnterHallway }: W
                     step={0.1}
                     value={currentTime}
                     onChange={handleSeek}
-                    className="w-full h-1.5 bg-white/20 rounded-full appearance-none cursor-pointer accent-[#F97316] hover:h-2 transition-all"
+                    className="w-full h-1.5 bg-white/20 rounded-full appearance-none cursor-pointer accent-[#970BCC] hover:h-2 transition-all"
                     style={{
-                      background: `linear-gradient(to right, #F97316 0%, #F97316 ${progressPercent}%, rgba(255,255,255,0.2) ${progressPercent}%, rgba(255,255,255,0.2) 100%)`
+                      background: `linear-gradient(to right, #970BCC 0%, #970BCC ${progressPercent}%, rgba(255,255,255,0.2) ${progressPercent}%, rgba(255,255,255,0.2) 100%)`
                     }}
                   />
                 </div>
@@ -427,7 +427,7 @@ export default function WelcomeExperience({ onEnterHallway: _onEnterHallway }: W
                       aria-label={isMuted ? "Unmute" : "Mute"}
                       className="p-1.5 hover:text-white transition-colors"
                     >
-                      {isMuted ? <VolumeX className="w-4 h-4 text-orange-400" /> : <Volume2 className="w-4 h-4" />}
+                      {isMuted ? <VolumeX className="w-4 h-4 text-purple-400" /> : <Volume2 className="w-4 h-4" />}
                     </button>
 
                     <span className="font-mono text-[11px] text-stone-400">

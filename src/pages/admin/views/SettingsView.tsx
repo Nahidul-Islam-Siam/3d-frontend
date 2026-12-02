@@ -630,7 +630,7 @@ export default function SettingsView({
                       <Avatar
                         size={120}
                         style={{
-                          backgroundColor: '#F97316',
+                          backgroundColor: '#970BCC',
                           fontSize: 34,
                           fontWeight: 700,
                           border: '3px solid #F1F5F9',
@@ -847,12 +847,12 @@ export default function SettingsView({
                       htmlType="submit"
                       loading={savingProfile}
                       style={{
-                        backgroundColor: '#F97316',
+                        backgroundColor: '#970BCC',
                         borderRadius: 10,
                         height: 44,
                         padding: '0 28px',
                         fontWeight: 600,
-                        boxShadow: '0 2px 10px rgba(249,115,22,0.3)',
+                        boxShadow: '0 2px 10px rgba(151, 11, 204,0.3)',
                       }}
                     >
                       Save Changes
@@ -985,12 +985,12 @@ export default function SettingsView({
                   htmlType="submit"
                   loading={savingPassword}
                   style={{
-                    backgroundColor: '#F97316',
+                    backgroundColor: '#970BCC',
                     borderRadius: 10,
                     height: 44,
                     padding: '0 28px',
                     fontWeight: 600,
-                    boxShadow: '0 2px 10px rgba(249,115,22,0.3)',
+                    boxShadow: '0 2px 10px rgba(151, 11, 204,0.3)',
                   }}
                 >
                   Update Password

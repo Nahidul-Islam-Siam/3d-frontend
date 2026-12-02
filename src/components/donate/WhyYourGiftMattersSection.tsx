@@ -74,14 +74,14 @@ export default function WhyYourGiftMattersSection() {
         <div 
           className="absolute top-1/4 left-1/2 -translate-x-1/2 w-[800px] lg:w-[1100px] h-[800px] lg:h-[1100px] rounded-full pointer-events-none"
           style={{
-            background: 'radial-gradient(circle, rgba(249, 115, 22, 0.16) 0%, rgba(217, 119, 6, 0.06) 45%, transparent 70%)',
+            background: 'radial-gradient(circle, rgba(151, 11, 204, 0.16) 0%, rgba(217, 119, 6, 0.06) 45%, transparent 70%)',
             filter: 'blur(90px)',
           }}
         />
         <div 
           className="absolute bottom-1/4 right-1/4 w-[600px] h-[600px] rounded-full pointer-events-none"
           style={{
-            background: 'radial-gradient(circle, rgba(249, 115, 22, 0.1) 0%, transparent 65%)',
+            background: 'radial-gradient(circle, rgba(151, 11, 204, 0.1) 0%, transparent 65%)',
             filter: 'blur(80px)',
           }}
         />
@@ -116,7 +116,7 @@ export default function WhyYourGiftMattersSection() {
                       className="absolute w-[280px] h-[280px] rounded-full pointer-events-none"
                       style={{
                         background:
-                          'radial-gradient(circle, rgba(249, 115, 22, 0.45) 0%, rgba(217, 119, 6, 0.15) 45%, transparent 70%)',
+                          'radial-gradient(circle, rgba(151, 11, 204, 0.45) 0%, rgba(217, 119, 6, 0.15) 45%, transparent 70%)',
                         filter: 'blur(35px)',
                       }}
                       aria-hidden="true"

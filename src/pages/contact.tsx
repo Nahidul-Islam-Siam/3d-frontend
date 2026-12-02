@@ -67,7 +67,7 @@ export default function Contact() {
       <div className="min-h-screen bg-[#FAF4E6] text-[#2C261E] pt-28 pb-24 px-6 sm:px-10 lg:px-16">
         <div className="max-w-6xl mx-auto space-y-14">
           <div className="text-center max-w-3xl mx-auto space-y-4">
-            <span className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-orange-100 border border-orange-200 text-[#EA580C] text-xs font-semibold uppercase tracking-widest">
+            <span className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-purple-100 border border-purple-200 text-[#7E09AB] text-xs font-semibold uppercase tracking-widest">
               <HeartHandshake className="w-3.5 h-3.5" /> Live Achieve Believe
             </span>
             <h1
@@ -119,7 +119,7 @@ export default function Contact() {
                       setIsSubmitted(false);
                       setFormState((prev) => ({ ...prev, message: '' }));
                     }}
-                    className="px-6 py-2.5 rounded-full bg-[#F97316] hover:bg-[#ea580c] text-white text-xs font-semibold uppercase tracking-wider cursor-pointer"
+                    className="px-6 py-2.5 rounded-full bg-[#970BCC] hover:bg-[#7E09AB] text-white text-xs font-semibold uppercase tracking-wider cursor-pointer"
                   >
                     Send Another Note
                   </button>
@@ -195,7 +195,7 @@ export default function Contact() {
                           subject: matched?.defaultSubject || formState.subject,
                         });
                       }}
-                      className="w-full px-3 py-2 rounded-md border border-[#e0cfaf] bg-[#FAF4E6]/50 text-sm text-[#2C261E] focus:outline-none focus:ring-2 focus:ring-[#F97316]"
+                      className="w-full px-3 py-2 rounded-md border border-[#e0cfaf] bg-[#FAF4E6]/50 text-sm text-[#2C261E] focus:outline-none focus:ring-2 focus:ring-[#970BCC]"
                     >
                       {categoryOptions.map((opt) => (
                         <option key={opt.value} value={opt.value}>
@@ -233,7 +233,7 @@ export default function Contact() {
                   <button
                     type="submit"
                     disabled={isSubmitting}
-                    className="w-full py-3.5 rounded-full bg-[#F97316] hover:bg-[#ea580c] disabled:opacity-60 text-white font-semibold text-xs uppercase tracking-wider transition-all shadow-lg flex items-center justify-center gap-2 cursor-pointer"
+                    className="w-full py-3.5 rounded-full bg-[#970BCC] hover:bg-[#7E09AB] disabled:opacity-60 text-white font-semibold text-xs uppercase tracking-wider transition-all shadow-lg flex items-center justify-center gap-2 cursor-pointer"
                   >
                     <span>{isSubmitting ? 'Sending...' : 'Send Message'}</span>
                     <Send className="w-4 h-4" />
@@ -257,14 +257,14 @@ export default function Contact() {
 
                 <div className="space-y-4 pt-2">
                   <div className="flex items-start gap-3">
-                    <Mail className="w-5 h-5 text-[#F97316] shrink-0 mt-0.5" />
+                    <Mail className="w-5 h-5 text-[#970BCC] shrink-0 mt-0.5" />
                     <div>
                       <p className="text-xs font-semibold uppercase tracking-wider text-stone-400">Email</p>
                       <p className="text-sm text-white">info@liveachievebelieve.org</p>
                     </div>
                   </div>
                   <div className="flex items-start gap-3">
-                    <MapPin className="w-5 h-5 text-[#F97316] shrink-0 mt-0.5" />
+                    <MapPin className="w-5 h-5 text-[#970BCC] shrink-0 mt-0.5" />
                     <div>
                       <p className="text-xs font-semibold uppercase tracking-wider text-stone-400">Region</p>
                       <p className="text-sm text-white">Hillsborough County & Tampa Bay, FL</p>
@@ -275,7 +275,7 @@ export default function Contact() {
                 <div className="pt-4 border-t border-white/10 flex flex-wrap gap-3">
                   <Link
                     to="/suicide-awareness-showdown"
-                    className="px-4 py-2 rounded-full bg-[#F97316] hover:bg-[#ea580c] text-white text-xs font-semibold uppercase tracking-wider"
+                    className="px-4 py-2 rounded-full bg-[#970BCC] hover:bg-[#7E09AB] text-white text-xs font-semibold uppercase tracking-wider"
                   >
                     Showdown Forms
                   </Link>

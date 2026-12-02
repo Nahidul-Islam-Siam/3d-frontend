@@ -152,7 +152,7 @@ export default function WhereDoYouSeeSection({
       >
         {/* ─── Ambient Subtle Topographic & Warm Glow Background ─── */}
         <div className="absolute inset-0 pointer-events-none opacity-20 bg-[radial-gradient(ellipse_at_top,_var(--tw-gradient-stops))] from-amber-900/30 via-transparent to-transparent" />
-        <div className="absolute top-1/4 left-1/4 w-[700px] h-[450px] bg-[#F97316]/10 rounded-full blur-[150px] pointer-events-none" />
+        <div className="absolute top-1/4 left-1/4 w-[700px] h-[450px] bg-[#970BCC]/10 rounded-full blur-[150px] pointer-events-none" />
 
         {/* ─── Centered Main Heading with Generous Vertical Spacing & Line Gap ─── */}
         <div className="w-full max-w-[1400px] mx-auto px-6 sm:px-12 text-center pt-8 sm:pt-12 lg:pt-14 pb-4 sm:pb-6 relative z-10 shrink-0">
@@ -174,14 +174,14 @@ export default function WhereDoYouSeeSection({
             {pathwayCards.map((card, idx) => (
               <div
                 key={idx}
-                className="relative shrink-0 w-[320px] sm:w-[480px] md:w-[540px] lg:w-[614px] h-[280px] sm:h-[305px] lg:h-[324px] rounded-[24px] sm:rounded-[28px] lg:rounded-[32px] overflow-hidden border border-white/15 bg-gradient-to-br from-[#23170E]/85 via-[#180F08]/85 to-[#100904]/90 backdrop-blur-md shadow-[0_20px_50px_rgba(0,0,0,0.6)] hover:border-orange-500/40 transition-all duration-300 group cursor-default"
+                className="relative shrink-0 w-[320px] sm:w-[480px] md:w-[540px] lg:w-[614px] h-[280px] sm:h-[305px] lg:h-[324px] rounded-[24px] sm:rounded-[28px] lg:rounded-[32px] overflow-hidden border border-white/15 bg-gradient-to-br from-[#23170E]/85 via-[#180F08]/85 to-[#100904]/90 backdrop-blur-md shadow-[0_20px_50px_rgba(0,0,0,0.6)] hover:border-purple-500/40 transition-all duration-300 group cursor-default"
               >
                 {/* Left Narrative & Call to Action */}
                 <div className="w-full max-w-[58%] sm:max-w-[54%] h-full flex flex-col justify-between p-6 sm:p-8 lg:p-9 relative z-10 text-left">
                   <div>
                     <h3
                       style={{ fontFamily: "'Playfair Display', Georgia, serif" }}
-                      className="text-2xl sm:text-[28px] lg:text-[32px] font-bold text-white tracking-wide leading-tight group-hover:text-orange-100 transition-colors"
+                      className="text-2xl sm:text-[28px] lg:text-[32px] font-bold text-white tracking-wide leading-tight group-hover:text-purple-100 transition-colors"
                     >
                       {card.title}
                     </h3>

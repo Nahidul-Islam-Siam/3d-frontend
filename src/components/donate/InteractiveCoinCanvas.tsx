@@ -437,7 +437,7 @@ export default function InteractiveCoinCanvas({
 
       {/* ─── Side Indicator Badge (Heads / Tails) ─── */}
       <div className="relative z-20 flex items-center gap-2 mb-3 px-3 py-1 rounded-full bg-white/5 border border-white/10 text-xs font-sans text-stone-300">
-        <Eye className="w-3.5 h-3.5 text-[#F97316]" />
+        <Eye className="w-3.5 h-3.5 text-[#970BCC]" />
         <span>Currently Viewing:</span>
         <strong className="text-white uppercase tracking-wider font-serif">
           {currentSide === 'heads' ? 'Heads (Liberty Profile)' : 'Tails (Heraldic Eagle)'}
@@ -452,7 +452,7 @@ export default function InteractiveCoinCanvas({
           type="button"
           onClick={() => flipActionRef.current()}
           disabled={isFlipping}
-          className="group inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-[#F97316] hover:bg-[#ea580c] text-white text-xs sm:text-sm font-serif font-bold shadow-[0_8px_25px_rgba(249,115,22,0.4)] transition-all duration-300 hover:scale-105 active:scale-95 disabled:opacity-60 cursor-pointer"
+          className="group inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-[#970BCC] hover:bg-[#7E09AB] text-white text-xs sm:text-sm font-serif font-bold shadow-[0_8px_25px_rgba(151, 11, 204,0.4)] transition-all duration-300 hover:scale-105 active:scale-95 disabled:opacity-60 cursor-pointer"
         >
           <RotateCw
             className={`w-4 h-4 text-white transition-transform duration-700 ${
@@ -490,7 +490,7 @@ export default function InteractiveCoinCanvas({
 
         {/* Drag Hint */}
         <div className="hidden sm:inline-flex items-center gap-1.5 px-3.5 py-2 rounded-full bg-white/5 border border-white/10 text-white/60 text-xs font-sans">
-          <Hand className="w-3.5 h-3.5 text-[#F97316]" />
+          <Hand className="w-3.5 h-3.5 text-[#970BCC]" />
           <span>Drag 360°</span>
         </div>
 
@@ -503,7 +503,7 @@ export default function InteractiveCoinCanvas({
           aria-label="Toggle coin sound"
         >
           {soundEnabled ? (
-            <Volume2 className="w-3.5 h-3.5 text-[#F97316]" />
+            <Volume2 className="w-3.5 h-3.5 text-[#970BCC]" />
           ) : (
             <VolumeX className="w-3.5 h-3.5 text-stone-400" />
           )}

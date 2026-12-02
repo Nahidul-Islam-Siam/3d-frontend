@@ -87,7 +87,7 @@ export default function PublicUpcomingEventsStrip({
     <div className={`w-full space-y-5 ${className}`}>
       <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-2 border-t border-white/15 pt-6">
         <div>
-          <span className="text-[11px] font-semibold uppercase tracking-[0.2em] text-[#FDBA74]">
+          <span className="text-[11px] font-semibold uppercase tracking-[0.2em] text-[#D8B4FE]">
             Live Community Gatherings
           </span>
           <h3
@@ -110,7 +110,7 @@ export default function PublicUpcomingEventsStrip({
           return (
             <article
               key={evt.id}
-              className="rounded-2xl bg-[#1A0B28]/90 border border-purple-500/25 overflow-hidden flex flex-col justify-between shadow-xl hover:border-[#F97316]/50 transition-colors"
+              className="rounded-2xl bg-[#1A0B28]/90 border border-purple-500/25 overflow-hidden flex flex-col justify-between shadow-xl hover:border-[#970BCC]/50 transition-colors"
             >
               <div>
                 {evt.image_url && (
@@ -128,7 +128,7 @@ export default function PublicUpcomingEventsStrip({
 
                 <div className="p-5 space-y-3">
                   <div className="flex items-center justify-between gap-2 flex-wrap">
-                    <span className="px-2.5 py-0.5 rounded-full text-[11px] font-semibold bg-[#F97316]/20 text-[#FDBA74] border border-[#F97316]/40">
+                    <span className="px-2.5 py-0.5 rounded-full text-[11px] font-semibold bg-[#970BCC]/20 text-[#D8B4FE] border border-[#970BCC]/40">
                       {evt.category || 'Community Gathering'}
                     </span>
                     <span
@@ -151,24 +151,24 @@ export default function PublicUpcomingEventsStrip({
 
                   <div className="space-y-1.5 text-xs text-stone-300 font-sans">
                     <div className="flex items-center gap-2">
-                      <Calendar className="w-3.5 h-3.5 text-[#FDBA74] shrink-0" aria-hidden="true" />
+                      <Calendar className="w-3.5 h-3.5 text-[#D8B4FE] shrink-0" aria-hidden="true" />
                       <span>{evt.event_date}</span>
                     </div>
                     <div className="flex items-center gap-2">
-                      <Clock className="w-3.5 h-3.5 text-[#FDBA74] shrink-0" aria-hidden="true" />
+                      <Clock className="w-3.5 h-3.5 text-[#D8B4FE] shrink-0" aria-hidden="true" />
                       <span>{evt.start_time} – {evt.end_time}</span>
                     </div>
                     <div className="flex items-center gap-2">
-                      <MapPin className="w-3.5 h-3.5 text-[#FDBA74] shrink-0" aria-hidden="true" />
+                      <MapPin className="w-3.5 h-3.5 text-[#D8B4FE] shrink-0" aria-hidden="true" />
                       <span>{evt.location}</span>
                     </div>
                     <div className="flex items-center justify-between pt-1">
                       <span className="inline-flex items-center gap-1.5">
-                        <Users className="w-3.5 h-3.5 text-[#FDBA74]" aria-hidden="true" />
+                        <Users className="w-3.5 h-3.5 text-[#D8B4FE]" aria-hidden="true" />
                         <span>{isFull ? 'Full capacity reached' : `${remaining} of ${evt.capacity} seats left`}</span>
                       </span>
                       <span className="inline-flex items-center gap-1 font-semibold text-white">
-                        <Ticket className="w-3.5 h-3.5 text-[#FDBA74]" aria-hidden="true" />
+                        <Ticket className="w-3.5 h-3.5 text-[#D8B4FE]" aria-hidden="true" />
                         {evt.ticket_type === 'Paid Ticket' && evt.price ? `$${evt.price}` : evt.ticket_type || 'Free RSVP'}
                       </span>
                     </div>
@@ -185,7 +185,7 @@ export default function PublicUpcomingEventsStrip({
                   className={`flex-1 py-2.5 px-4 rounded-full text-xs font-semibold uppercase tracking-wider transition-all cursor-pointer ${
                     isFull
                       ? 'bg-stone-700 text-stone-400 cursor-not-allowed'
-                      : 'bg-[#C2410C] hover:bg-[#9A3412] text-white shadow-lg'
+                      : 'bg-[#660992] hover:bg-[#5D0A83] text-white shadow-lg'
                   }`}
                 >
                   {isFull ? 'Sold Out' : 'RSVP / Reserve Seat'}
@@ -224,7 +224,7 @@ export default function PublicUpcomingEventsStrip({
           <div className="rounded-2xl bg-[#1D0E2B] border border-purple-400/35 text-white p-6 sm:p-7 shadow-2xl space-y-5">
             <div className="flex items-start justify-between gap-4 border-b border-white/10 pb-3">
               <div>
-                <p className="text-[11px] uppercase tracking-widest text-[#FDBA74] font-semibold">
+                <p className="text-[11px] uppercase tracking-widest text-[#D8B4FE] font-semibold">
                   Community Event RSVP
                 </p>
                 <h3
@@ -255,7 +255,7 @@ export default function PublicUpcomingEventsStrip({
                 <button
                   type="button"
                   onClick={closeRsvpModal}
-                  className="px-5 py-2 rounded-full bg-[#C2410C] hover:bg-[#9A3412] text-white text-xs font-semibold uppercase tracking-wider cursor-pointer"
+                  className="px-5 py-2 rounded-full bg-[#660992] hover:bg-[#5D0A83] text-white text-xs font-semibold uppercase tracking-wider cursor-pointer"
                 >
                   Done
                 </button>
@@ -270,7 +270,7 @@ export default function PublicUpcomingEventsStrip({
 
                 <div>
                   <label htmlFor="rsvp-guest-name" className="block text-xs font-semibold text-stone-200 mb-1">
-                    Full Name <span className="text-[#FDBA74]">*</span>
+                    Full Name <span className="text-[#D8B4FE]">*</span>
                   </label>
                   <input
                     id="rsvp-guest-name"
@@ -279,14 +279,14 @@ export default function PublicUpcomingEventsStrip({
                     value={guestName}
                     onChange={(e) => setGuestName(e.target.value)}
                     placeholder="Jordan Taylor"
-                    className="w-full px-3.5 py-2.5 rounded-lg bg-black/40 border border-white/20 text-sm text-white placeholder:text-stone-400 focus:outline-none focus:border-[#F97316]"
+                    className="w-full px-3.5 py-2.5 rounded-lg bg-black/40 border border-white/20 text-sm text-white placeholder:text-stone-400 focus:outline-none focus:border-[#970BCC]"
                   />
                 </div>
 
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
                   <div>
                     <label htmlFor="rsvp-guest-email" className="block text-xs font-semibold text-stone-200 mb-1">
-                      Email Address <span className="text-[#FDBA74]">*</span>
+                      Email Address <span className="text-[#D8B4FE]">*</span>
                     </label>
                     <input
                       id="rsvp-guest-email"
@@ -295,7 +295,7 @@ export default function PublicUpcomingEventsStrip({
                       value={guestEmail}
                       onChange={(e) => setGuestEmail(e.target.value)}
                       placeholder="jordan@example.com"
-                      className="w-full px-3.5 py-2.5 rounded-lg bg-black/40 border border-white/20 text-sm text-white placeholder:text-stone-400 focus:outline-none focus:border-[#F97316]"
+                      className="w-full px-3.5 py-2.5 rounded-lg bg-black/40 border border-white/20 text-sm text-white placeholder:text-stone-400 focus:outline-none focus:border-[#970BCC]"
                     />
                   </div>
                   <div>
@@ -308,7 +308,7 @@ export default function PublicUpcomingEventsStrip({
                       value={guestPhone}
                       onChange={(e) => setGuestPhone(e.target.value)}
                       placeholder="(555) 123-4567"
-                      className="w-full px-3.5 py-2.5 rounded-lg bg-black/40 border border-white/20 text-sm text-white placeholder:text-stone-400 focus:outline-none focus:border-[#F97316]"
+                      className="w-full px-3.5 py-2.5 rounded-lg bg-black/40 border border-white/20 text-sm text-white placeholder:text-stone-400 focus:outline-none focus:border-[#970BCC]"
                     />
                   </div>
                 </div>
@@ -324,7 +324,7 @@ export default function PublicUpcomingEventsStrip({
                     max={Math.max(1, (activeEvent.capacity || 10) - (activeEvent.rsvps_count || 0))}
                     value={tickets}
                     onChange={(e) => setTickets(Math.max(1, Number(e.target.value) || 1))}
-                    className="w-full px-3.5 py-2.5 rounded-lg bg-black/40 border border-white/20 text-sm text-white focus:outline-none focus:border-[#F97316]"
+                    className="w-full px-3.5 py-2.5 rounded-lg bg-black/40 border border-white/20 text-sm text-white focus:outline-none focus:border-[#970BCC]"
                   />
                 </div>
 
@@ -338,7 +338,7 @@ export default function PublicUpcomingEventsStrip({
                     value={notes}
                     onChange={(e) => setNotes(e.target.value)}
                     placeholder="Optional dietary or seating notes..."
-                    className="w-full px-3.5 py-2 rounded-lg bg-black/40 border border-white/20 text-sm text-white placeholder:text-stone-400 focus:outline-none focus:border-[#F97316]"
+                    className="w-full px-3.5 py-2 rounded-lg bg-black/40 border border-white/20 text-sm text-white placeholder:text-stone-400 focus:outline-none focus:border-[#970BCC]"
                   />
                 </div>
 
@@ -353,7 +353,7 @@ export default function PublicUpcomingEventsStrip({
                   <button
                     type="submit"
                     disabled={submitting}
-                    className="px-6 py-2.5 rounded-full bg-[#C2410C] hover:bg-[#9A3412] disabled:opacity-60 text-white text-xs font-semibold uppercase tracking-wider cursor-pointer"
+                    className="px-6 py-2.5 rounded-full bg-[#660992] hover:bg-[#5D0A83] disabled:opacity-60 text-white text-xs font-semibold uppercase tracking-wider cursor-pointer"
                   >
                     {submitting ? 'Reserving...' : 'Confirm Seat'}
                   </button>

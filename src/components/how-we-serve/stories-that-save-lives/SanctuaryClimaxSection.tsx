@@ -91,7 +91,7 @@ export default function SanctuaryClimaxSection() {
         >
           <span
             style={{ fontFamily: "'Playfair Display', Georgia, serif" }}
-            className="text-6xl sm:text-7xl md:text-8xl lg:text-[96px] font-bold tracking-tight text-[#F97316] select-none leading-none drop-shadow-[0_4px_24px_rgba(249,115,22,0.22)]"
+            className="text-6xl sm:text-7xl md:text-8xl lg:text-[96px] font-bold tracking-tight text-[#970BCC] select-none leading-none drop-shadow-[0_4px_24px_rgba(151, 11, 204,0.22)]"
           >
             YOU.
           </span>
@@ -123,7 +123,7 @@ export default function SanctuaryClimaxSection() {
             <p>Every act of kindness has the power to remind someone they matter.</p>
           </div>
 
-          <p className="text-[#F97316] text-xs sm:text-sm font-sans font-medium pt-3">
+          <p className="text-[#970BCC] text-xs sm:text-sm font-sans font-medium pt-3">
             The next chapter of someone else&apos;s story...
             <br />
             may begin with us.

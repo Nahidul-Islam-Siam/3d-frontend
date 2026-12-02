@@ -51,13 +51,13 @@ export default function MovementTitleSection({
           </span>
           <span 
             style={{
-              color: '#F97316',
+              color: '#970BCC',
               fontFamily: "'Playfair Display', Georgia, serif",
               fontSize: 'inherit',
               lineHeight: 'inherit',
               fontWeight: 900,
             }}
-            className="block text-[#F97316]"
+            className="block text-[#970BCC]"
           >
             MOVEMENT
           </span>

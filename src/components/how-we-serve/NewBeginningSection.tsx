@@ -26,7 +26,7 @@ export default function NewBeginningSection({
         className="absolute inset-0 pointer-events-none"
         style={{
           background:
-            'radial-gradient(ellipse at 50% 0%, rgba(249, 115, 22, 0.14) 0%, transparent 65%)',
+            'radial-gradient(ellipse at 50% 0%, rgba(151, 11, 204, 0.14) 0%, transparent 65%)',
         }}
         aria-hidden="true"
       />
@@ -41,7 +41,7 @@ export default function NewBeginningSection({
             transition={{ duration: 0.75 }}
             className="lg:col-span-6 space-y-5 text-left"
           >
-            <span className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#F97316]/15 border border-[#F97316]/35 text-[#F97316] text-xs font-semibold uppercase tracking-widest">
+            <span className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#970BCC]/15 border border-[#970BCC]/35 text-[#970BCC] text-xs font-semibold uppercase tracking-widest">
               <PackageCheck className="w-3.5 h-3.5" /> Door 5: {content.title}
             </span>
 
@@ -74,7 +74,7 @@ export default function NewBeginningSection({
             className="lg:col-span-6 rounded-3xl bg-white/5 border border-white/10 p-7 sm:p-9 space-y-6 text-left backdrop-blur-sm"
           >
             <div>
-              <h3 className="text-xs uppercase tracking-widest font-bold text-[#F97316] mb-2">
+              <h3 className="text-xs uppercase tracking-widest font-bold text-[#970BCC] mb-2">
                 What We Do
               </h3>
               <p className="text-sm sm:text-base text-stone-300 leading-relaxed">
@@ -98,7 +98,7 @@ export default function NewBeginningSection({
                   to={cta.href}
                   className={`inline-flex items-center gap-2 px-5 py-2.5 rounded-full text-xs font-semibold uppercase tracking-wider transition-all ${
                     cta.primary
-                      ? 'bg-[#F97316] hover:bg-[#ea580c] text-white shadow-lg'
+                      ? 'bg-[#970BCC] hover:bg-[#7E09AB] text-white shadow-lg'
                       : 'bg-white/10 hover:bg-white/20 border border-white/20 text-white'
                   }`}
                 >
@@ -112,7 +112,7 @@ export default function NewBeginningSection({
 
         {/* One Mission. Many Expressions. Climax */}
         <div className="rounded-3xl bg-[#FAF4E6] text-[#1C140D] p-8 sm:p-12 lg:p-16 text-center space-y-6 shadow-2xl">
-          <div className="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.25em] text-[#EA580C]">
+          <div className="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.25em] text-[#7E09AB]">
             <Sparkles className="w-3.5 h-3.5" />
             <span>{oneMissionManyExpressions.lead}</span>
           </div>
@@ -130,7 +130,7 @@ export default function NewBeginningSection({
 
           <p
             style={{ fontFamily: "'Playfair Display', Georgia, serif" }}
-            className="text-lg sm:text-xl font-bold text-[#F97316] tracking-wide"
+            className="text-lg sm:text-xl font-bold text-[#970BCC] tracking-wide"
           >
             {oneMissionManyExpressions.mantra.join(' ')}
           </p>
@@ -146,7 +146,7 @@ export default function NewBeginningSection({
                 to={cta.href}
                 className={`px-6 py-3 rounded-full text-xs font-semibold uppercase tracking-wider transition-all ${
                   cta.primary
-                    ? 'bg-[#F97316] hover:bg-[#ea580c] text-white shadow-md'
+                    ? 'bg-[#970BCC] hover:bg-[#7E09AB] text-white shadow-md'
                     : 'border border-[#D4C3A3] text-[#18181B] hover:bg-[#f1e5cd]'
                 }`}
               >

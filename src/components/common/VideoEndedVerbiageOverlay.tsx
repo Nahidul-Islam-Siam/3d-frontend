@@ -49,7 +49,7 @@ export default function VideoEndedVerbiageOverlay({
             className="max-w-3xl mx-auto space-y-5"
           >
             {eyebrow && (
-              <span className="inline-block text-xs uppercase tracking-[0.28em] font-semibold text-[#F97316]">
+              <span className="inline-block text-xs uppercase tracking-[0.28em] font-semibold text-[#970BCC]">
                 {eyebrow}
               </span>
             )}

@@ -41,7 +41,7 @@ export function NeedSomeoneToTalkToSection({
                 the United States, call or{" "}
                 <a
                   href="sms:988"
-                  className="font-bold text-[#F97316] underline hover:text-[#EA580C] transition-colors"
+                  className="font-bold text-[#970BCC] underline hover:text-[#7E09AB] transition-colors"
                 >
                   text 988
                 </a>{" "}
@@ -52,14 +52,14 @@ export function NeedSomeoneToTalkToSection({
                 Veterans and service members can{" "}
                 <a
                   href="tel:988"
-                  className="font-bold text-[#F97316] underline hover:text-[#EA580C] transition-colors"
+                  className="font-bold text-[#970BCC] underline hover:text-[#7E09AB] transition-colors"
                 >
                   call 988
                 </a>{" "}
                 and press 1, or{" "}
                 <a
                   href="sms:838255"
-                  className="font-bold text-[#F97316] underline hover:text-[#EA580C] transition-colors"
+                  className="font-bold text-[#970BCC] underline hover:text-[#7E09AB] transition-colors"
                 >
                   text 838255
                 </a>
@@ -70,7 +70,7 @@ export function NeedSomeoneToTalkToSection({
                 If you or someone else is in immediate danger, call{" "}
                 <a
                   href="tel:911"
-                  className="font-bold text-[#F97316] underline hover:text-[#EA580C] transition-colors"
+                  className="font-bold text-[#970BCC] underline hover:text-[#7E09AB] transition-colors"
                 >
                   911
                 </a>
@@ -81,7 +81,7 @@ export function NeedSomeoneToTalkToSection({
             {/* Italic Affirmation Note in Orange */}
             <p
               style={{ fontFamily: "'Playfair Display', Georgia, serif" }}
-              className="italic text-sm sm:text-base lg:text-[17px] font-medium text-[#F97316] mt-5 sm:mt-6"
+              className="italic text-sm sm:text-base lg:text-[17px] font-medium text-[#970BCC] mt-5 sm:mt-6"
             >
               Your life matters. Support is available.
             </p>

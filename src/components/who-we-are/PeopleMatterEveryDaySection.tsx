@@ -110,18 +110,18 @@ export default function PeopleMatterEveryDaySection({
                       key={pill.id}
                       className={`inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full transition-colors duration-200 ${
                         pill.highlight
-                          ? 'bg-[#F97316]/10 border border-[#F97316]/35'
+                          ? 'bg-[#970BCC]/10 border border-[#970BCC]/35'
                           : 'bg-[#F5ECDA]/50 hover:bg-[#F5ECDA]/80 border border-[#DECDB3]'
                       }`}
                     >
                       <Icon
                         className={`w-3.5 h-3.5 shrink-0 ${
-                          pill.highlight ? 'text-[#F97316]' : 'text-[#8C7A65]'
+                          pill.highlight ? 'text-[#970BCC]' : 'text-[#8C7A65]'
                         }`}
                       />
                       <span
                         className={`font-sans text-xs sm:text-[13px] font-normal whitespace-nowrap ${
-                          pill.highlight ? 'text-[#F97316] font-medium' : 'text-[#594B3C]'
+                          pill.highlight ? 'text-[#970BCC] font-medium' : 'text-[#594B3C]'
                         }`}
                       >
                         {pill.label}
@@ -138,7 +138,7 @@ export default function PeopleMatterEveryDaySection({
                 variant="primary"
                 size="md"
                 to="/movement"
-                className="shadow-[0_6px_20px_rgba(249,115,22,0.28)]"
+                className="shadow-[0_6px_20px_rgba(151, 11, 204,0.28)]"
               >
                 Be Part Of LAB
               </FigmaButton>

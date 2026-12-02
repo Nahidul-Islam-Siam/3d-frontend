@@ -137,7 +137,7 @@ export default function FacesOfMovementSection({
       className={`relative w-full bg-[#0D0906] text-white py-20 sm:py-28 overflow-hidden select-none flex flex-col items-center justify-center ${className}`}
     >
       {/* ─── Ambient Warm Subtle Radial Glow ─── */}
-      <div className="absolute top-1/3 left-1/2 -translate-x-1/2 w-[750px] h-[420px] bg-[#F97316]/10 rounded-full blur-[140px] pointer-events-none" />
+      <div className="absolute top-1/3 left-1/2 -translate-x-1/2 w-[750px] h-[420px] bg-[#970BCC]/10 rounded-full blur-[140px] pointer-events-none" />
 
       {/* ─── Top Header (Exact Match to Figma Reference) ─── */}
       <div className="max-w-[1380px] w-full mx-auto px-6 sm:px-12 flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10 sm:mb-14 relative z-10">
@@ -267,7 +267,7 @@ export default function FacesOfMovementSection({
               onClick={() => scrollTo(dotIdx)}
               className={`transition-all duration-300 rounded-full cursor-pointer ${
                 isActive 
-                  ? 'w-7 sm:w-8 h-2 bg-[#F97316] shadow-[0_0_12px_rgba(249,115,22,0.6)]' 
+                  ? 'w-7 sm:w-8 h-2 bg-[#970BCC] shadow-[0_0_12px_rgba(151, 11, 204,0.6)]' 
                   : 'w-2 h-2 bg-white/30 hover:bg-white/60'
               }`}
             />

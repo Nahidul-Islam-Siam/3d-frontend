@@ -16,7 +16,7 @@ export default function WelcomeHomeSection({
       className={`relative w-full bg-[#FAF4E6] flex items-center justify-center py-20 sm:py-24 lg:py-28 px-6 text-center overflow-hidden ${className}`}
     >
       <div className="max-w-[720px] w-full mx-auto space-y-6">
-        <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-orange-100/70 border border-orange-200/80 text-xs font-serif text-[#F97316] uppercase tracking-wider">
+        <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-purple-100/70 border border-purple-200/80 text-xs font-serif text-[#970BCC] uppercase tracking-wider">
           <Sparkles className="w-3.5 h-3.5" />
           <span>Chapter 05 — Welcome Home</span>
         </div>
@@ -26,7 +26,7 @@ export default function WelcomeHomeSection({
           className="text-3xl sm:text-4xl lg:text-[44px] font-bold text-[#18181B] tracking-tight leading-tight uppercase font-serif"
         >
           A Seat at the Table <br />
-          <span className="text-[#F97316]">Is Waiting for You.</span>
+          <span className="text-[#970BCC]">Is Waiting for You.</span>
         </h2>
 
         <p className="text-sm sm:text-base text-[#6E6259] font-sans leading-relaxed max-w-lg mx-auto">

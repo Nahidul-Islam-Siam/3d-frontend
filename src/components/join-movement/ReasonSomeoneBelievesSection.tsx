@@ -53,7 +53,7 @@ export default function ReasonSomeoneBelievesSection({
         
         {/* ─── Top Header: TOGETHER... & Title with Generous Vertical Line Spacing ─── */}
         <div className="max-w-3xl mx-auto text-center">
-          <span className="text-[#F97316] text-xs sm:text-[13px] font-sans tracking-[0.24em] uppercase font-semibold block mb-3 sm:mb-4">
+          <span className="text-[#970BCC] text-xs sm:text-[13px] font-sans tracking-[0.24em] uppercase font-semibold block mb-3 sm:mb-4">
             TOGETHER...
           </span>
 
@@ -91,28 +91,28 @@ export default function ReasonSomeoneBelievesSection({
                     alignItems: 'center',
                     gap: '10px',
                     borderRadius: '47px',
-                    background: 'rgba(249, 115, 22, 0.15)',
-                    boxShadow: '0px 4px 20px 0px rgba(249, 115, 22, 0.22)',
-                    color: '#F97316',
+                    background: 'rgba(151, 11, 204, 0.15)',
+                    boxShadow: '0px 4px 20px 0px rgba(151, 11, 204, 0.22)',
+                    color: '#970BCC',
                     fontFamily: "'Playfair Display', Georgia, serif",
                     fontSize: '16px',
                     fontStyle: 'normal',
                     fontWeight: 700,
                     lineHeight: '24px',
                   }}
-                  className="flex items-center justify-center gap-[10px] px-6 py-4 rounded-[47px] bg-[rgba(249,115,22,0.15)] hover:bg-[rgba(249,115,22,0.25)] text-[#F97316] font-playfair font-bold text-[16px] leading-[24px] hover:scale-[1.02] hover:shadow-[0px_6px_28px_rgba(249,115,22,0.32)] transition-all duration-300 group cursor-pointer whitespace-nowrap shrink-0"
+                  className="flex items-center justify-center gap-[10px] px-6 py-4 rounded-[47px] bg-[rgba(151, 11, 204,0.15)] hover:bg-[rgba(151, 11, 204,0.25)] text-[#970BCC] font-playfair font-bold text-[16px] leading-[24px] hover:scale-[1.02] hover:shadow-[0px_6px_28px_rgba(151, 11, 204,0.32)] transition-all duration-300 group cursor-pointer whitespace-nowrap shrink-0"
                 >
-                  <Icon className="w-5 h-5 text-[#F97316] stroke-[2] shrink-0 group-hover:scale-110 transition-transform" />
+                  <Icon className="w-5 h-5 text-[#970BCC] stroke-[2] shrink-0 group-hover:scale-110 transition-transform" />
                   <span
                     style={{
-                      color: '#F97316',
+                      color: '#970BCC',
                       fontFamily: "'Playfair Display', Georgia, serif",
                       fontSize: '16px',
                       fontStyle: 'normal',
                       fontWeight: 700,
                       lineHeight: '24px',
                     }}
-                    className="font-playfair font-bold text-[16px] leading-[24px] text-[#F97316]"
+                    className="font-playfair font-bold text-[16px] leading-[24px] text-[#970BCC]"
                   >
                     {pill.label}
                   </span>
@@ -136,28 +136,28 @@ export default function ReasonSomeoneBelievesSection({
                     alignItems: 'center',
                     gap: '10px',
                     borderRadius: '47px',
-                    background: 'rgba(249, 115, 22, 0.15)',
-                    boxShadow: '0px 4px 20px 0px rgba(249, 115, 22, 0.22)',
-                    color: '#F97316',
+                    background: 'rgba(151, 11, 204, 0.15)',
+                    boxShadow: '0px 4px 20px 0px rgba(151, 11, 204, 0.22)',
+                    color: '#970BCC',
                     fontFamily: "'Playfair Display', Georgia, serif",
                     fontSize: '16px',
                     fontStyle: 'normal',
                     fontWeight: 700,
                     lineHeight: '24px',
                   }}
-                  className="flex items-center justify-center gap-[10px] px-6 py-4 rounded-[47px] bg-[rgba(249,115,22,0.15)] hover:bg-[rgba(249,115,22,0.25)] text-[#F97316] font-playfair font-bold text-[16px] leading-[24px] hover:scale-[1.02] hover:shadow-[0px_6px_28px_rgba(249,115,22,0.32)] transition-all duration-300 group cursor-pointer whitespace-nowrap shrink-0"
+                  className="flex items-center justify-center gap-[10px] px-6 py-4 rounded-[47px] bg-[rgba(151, 11, 204,0.15)] hover:bg-[rgba(151, 11, 204,0.25)] text-[#970BCC] font-playfair font-bold text-[16px] leading-[24px] hover:scale-[1.02] hover:shadow-[0px_6px_28px_rgba(151, 11, 204,0.32)] transition-all duration-300 group cursor-pointer whitespace-nowrap shrink-0"
                 >
-                  <Icon className="w-5 h-5 text-[#F97316] stroke-[2] shrink-0 group-hover:scale-110 transition-transform" />
+                  <Icon className="w-5 h-5 text-[#970BCC] stroke-[2] shrink-0 group-hover:scale-110 transition-transform" />
                   <span
                     style={{
-                      color: '#F97316',
+                      color: '#970BCC',
                       fontFamily: "'Playfair Display', Georgia, serif",
                       fontSize: '16px',
                       fontStyle: 'normal',
                       fontWeight: 700,
                       lineHeight: '24px',
                     }}
-                    className="font-playfair font-bold text-[16px] leading-[24px] text-[#F97316]"
+                    className="font-playfair font-bold text-[16px] leading-[24px] text-[#970BCC]"
                   >
                     {pill.label}
                   </span>
@@ -181,28 +181,28 @@ export default function ReasonSomeoneBelievesSection({
                     alignItems: 'center',
                     gap: '10px',
                     borderRadius: '47px',
-                    background: 'rgba(249, 115, 22, 0.15)',
-                    boxShadow: '0px 4px 20px 0px rgba(249, 115, 22, 0.22)',
-                    color: '#F97316',
+                    background: 'rgba(151, 11, 204, 0.15)',
+                    boxShadow: '0px 4px 20px 0px rgba(151, 11, 204, 0.22)',
+                    color: '#970BCC',
                     fontFamily: "'Playfair Display', Georgia, serif",
                     fontSize: '16px',
                     fontStyle: 'normal',
                     fontWeight: 700,
                     lineHeight: '24px',
                   }}
-                  className="flex items-center justify-center gap-[10px] px-6 py-4 rounded-[47px] bg-[rgba(249,115,22,0.15)] hover:bg-[rgba(249,115,22,0.25)] text-[#F97316] font-playfair font-bold text-[16px] leading-[24px] hover:scale-[1.02] hover:shadow-[0px_6px_28px_rgba(249,115,22,0.32)] transition-all duration-300 group cursor-pointer whitespace-nowrap shrink-0"
+                  className="flex items-center justify-center gap-[10px] px-6 py-4 rounded-[47px] bg-[rgba(151, 11, 204,0.15)] hover:bg-[rgba(151, 11, 204,0.25)] text-[#970BCC] font-playfair font-bold text-[16px] leading-[24px] hover:scale-[1.02] hover:shadow-[0px_6px_28px_rgba(151, 11, 204,0.32)] transition-all duration-300 group cursor-pointer whitespace-nowrap shrink-0"
                 >
-                  <Icon className="w-5 h-5 text-[#F97316] stroke-[2] shrink-0 group-hover:scale-110 transition-transform" />
+                  <Icon className="w-5 h-5 text-[#970BCC] stroke-[2] shrink-0 group-hover:scale-110 transition-transform" />
                   <span
                     style={{
-                      color: '#F97316',
+                      color: '#970BCC',
                       fontFamily: "'Playfair Display', Georgia, serif",
                       fontSize: '16px',
                       fontStyle: 'normal',
                       fontWeight: 700,
                       lineHeight: '24px',
                     }}
-                    className="font-playfair font-bold text-[16px] leading-[24px] text-[#F97316]"
+                    className="font-playfair font-bold text-[16px] leading-[24px] text-[#970BCC]"
                   >
                     {pill.label}
                   </span>

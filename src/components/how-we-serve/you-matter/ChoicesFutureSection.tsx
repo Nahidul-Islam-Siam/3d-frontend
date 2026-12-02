@@ -67,14 +67,14 @@ export default function ChoicesFutureSection() {
               }`}
             >
               {/* Step Number */}
-              <span className="text-xs sm:text-sm font-semibold tracking-widest text-[#F97316] font-sans mb-3 block">
+              <span className="text-xs sm:text-sm font-semibold tracking-widest text-[#970BCC] font-sans mb-3 block">
                 {choice.step}
               </span>
 
               {/* Action Title */}
               <h3
                 style={{ fontFamily: "'Playfair Display', Georgia, serif" }}
-                className="text-xl sm:text-2xl font-bold tracking-tight text-[#F97316] uppercase leading-none mb-3"
+                className="text-xl sm:text-2xl font-bold tracking-tight text-[#970BCC] uppercase leading-none mb-3"
               >
                 {choice.action}
               </h3>
@@ -106,7 +106,7 @@ export default function ChoicesFutureSection() {
 
           <h2
             style={{ fontFamily: "'Playfair Display', Georgia, serif" }}
-            className="text-4xl sm:text-5xl md:text-6xl lg:text-[76px] font-bold tracking-tight text-[#F97316] uppercase leading-none select-none drop-shadow-[0_4px_24px_rgba(249,115,22,0.25)]"
+            className="text-4xl sm:text-5xl md:text-6xl lg:text-[76px] font-bold tracking-tight text-[#970BCC] uppercase leading-none select-none drop-shadow-[0_4px_24px_rgba(151, 11, 204,0.25)]"
           >
             YOU MATTER.
           </h2>

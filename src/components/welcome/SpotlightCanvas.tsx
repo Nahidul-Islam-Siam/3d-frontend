@@ -65,7 +65,7 @@ function AtmosphericMotes({ count = 160, velocity = 0 }: AtmosphericMotesProps) 
       </bufferGeometry>
       <pointsMaterial
         size={0.045}
-        color="#fed7aa"
+        color="#E9D5FF"
         transparent
         opacity={0.45}
         blending={THREE.AdditiveBlending}

@@ -84,7 +84,7 @@ export function OurNameIsOurInvitationSection({
                 delay: idx * 0.1,
                 ease: [0.16, 1, 0.3, 1],
               }}
-              className="bg-[#FAF4E6]/75 backdrop-blur-xs border border-[#F4BA78] rounded-[18px] sm:rounded-[20px] p-6 sm:p-7 md:p-8 flex flex-col justify-start shadow-xs hover:border-[#F97316] transition-colors"
+              className="bg-[#FAF4E6]/75 backdrop-blur-xs border border-[#F4BA78] rounded-[18px] sm:rounded-[20px] p-6 sm:p-7 md:p-8 flex flex-col justify-start shadow-xs hover:border-[#970BCC] transition-colors"
             >
               <h3
                 style={{
@@ -112,7 +112,7 @@ export function OurNameIsOurInvitationSection({
           className="flex justify-center"
         >
           <div className="bg-[#FFF0D4] border border-[#FCE1B6] rounded-md sm:rounded-lg py-2.5 px-6 sm:px-8 text-center shadow-xs">
-            <p className="font-sans text-xs sm:text-[13px] lg:text-[14px] text-[#EA580C] font-bold tracking-wide">
+            <p className="font-sans text-xs sm:text-[13px] lg:text-[14px] text-[#7E09AB] font-bold tracking-wide">
               LIVE with purpose. ACHIEVE with determination. BELIEVE in
               what&apos;s possible.
             </p>

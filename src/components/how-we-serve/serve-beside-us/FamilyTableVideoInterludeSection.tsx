@@ -122,7 +122,7 @@ export default function FamilyTableVideoInterludeSection({
                 </>
               ) : (
                 <>
-                  <Volume2 className="w-3.5 h-3.5 text-[#F97316] animate-pulse" />
+                  <Volume2 className="w-3.5 h-3.5 text-[#970BCC] animate-pulse" />
                   <span className="text-white">Sound Active</span>
                 </>
               )}

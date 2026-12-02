@@ -57,7 +57,7 @@ export default function ExpectingYouSection() {
           <div className="lg:col-span-5 space-y-6">
             <h2 
               style={{ fontFamily: "'Playfair Display', Georgia, serif" }}
-              className="text-4xl sm:text-5xl lg:text-[50px] font-playfair font-bold text-[#F97316] tracking-tight leading-[1.06] uppercase"
+              className="text-4xl sm:text-5xl lg:text-[50px] font-playfair font-bold text-[#970BCC] tracking-tight leading-[1.06] uppercase"
             >
               WE'VE BEEN<br />EXPECTING YOU.
             </h2>
@@ -86,7 +86,7 @@ export default function ExpectingYouSection() {
             {/* Tagline */}
             <p 
               style={{ fontFamily: "'Playfair Display', Georgia, serif" }}
-              className="text-lg sm:text-xl lg:text-[22px] font-playfair  font-semibold text-[#F97316] text-left lg:text-right"
+              className="text-lg sm:text-xl lg:text-[22px] font-playfair  font-semibold text-[#970BCC] text-left lg:text-right"
             >
               Including yours.
             </p>

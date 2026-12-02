@@ -113,9 +113,9 @@ export default function OverviewView({
                 borderRadius: 9999,
                 fontSize: 12,
                 fontWeight: 600,
-                backgroundColor: '#FFF7ED',
-                color: '#C2410C',
-                border: '1px solid #FFEDD5',
+                backgroundColor: '#FAF5FF',
+                color: '#660992',
+                border: '1px solid #F3E8FF',
               }}
             >
               Pending
@@ -150,7 +150,7 @@ export default function OverviewView({
           type="link"
           size="small"
           onClick={() => onNavigateTab('volunteers')}
-          style={{ padding: 0, color: '#F97316', fontWeight: 600 }}
+          style={{ padding: 0, color: '#970BCC', fontWeight: 600 }}
         >
           Review
         </Button>
@@ -206,7 +206,7 @@ export default function OverviewView({
           <Button
             type="primary"
             onClick={() => onNavigateTab('volunteers')}
-            style={{ borderRadius: 8, background: '#F97316' }}
+            style={{ borderRadius: 8, background: '#970BCC' }}
           >
             Review Volunteers
           </Button>
@@ -273,8 +273,8 @@ export default function OverviewView({
                   width: 44,
                   height: 44,
                   borderRadius: 10,
-                  backgroundColor: '#FFF7ED',
-                  color: '#C2410C',
+                  backgroundColor: '#FAF5FF',
+                  color: '#660992',
                   display: 'flex',
                   alignItems: 'center',
                   justifyContent: 'center',
@@ -380,7 +380,7 @@ export default function OverviewView({
           <Card
             title={<span style={{ fontWeight: 600, color: '#0F172A', fontSize: 15 }}>Recent Volunteer Applications</span>}
             extra={
-              <Button type="link" onClick={() => onNavigateTab('volunteers')} style={{ padding: 0, color: '#C2410C', fontWeight: 600 }}>
+              <Button type="link" onClick={() => onNavigateTab('volunteers')} style={{ padding: 0, color: '#660992', fontWeight: 600 }}>
                 View all applicants <ArrowRightOutlined />
               </Button>
             }
@@ -406,7 +406,7 @@ export default function OverviewView({
           <Card
             title={<span style={{ fontWeight: 600, color: '#0F172A', fontSize: 15 }}>Upcoming Community Dinners</span>}
             extra={
-              <Button type="link" onClick={() => onNavigateTab('events')} style={{ padding: 0, color: '#C2410C', fontWeight: 600 }}>
+              <Button type="link" onClick={() => onNavigateTab('events')} style={{ padding: 0, color: '#660992', fontWeight: 600 }}>
                 Manage <ArrowRightOutlined />
               </Button>
             }
@@ -444,7 +444,7 @@ export default function OverviewView({
                         <Progress
                           percent={pct}
                           showInfo={false}
-                          strokeColor={pct >= 90 ? '#EF4444' : '#EA580C'}
+                          strokeColor={pct >= 90 ? '#EF4444' : '#7E09AB'}
                           trailColor="#E2E8F0"
                           size={['100%', 6]}
                         />
@@ -465,13 +465,13 @@ export default function OverviewView({
             bordered={false}
             className="admin-saas-card"
             actions={[
-              <Button type="link" onClick={() => onOpenSubmissionsTab('auditions')} key="aud" style={{ color: '#C2410C', fontWeight: 600 }}>
+              <Button type="link" onClick={() => onOpenSubmissionsTab('auditions')} key="aud" style={{ color: '#660992', fontWeight: 600 }}>
                 Review Auditions ({metrics.pendingAuditions} pending) →
               </Button>,
             ]}
           >
             <Card.Meta
-              avatar={<Avatar style={{ backgroundColor: '#FFF7ED', color: '#C2410C' }} icon={<FormOutlined />} size={42} />}
+              avatar={<Avatar style={{ backgroundColor: '#FAF5FF', color: '#660992' }} icon={<FormOutlined />} size={42} />}
               title={<span style={{ fontWeight: 600, color: '#0F172A' }}>Showdown Auditions</span>}
               description={
                 metrics.pendingAuditions > 0
@@ -487,7 +487,7 @@ export default function OverviewView({
             bordered={false}
             className="admin-saas-card"
             actions={[
-              <Button type="link" onClick={() => onOpenSubmissionsTab('sponsors')} key="spon" style={{ color: '#C2410C', fontWeight: 600 }}>
+              <Button type="link" onClick={() => onOpenSubmissionsTab('sponsors')} key="spon" style={{ color: '#660992', fontWeight: 600 }}>
                 Review Sponsors ({metrics.pendingSponsors} pending) →
               </Button>,
             ]}
@@ -509,7 +509,7 @@ export default function OverviewView({
             bordered={false}
             className="admin-saas-card"
             actions={[
-              <Button type="link" onClick={() => onOpenSubmissionsTab('inquiries')} key="inq" style={{ color: '#C2410C', fontWeight: 600 }}>
+              <Button type="link" onClick={() => onOpenSubmissionsTab('inquiries')} key="inq" style={{ color: '#660992', fontWeight: 600 }}>
                 Open Inquiries ({metrics.openInquiries} new) →
               </Button>,
             ]}

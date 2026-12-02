@@ -85,7 +85,7 @@ export default function ShowdownSection({
       <div className="w-full flex flex-col lg:flex-row lg:items-end justify-between gap-4 shrink-0">
         <div className="space-y-1.5 text-left max-w-2xl">
           {!hideBadge && (
-            <span className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#F97316]/20 border border-[#F97316]/40 text-[#F97316] text-[11px] font-semibold uppercase tracking-widest">
+            <span className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#970BCC]/20 border border-[#970BCC]/40 text-[#970BCC] text-[11px] font-semibold uppercase tracking-widest">
               <HeartHandshake className="w-3.5 h-3.5" /> Suicide Awareness Showdown
             </span>
           )}
@@ -99,8 +99,8 @@ export default function ShowdownSection({
             {subtitle || "Sometimes hope begins with one conversation. Through storytelling, theatre, music, and dance, we break the silence and remind every person that tomorrow is worth seeing."}
           </p>
           <div className="pt-1">
-            <span className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#F97316]/15 border border-[#F97316]/40 text-[#FDBA74] text-xs font-sans font-semibold tracking-wide">
-              <Calendar className="w-3.5 h-3.5 text-[#F97316]" />
+            <span className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#970BCC]/15 border border-[#970BCC]/40 text-[#D8B4FE] text-xs font-sans font-semibold tracking-wide">
+              <Calendar className="w-3.5 h-3.5 text-[#970BCC]" />
               Audition Dates: February 19th &amp; 20th
             </span>
           </div>
@@ -109,7 +109,7 @@ export default function ShowdownSection({
         <div className="flex flex-wrap sm:flex-nowrap items-center gap-2.5 shrink-0 w-full lg:w-auto">
           <Link
             to="/suicide-awareness-showdown"
-            className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-[#F97316] hover:bg-[#ea580c] text-white text-xs font-semibold uppercase tracking-wider transition-all shadow-lg hover:shadow-[#F97316]/25 hover:scale-[1.02]"
+            className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-[#970BCC] hover:bg-[#7E09AB] text-white text-xs font-semibold uppercase tracking-wider transition-all shadow-lg hover:shadow-[#970BCC]/25 hover:scale-[1.02]"
           >
             <span>TICKETS OPEN NOW</span>
             <ArrowRight className="w-3.5 h-3.5" />
@@ -138,7 +138,7 @@ export default function ShowdownSection({
         />
         <div className="absolute inset-0 bg-[#1B0C2A]/20 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center pointer-events-none">
           <div className="px-4 py-2 rounded-full bg-[#1A0B2C]/90 backdrop-blur-md border border-purple-400/40 text-white text-xs font-serif tracking-wider uppercase flex items-center gap-2 shadow-2xl scale-95 group-hover:scale-100 transition-transform">
-            <Maximize2 className="w-3.5 h-3.5 text-[#F97316]" />
+            <Maximize2 className="w-3.5 h-3.5 text-[#970BCC]" />
             <span>Click for Full Details & Auditions</span>
           </div>
         </div>
@@ -161,8 +161,8 @@ export default function ShowdownSection({
             className={`relative max-w-[1240px] mx-auto rounded-[28px] sm:rounded-[36px] bg-gradient-to-b from-[#251236] via-[#1A0B26] to-[#12071C] border border-purple-500/20 py-8 sm:py-12 px-4 sm:px-8 shadow-2xl overflow-hidden select-none ${className}`}
           >
             {/* Ambient glows inside card */}
-            <div className="absolute top-1/2 -left-20 sm:-left-32 -translate-y-1/2 w-[420px] sm:w-[540px] h-[650px] sm:h-[800px] bg-[radial-gradient(ellipse_at_center,_rgba(249,115,22,0.42)_0%,_rgba(234,88,12,0.18)_45%,_transparent_75%)] blur-[85px] pointer-events-none" />
-            <div className="absolute top-1/2 -right-20 sm:-right-32 -translate-y-1/2 w-[400px] sm:w-[500px] h-[620px] sm:h-[750px] bg-[radial-gradient(ellipse_at_center,_rgba(249,115,22,0.32)_0%,_rgba(234,88,12,0.12)_45%,_transparent_75%)] blur-[85px] pointer-events-none" />
+            <div className="absolute top-1/2 -left-20 sm:-left-32 -translate-y-1/2 w-[420px] sm:w-[540px] h-[650px] sm:h-[800px] bg-[radial-gradient(ellipse_at_center,_rgba(151, 11, 204,0.42)_0%,_rgba(126, 9, 171,0.18)_45%,_transparent_75%)] blur-[85px] pointer-events-none" />
+            <div className="absolute top-1/2 -right-20 sm:-right-32 -translate-y-1/2 w-[400px] sm:w-[500px] h-[620px] sm:h-[750px] bg-[radial-gradient(ellipse_at_center,_rgba(151, 11, 204,0.32)_0%,_rgba(126, 9, 171,0.12)_45%,_transparent_75%)] blur-[85px] pointer-events-none" />
             <div className="absolute top-1/4 left-1/2 -translate-x-1/2 w-[600px] h-[400px] bg-[#8b5cf6]/10 rounded-full blur-[140px] pointer-events-none" />
 
             {content}
@@ -175,8 +175,8 @@ export default function ShowdownSection({
         >
           <div className={`relative w-full bg-gradient-to-b from-[#251236] via-[#1A0B26] to-[#12071C] ${rounded ? "rounded-[36px] sm:rounded-[52px] lg:rounded-[60px] shadow-2xl" : ""} flex items-center justify-center py-12 sm:py-16 lg:py-20 px-4 sm:px-6 overflow-hidden`}>
             {/* Intense ambient stage lighting glows matching Figma 1:1 */}
-            <div className="absolute top-1/2 -left-20 sm:-left-32 -translate-y-1/2 w-[420px] sm:w-[540px] h-[650px] sm:h-[800px] bg-[radial-gradient(ellipse_at_center,_rgba(249,115,22,0.42)_0%,_rgba(234,88,12,0.18)_45%,_transparent_75%)] blur-[85px] pointer-events-none" />
-            <div className="absolute top-1/2 -right-20 sm:-right-32 -translate-y-1/2 w-[400px] sm:w-[500px] h-[620px] sm:h-[750px] bg-[radial-gradient(ellipse_at_center,_rgba(249,115,22,0.32)_0%,_rgba(234,88,12,0.12)_45%,_transparent_75%)] blur-[85px] pointer-events-none" />
+            <div className="absolute top-1/2 -left-20 sm:-left-32 -translate-y-1/2 w-[420px] sm:w-[540px] h-[650px] sm:h-[800px] bg-[radial-gradient(ellipse_at_center,_rgba(151, 11, 204,0.42)_0%,_rgba(126, 9, 171,0.18)_45%,_transparent_75%)] blur-[85px] pointer-events-none" />
+            <div className="absolute top-1/2 -right-20 sm:-right-32 -translate-y-1/2 w-[400px] sm:w-[500px] h-[620px] sm:h-[750px] bg-[radial-gradient(ellipse_at_center,_rgba(151, 11, 204,0.32)_0%,_rgba(126, 9, 171,0.12)_45%,_transparent_75%)] blur-[85px] pointer-events-none" />
             <div className="absolute top-1/4 left-1/2 -translate-x-1/2 w-[600px] h-[400px] bg-[#8b5cf6]/10 rounded-full blur-[140px] pointer-events-none" />
             
             {content}
@@ -200,7 +200,7 @@ export default function ShowdownSection({
               className="fixed inset-0 z-50 overflow-y-auto overscroll-contain bg-[#10051C]/88 backdrop-blur-md flex justify-center items-start p-3 sm:p-6 md:p-8"
               style={{
                 scrollbarWidth: 'thin',
-                scrollbarColor: '#F97316 rgba(255,255,255,0.1)',
+                scrollbarColor: '#970BCC rgba(255,255,255,0.1)',
                 WebkitOverflowScrolling: 'touch',
               }}
             >
@@ -225,7 +225,7 @@ export default function ShowdownSection({
                 </button>
 
                 {/* Ambient background glows inside modal */}
-                <div className="absolute top-1/4 left-1/2 -translate-x-1/2 w-[650px] h-[450px] bg-[#F97316]/12 rounded-full blur-[130px] pointer-events-none" />
+                <div className="absolute top-1/4 left-1/2 -translate-x-1/2 w-[650px] h-[450px] bg-[#970BCC]/12 rounded-full blur-[130px] pointer-events-none" />
                 <div className="absolute top-1/2 right-4 w-96 h-96 bg-[#8b5cf6]/15 rounded-full blur-3xl pointer-events-none" />
 
                 {/* ─── 1. TOP HEADER BAR INSIDE MODAL (Figma Reference) ─── */}
@@ -306,8 +306,8 @@ export default function ShowdownSection({
                         WE WOULD STILL LOVE TO SEE YOUR TALENT.
                       </h3>
 
-                      <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#F97316]/20 border border-[#F97316]/40 text-[#FDBA74] text-xs font-sans font-semibold tracking-wide">
-                        <Calendar className="w-3.5 h-3.5 text-[#F97316]" />
+                      <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#970BCC]/20 border border-[#970BCC]/40 text-[#D8B4FE] text-xs font-sans font-semibold tracking-wide">
+                        <Calendar className="w-3.5 h-3.5 text-[#970BCC]" />
                         <span>Audition Dates: February 19th &amp; 20th</span>
                       </div>
 
@@ -349,7 +349,7 @@ export default function ShowdownSection({
                           href="mailto:auditions@thelab-inc.org"
                           className="group flex items-center gap-2.5 p-1.5 -mx-1.5 rounded-lg hover:bg-white/5 transition-colors cursor-pointer"
                         >
-                          <div className="w-7 h-7 rounded-full bg-white/10 border border-white/15 flex items-center justify-center text-purple-300 group-hover:text-[#F97316] group-hover:border-orange-500/30 transition-colors shrink-0">
+                          <div className="w-7 h-7 rounded-full bg-white/10 border border-white/15 flex items-center justify-center text-purple-300 group-hover:text-[#970BCC] group-hover:border-purple-500/30 transition-colors shrink-0">
                             <Mail className="w-3 h-3" />
                           </div>
                           <div className="min-w-0">
@@ -363,7 +363,7 @@ export default function ShowdownSection({
                           href="tel:8132553592"
                           className="group flex items-center gap-2.5 p-1.5 -mx-1.5 rounded-lg hover:bg-white/5 transition-colors cursor-pointer"
                         >
-                          <div className="w-7 h-7 rounded-full bg-white/10 border border-white/15 flex items-center justify-center text-purple-300 group-hover:text-[#F97316] group-hover:border-orange-500/30 transition-colors shrink-0">
+                          <div className="w-7 h-7 rounded-full bg-white/10 border border-white/15 flex items-center justify-center text-purple-300 group-hover:text-[#970BCC] group-hover:border-purple-500/30 transition-colors shrink-0">
                             <Phone className="w-3 h-3" />
                           </div>
                           <div className="min-w-0">
@@ -379,7 +379,7 @@ export default function ShowdownSection({
                           rel="noopener noreferrer"
                           className="group flex items-center gap-2.5 p-1.5 -mx-1.5 rounded-lg hover:bg-white/5 transition-colors cursor-pointer"
                         >
-                          <div className="w-7 h-7 rounded-full bg-white/10 border border-white/15 flex items-center justify-center text-purple-300 group-hover:text-[#F97316] group-hover:border-orange-500/30 transition-colors shrink-0">
+                          <div className="w-7 h-7 rounded-full bg-white/10 border border-white/15 flex items-center justify-center text-purple-300 group-hover:text-[#970BCC] group-hover:border-purple-500/30 transition-colors shrink-0">
                             <Globe className="w-3 h-3" />
                           </div>
                           <div className="min-w-0">

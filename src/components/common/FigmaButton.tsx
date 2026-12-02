@@ -56,14 +56,14 @@ export default function FigmaButton({
   let activeArrowIcon = arrowIcon;
 
   if (variant === 'primary') {
-    containerStyles = "bg-[#F97316] hover:bg-[#EA580C] shadow-[0_4px_16px_rgba(249,115,22,0.28)]";
+    containerStyles = "bg-[#970BCC] hover:bg-[#7E09AB] shadow-[0_4px_16px_rgba(151, 11, 204,0.28)]";
     textColor = "text-white";
     if (!activeArrowIcon) {
       activeArrowIcon = frame7Arrow;
     }  
   } else if (variant === 'outline') {
-    containerStyles = "border border-[#F97316] bg-transparent hover:bg-[#F97316]/5";
-    textColor = "text-[#F97316]";
+    containerStyles = "border border-[#970BCC] bg-transparent hover:bg-[#970BCC]/5";
+    textColor = "text-[#970BCC]";
     if (!activeArrowIcon) {
       activeArrowIcon = frame55Arrow;
     }

@@ -23,7 +23,7 @@ export default function WelcomeHomePage() {
         description="Sometimes hope begins with a key. Honoring our veterans and families with fully furnished housing, essential moving assistance, and dignified community support." 
       />
 
-      <div className="w-full bg-[#FAF4E6] text-[#2C261E] selection:bg-[#F97316] selection:text-white overflow-x-hidden">
+      <div className="w-full bg-[#FAF4E6] text-[#2C261E] selection:bg-[#970BCC] selection:text-white overflow-x-hidden">
         
         {/* ─── 1. Front Porch Video Cinema Card (Matches Figma 1:1) ─── */}
         <HowWeServeHero 

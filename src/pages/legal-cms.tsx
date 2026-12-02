@@ -65,7 +65,7 @@ export default function CmsSettingPublicPage({
       <div className="min-h-screen bg-[#FAF4E6] text-[#2C261E] pt-24 sm:pt-28 pb-24 px-6 sm:px-10 lg:px-16">
         <div className="max-w-4xl mx-auto space-y-8">
           <div className="space-y-4 text-center">
-            <span className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-orange-100 border border-orange-200 text-[#EA580C] text-xs font-semibold uppercase tracking-widest">
+            <span className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-purple-100 border border-purple-200 text-[#7E09AB] text-xs font-semibold uppercase tracking-widest">
               <Icon className="w-3.5 h-3.5" aria-hidden="true" />
               {badge}
             </span>
@@ -99,7 +99,7 @@ export default function CmsSettingPublicPage({
                 <button
                   type="button"
                   onClick={() => void refresh()}
-                  className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-[#F97316] hover:bg-[#EA580C] text-white text-xs font-semibold uppercase tracking-wider transition-colors"
+                  className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-[#970BCC] hover:bg-[#7E09AB] text-white text-xs font-semibold uppercase tracking-wider transition-colors"
                 >
                   <RefreshCw className="w-3.5 h-3.5" aria-hidden="true" />
                   Retry
@@ -119,7 +119,7 @@ export default function CmsSettingPublicPage({
           >
             <Link
               to="/"
-              className="inline-flex items-center gap-2 font-medium hover:text-[#F97316] transition-colors"
+              className="inline-flex items-center gap-2 font-medium hover:text-[#970BCC] transition-colors"
             >
               <ArrowLeft className="w-4 h-4" aria-hidden="true" />
               Back to Home
@@ -127,21 +127,21 @@ export default function CmsSettingPublicPage({
 
             <div className="flex flex-wrap items-center gap-5">
               {slug !== 'about-us' && (
-                <Link to="/about-us" className="hover:text-[#F97316] transition-colors">
+                <Link to="/about-us" className="hover:text-[#970BCC] transition-colors">
                   About Us
                 </Link>
               )}
               {slug !== 'privacy-policy' && (
-                <Link to="/privacy" className="hover:text-[#F97316] transition-colors">
+                <Link to="/privacy" className="hover:text-[#970BCC] transition-colors">
                   Privacy Policy
                 </Link>
               )}
               {slug !== 'terms-and-conditions' && (
-                <Link to="/terms" className="hover:text-[#F97316] transition-colors">
+                <Link to="/terms" className="hover:text-[#970BCC] transition-colors">
                   Terms and Condition
                 </Link>
               )}
-              <Link to="/contact" className="hover:text-[#F97316] transition-colors">
+              <Link to="/contact" className="hover:text-[#970BCC] transition-colors">
                 Contact Us
               </Link>
             </div>

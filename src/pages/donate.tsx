@@ -78,7 +78,7 @@ export default function DonatePage() {
 
               {isSubmitted ? (
                 <div className="py-8 text-center space-y-4">
-                  <div className="w-14 h-14 rounded-full bg-orange-100 text-[#F97316] flex items-center justify-center mx-auto">
+                  <div className="w-14 h-14 rounded-full bg-purple-100 text-[#970BCC] flex items-center justify-center mx-auto">
                     <Heart className="w-7 h-7 fill-current" />
                   </div>
                   <h3
@@ -104,7 +104,7 @@ export default function DonatePage() {
               ) : (
                 <div className="space-y-6">
                   <div>
-                    <span className="text-xs uppercase font-bold text-[#F97316] tracking-wider font-sans">
+                    <span className="text-xs uppercase font-bold text-[#970BCC] tracking-wider font-sans">
                       Tax-Deductible 501(c)(3)
                     </span>
                     <h3
@@ -123,8 +123,8 @@ export default function DonatePage() {
                         onClick={() => setSelectedAmount(amt)}
                         className={`py-2.5 rounded-xl border text-sm font-bold font-serif transition-all cursor-pointer ${
                           selectedAmount === amt
-                            ? 'bg-[#F97316] text-white border-[#F97316] shadow-md'
-                            : 'bg-stone-50 text-stone-700 border-stone-200 hover:border-[#F97316]'
+                            ? 'bg-[#970BCC] text-white border-[#970BCC] shadow-md'
+                            : 'bg-stone-50 text-stone-700 border-stone-200 hover:border-[#970BCC]'
                         }`}
                       >
                         ${amt}
@@ -132,8 +132,8 @@ export default function DonatePage() {
                     ))}
                   </div>
 
-                  <div className="p-3.5 rounded-xl bg-orange-50 border border-orange-200/60 text-xs text-stone-700 font-sans flex items-start gap-2.5">
-                    <ShieldCheck className="w-4 h-4 text-[#F97316] shrink-0 mt-0.5" />
+                  <div className="p-3.5 rounded-xl bg-purple-50 border border-purple-200/60 text-xs text-stone-700 font-sans flex items-start gap-2.5">
+                    <ShieldCheck className="w-4 h-4 text-[#970BCC] shrink-0 mt-0.5" />
                     <span>
                       92¢ of every dollar directly funds community meals, youth LEADS development, and veteran housing.
                     </span>
@@ -143,7 +143,7 @@ export default function DonatePage() {
                     onClick={handleCompleteSquareDonation}
                     variant="primary"
                     size="lg"
-                    className="w-full justify-center shadow-[0_6px_20px_rgba(249,115,22,0.35)]"
+                    className="w-full justify-center shadow-[0_6px_20px_rgba(151, 11, 204,0.35)]"
                   >
                     Proceed with Square Checkout (${selectedAmount})
                   </FigmaButton>

@@ -74,7 +74,7 @@ export default function RootLayout() {
   const isDarkPage = location.pathname === '/donate';
 
   return (
-    <div className={`min-h-screen flex flex-col ${isDarkPage ? 'bg-[#08070B] text-white' : 'bg-[#FAF4E6] text-stone-900'} overflow-x-clip selection:bg-[#F97316] selection:text-white`}>
+    <div className={`min-h-screen flex flex-col ${isDarkPage ? 'bg-[#08070B] text-white' : 'bg-[#FAF4E6] text-stone-900'} overflow-x-clip selection:bg-[#970BCC] selection:text-white`}>
       {/* Butter-smooth Lenis scroll across the entire application */}
       <SmoothScroll />
 

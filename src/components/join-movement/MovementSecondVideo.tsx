@@ -138,7 +138,7 @@ export default function MovementSecondVideo({
             </>
           ) : (
             <>
-              <Volume2 className="w-4 h-4 text-[#F97316] animate-pulse" />
+              <Volume2 className="w-4 h-4 text-[#970BCC] animate-pulse" />
               <span className="text-white">Sound Active</span>
             </>
           )}
