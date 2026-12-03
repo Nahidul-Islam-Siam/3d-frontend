@@ -240,43 +240,44 @@ export default function InvestingInFutureSection() {
       {/* ─── Pinned Stage Viewport ─── */}
       <section 
         ref={stageRef}
-        className="relative w-full h-screen min-h-[720px] flex flex-col justify-between py-12 sm:py-16 lg:py-20 px-6 sm:px-12 lg:px-20 xl:px-28 select-none overflow-hidden"
+        className="relative w-full min-h-[720px] lg:h-screen flex flex-col justify-between py-12 sm:py-16 lg:py-20 px-6 sm:px-12 lg:px-16 xl:px-20 select-none overflow-hidden"
       >
         {/* ─── Ambient Glow ─── */}
         <div 
           className="absolute top-1/3 left-1/3 w-[800px] h-[800px] rounded-full pointer-events-none"
           style={{
-            background: 'radial-gradient(circle, rgba(151,11,204, 0.1) 0%, transparent 70%)',
+            background: 'radial-gradient(circle, rgba(160,9,228, 0.08) 0%, transparent 70%)',
             filter: 'blur(100px)',
           }}
           aria-hidden="true"
         />
 
-        <div className="relative z-10 w-full max-w-[1720px] mx-auto flex-1 flex flex-col justify-between space-y-8 sm:space-y-10">
+        <div className="relative z-10 w-full max-w-[1420px] mx-auto flex-1 flex flex-col justify-between space-y-8 sm:space-y-10">
           
           {/* ─── Header: 2 Balanced Columns (Figma 1:1) ─── */}
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-16 items-start">
             
             <div className="lg:col-span-7 space-y-3.5">
               <h2
-                style={{ fontFamily: "'Playfair Display', Georgia, serif" }}
-                className="text-3xl sm:text-4xl md:text-5xl font-bold tracking-tight text-[#2C261E] leading-tight"
+                style={{
+                  fontFamily: "'Playfair Display', Georgia, serif",
+                  lineHeight: '1.22',
+                }}
+                className="text-3xl sm:text-4xl lg:text-[48px] font-semibold tracking-normal text-[#272624]"
               >
                 Investing in the Future
               </h2>
 
-              {/* Dotted Single Divider (Figma 1:1) */}
-              <div className="w-full max-w-[480px] pt-1 pb-1">
-                <div className="w-full border-t border-dotted border-[#D4C3A3]" />
-              </div>
-
-              <p className="text-[#121010]/80 text-[15px] sm:text-[18px] leading-[26px] font-sans max-w-xl">
+              <p className="text-[#272624]/80 text-[15px] sm:text-[18px] leading-[26px] font-sans max-w-xl">
                 At Live Achieve Believe, we believe investing in the mental and emotional well-being of young people is one of the greatest investments we can make.
               </p>
             </div>
 
             <div className="lg:col-span-5 flex lg:justify-end pt-2">
-              <p className="text-[#746343] text-xs sm:text-sm leading-relaxed font-sans max-w-sm">
+              <p
+                style={{ fontFamily: "'Playfair Display', Georgia, serif" }}
+                className="text-[#272624] text-[15px] sm:text-[17px] leading-[26px] max-w-sm text-left lg:text-right"
+              >
                 Life is full of highs and lows. Challenges come to everyone. The question is not whether life will be difficult.
               </p>
             </div>
@@ -301,7 +302,7 @@ export default function InvestingInFutureSection() {
                     }}
                     className="absolute -inset-4 rounded-[32px] pointer-events-none"
                     style={{
-                      background: 'radial-gradient(circle, rgba(151,11,204, 0.25) 0%, transparent 70%)',
+                      background: 'radial-gradient(circle, rgba(160,9,228, 0.22) 0%, transparent 70%)',
                       filter: 'blur(30px)',
                     }}
                     aria-hidden="true"
@@ -312,7 +313,7 @@ export default function InvestingInFutureSection() {
                     ref={(el) => {
                       cardRefs.current[idx] = el;
                     }}
-                    className="group relative w-full sm:w-[336px] h-auto sm:h-[272px] p-6 rounded-[24px] border border-[#E5D9C3] bg-white/90 backdrop-blur-sm transition-colors duration-300 flex flex-col justify-center items-start gap-4 select-text shadow-[0_8px_30px_rgba(116,99,67,0.06)]"
+                    className="group relative w-full sm:w-[320px] xl:w-[336px] h-auto sm:h-[272px] p-6 rounded-[24px] border border-[#A009E4]/15 bg-white/95 backdrop-blur-sm transition-colors duration-300 flex flex-col justify-center items-start gap-4 select-text shadow-[0_8px_30px_rgba(160,9,228,0.04)]"
                   >
                     {/* Bare Orange Icon */}
                     <div
@@ -335,7 +336,7 @@ export default function InvestingInFutureSection() {
                     </h3>
 
                     {/* Pillar Description */}
-                    <p className="text-[#574D3B] text-xs sm:text-[13px] leading-relaxed font-sans">
+                    <p className="text-[#272624]/80 text-[14px] sm:text-[15px] leading-[22px] font-sans">
                       {pillar.desc}
                     </p>
                   </div>
@@ -349,8 +350,9 @@ export default function InvestingInFutureSection() {
             ref={taglineRef}
             className="text-center pb-2"
           >
-            <p 
-              className="text-[#A009E4] text-xs sm:text-sm lg:text-base font-sans font-medium tracking-wide"
+            <p
+              style={{ fontFamily: "'Playfair Display', Georgia, serif" }}
+              className="text-[#A009E4] text-base sm:text-[18px] lg:text-[20px] font-bold tracking-normal"
             >
               We want to help them build those tools before life asks them to use them.
             </p>

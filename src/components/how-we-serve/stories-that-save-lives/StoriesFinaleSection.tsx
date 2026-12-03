@@ -17,11 +17,11 @@ export default function StoriesFinaleSection() {
           alt=""
           className="w-full h-full object-cover object-bottom"
         />
-        {/* Subtle Ambient Radial Lighting */}
+        {/* Subtle Ambient Radial + Bottom Purple Lighting */}
         <div 
           className="absolute inset-0 pointer-events-none"
           style={{
-            background: 'radial-gradient(ellipse at 50% 25%, rgba(160,9,228, 0.08) 0%, rgba(20, 10, 5, 0.25) 80%)',
+            background: 'linear-gradient(to top, rgba(160,9,228,0.28) 0%, transparent 45%), radial-gradient(ellipse at 50% 25%, rgba(160,9,228, 0.08) 0%, rgba(20, 10, 5, 0.25) 80%)',
           }}
         />
       </div>
@@ -34,8 +34,11 @@ export default function StoriesFinaleSection() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, margin: '-50px' }}
           transition={{ duration: 0.85, ease: [0.16, 1, 0.3, 1] }}
-          style={{ fontFamily: "'Playfair Display', Georgia, serif" }}
-          className="text-3xl sm:text-4xl md:text-5xl lg:text-[54px] font-semibold tracking-tight text-white leading-[1.18] mb-6"
+          style={{
+            fontFamily: "'Playfair Display', Georgia, serif",
+            lineHeight: '1.22',
+          }}
+          className="text-3xl sm:text-4xl lg:text-[48px] font-semibold tracking-normal text-white mb-6"
         >
           Let&apos;s Be The Reason Someone
           <br />
