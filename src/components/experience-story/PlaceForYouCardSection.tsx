@@ -23,7 +23,7 @@ export default function PlaceForYouCardSection({
           transition={{ duration: 0.85, ease: [0.16, 1, 0.3, 1] }}
           className="relative w-full rounded-[32px] sm:rounded-[40px] px-6 sm:px-12 lg:px-16 pt-12 sm:pt-16 lg:pt-20 pb-12 sm:pb-16 lg:pb-20 overflow-hidden"
           style={{
-            backgroundColor: "#B90EFA",
+            backgroundColor: "#A009E4",
           }}
         >
           <div className="relative z-10 flex flex-col items-center text-center">
@@ -31,9 +31,9 @@ export default function PlaceForYouCardSection({
             <h2
               style={{
                 fontFamily: "'Playfair Display', Georgia, serif",
-                lineHeight: "1.2",
+                lineHeight: "100%",
               }}
-              className="text-3xl sm:text-4xl lg:text-[44px] font-semibold text-white tracking-tight mb-4 sm:mb-5 max-w-xl text-center"
+              className="text-3xl sm:text-4xl lg:text-[48px] font-semibold text-[#F6F6F6] tracking-normal mb-4 sm:mb-5 max-w-xl text-center"
             >
               There&apos;s a Place for
               <br />
@@ -42,7 +42,7 @@ export default function PlaceForYouCardSection({
 
             {/* Subtitle */}
             <div className="mb-8 sm:mb-10 text-center">
-              <p className="font-sans text-xs sm:text-[13.5px] text-white font-normal leading-relaxed opacity-95">
+              <p className="font-sans text-[15px] sm:text-[18px] leading-[24px] text-[#F5F1E8] font-normal opacity-95">
                 Live Achieve Believe, Inc.
                 <br />
                 People Matter. Always.

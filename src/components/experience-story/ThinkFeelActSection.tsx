@@ -27,7 +27,7 @@ export default function ThinkFeelActSection({
       </div>
 
       {/* ─── Foreground Content Grid ─── */}
-      <div className="relative z-10 w-full max-w-[1240px] xl:max-w-[1300px] mx-auto px-6 sm:px-10 lg:px-16 xl:px-20">
+      <div className="relative z-10 w-full max-w-[1420px] mx-auto px-6 sm:px-10 lg:px-16 xl:px-20">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-14 xl:gap-20 items-center">
           {/* ─── Left Column: Think Higher. Feel Deeper. Act with Purpose. ─── */}
           <motion.div    
@@ -41,9 +41,9 @@ export default function ThinkFeelActSection({
               style={{
                 fontFamily: "'Playfair Display', Georgia, serif",
                 color: "#272624",
-                lineHeight: "1.18",
+                lineHeight: "100%",
               }}
-              className="text-3xl sm:text-4xl lg:text-[44px] font-semibold tracking-tight"
+              className="text-3xl sm:text-4xl lg:text-[48px] font-semibold tracking-normal"
             >
               Think Higher.
               <br />
@@ -52,7 +52,7 @@ export default function ThinkFeelActSection({
               Act with Purpose.
             </h2>
 
-            <p className="font-sans text-xs sm:text-[13px] text-[#444444] leading-relaxed mt-5 sm:mt-6 max-w-lg">
+            <p className="font-sans text-[15px] sm:text-[18px] leading-[24px] text-[#121010]/80 mt-5 sm:mt-6 max-w-lg">
               Because the best way out is always through. And sometimes, the most beautiful
               <br className="hidden sm:inline" /> part of the journey is discovering that we don't have to walk it alone.
             </p>

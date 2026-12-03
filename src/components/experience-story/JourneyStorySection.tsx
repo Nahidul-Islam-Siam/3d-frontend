@@ -33,7 +33,7 @@ export default function JourneyStorySection({
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, margin: "-60px" }}
           transition={{ duration: 0.7, delay: 0.1, ease: [0.16, 1, 0.3, 1] }}
-          className="mt-6 sm:mt-8 space-y-5 sm:space-y-6 text-[#555555] font-sans text-sm sm:text-base lg:text-[16.5px] leading-[1.75] max-w-[820px]"
+          className="mt-6 sm:mt-8 space-y-5 sm:space-y-6 text-[#121010]/80 font-sans text-[15px] sm:text-[18px] leading-[24px] max-w-[779px]"
         >
           <p>
             Some roads are filled with laughter, love, and beautiful memories. Others lead us through unexpected loss, uncertainty, and challenges that test our strength in ways we never thought possible.
@@ -52,7 +52,7 @@ export default function JourneyStorySection({
           whileInView={{ opacity: 1, scale: 1 }}
           viewport={{ once: true, margin: "-60px" }}
           transition={{ duration: 0.6, delay: 0.2, ease: [0.16, 1, 0.3, 1] }}
-          className="playfair-display  font-bold text-[#970BCC] text-xl sm:text-2xl lg:text-[26px] tracking-wide mt-8 sm:mt-10"
+          className="font-serif italic font-bold text-[#A009E4] text-[20px] sm:text-[24px] leading-[24px] tracking-normal mt-8 sm:mt-10"
         >
           People Matter. It’s That Simple.
         </motion.p>
