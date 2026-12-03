@@ -119,7 +119,7 @@ export default function WaysWeWalkSection() {
       viewport={{ once: true, margin: '-40px' }}
       transition={{ duration: 0.7, delay: (idx % 3) * 0.08, ease: [0.16, 1, 0.3, 1] }}
       onClick={() => setActiveCardIdx(idx)}
-      className="group relative rounded-[22px] sm:rounded-[26px] bg-[#F8ECDD] border border-[#EBD6C1] hover:border-[#970BCC] shadow-[0_4px_24px_rgba(44,38,30,0.06)] hover:shadow-[0_12px_40px_rgba(151,11,204,0.12)] transition-all duration-300 overflow-hidden flex flex-col justify-between cursor-pointer"
+      className="group relative rounded-[22px] sm:rounded-[24px] bg-[#A009E40D] border border-[#A009E4]/10 hover:border-[#A009E4]/40 shadow-[0_4px_20px_rgba(160,9,228,0.03)] hover:shadow-[0_12px_36px_rgba(160,9,228,0.1)] transition-all duration-300 overflow-hidden flex flex-col justify-between cursor-pointer"
     >
       {/* Card Photo with Hover Zoom */}
       <div className={`w-full ${imgAspectClass} overflow-hidden bg-black/10 relative`}>
@@ -141,17 +141,14 @@ export default function WaysWeWalkSection() {
         <div>
           <h3
             style={{ fontFamily: "'Playfair Display', Georgia, serif" }}
-            className="text-lg sm:text-xl font-medium tracking-tight text-[#2C261E] group-hover:text-[#970BCC] transition-colors mb-2"
+            className="text-xl sm:text-[22px] font-bold tracking-normal text-[#272624] group-hover:text-[#A009E4] transition-colors mb-2"
           >
             {item.title}
           </h3>
-          <p className="text-[#746343] text-xs sm:text-[13px] leading-relaxed font-sans font-light">
+          <p className="text-[#272624]/80 text-[15px] sm:text-[16px] leading-[24px] font-sans font-normal">
             {item.description}
           </p>
         </div>
-
-        {/* Bottom Accent */}
-        <div className="w-8 h-0.5 rounded-full bg-[#970BCC]/40 group-hover:w-16 group-hover:bg-[#970BCC] transition-all duration-300 mt-5" />
       </div>
     </motion.div>
   );
@@ -165,12 +162,12 @@ export default function WaysWeWalkSection() {
       <div 
         className="absolute top-1/2 right-1/4 -translate-y-1/2 w-[700px] h-[700px] rounded-full pointer-events-none"
         style={{
-          background: 'radial-gradient(circle, rgba(151,11,204,0.08) 0%, transparent 70%)',
+          background: 'radial-gradient(circle, rgba(160,9,228,0.08) 0%, transparent 70%)',
           filter: 'blur(90px)',
         }}
       />
 
-      <div className="relative z-10 w-full max-w-[1720px] mx-auto">
+      <div className="relative z-10 w-full max-w-[1420px] mx-auto">
         {/* ─── Top Header Row (Figma 1:1) ─── */}
         <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-6 sm:gap-8 mb-14 sm:mb-20">
           <motion.div
@@ -181,8 +178,11 @@ export default function WaysWeWalkSection() {
             className="max-w-xl"
           >
             <h2
-              style={{ fontFamily: "'Playfair Display', Georgia, serif" }}
-              className="text-3xl sm:text-4xl lg:text-[44px] font-normal tracking-tight text-[#1C140D] leading-[1.18]"
+              style={{
+                fontFamily: "'Playfair Display', Georgia, serif",
+                lineHeight: '1.22',
+              }}
+              className="text-3xl sm:text-4xl lg:text-[48px] font-semibold tracking-normal text-[#121010]"
             >
               Ways We Walk Beside Our<br />Community
             </h2>
@@ -193,9 +193,12 @@ export default function WaysWeWalkSection() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, margin: '-50px' }}
             transition={{ duration: 0.8, delay: 0.12, ease: [0.16, 1, 0.3, 1] }}
-            className="max-w-md"
+            className="max-w-md lg:text-right"
           >
-            <p className="text-[#554637] text-sm sm:text-base leading-relaxed font-normal">
+            <p
+              style={{ fontFamily: "'Playfair Display', Georgia, serif" }}
+              className="text-[#272624] text-[15px] sm:text-[17px] leading-[26px] font-normal"
+            >
               No administrative checklists or distant corporate committees. Choose the doorway that speaks to your gifts.
             </p>
           </motion.div>
@@ -287,7 +290,7 @@ export default function WaysWeWalkSection() {
               <div className="p-6 sm:p-8 space-y-4">
                 <div className="flex items-center justify-between text-xs text-[#970BCC] font-semibold tracking-widest uppercase">
                   <span>Pathway {activeCardIdx + 1} of {walkWays.length}</span>
-                  <span className="text-[#8F6629]">Serve Beside Us</span>
+                  <span className="text-[#A009E4]">Serve Beside Us</span>
                 </div>
 
                 <h3
@@ -297,7 +300,7 @@ export default function WaysWeWalkSection() {
                   {walkWays[activeCardIdx].title}
                 </h3>
 
-                <p className="text-[#970BCC] text-sm font-medium">
+                <p className="text-[#A009E4] text-sm font-medium">
                   {walkWays[activeCardIdx].description}
                 </p>
 

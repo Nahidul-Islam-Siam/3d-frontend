@@ -19,9 +19,9 @@ export default function ServeBesideUsIntroSection({
   return (
     <section
       id={id}
-      className={`relative w-full bg-[#FAF4E6] text-[#2C261E] py-16 sm:py-20 lg:py-28 px-6 sm:px-12 lg:px-20 xl:px-28 select-none overflow-hidden ${className}`}
+      className={`relative w-full bg-[#FAF4E6] text-[#2C261E] py-16 sm:py-20 lg:py-28 px-6 sm:px-12 lg:px-16 xl:px-20 select-none overflow-hidden ${className}`}
     >
-      <div className="relative z-10 w-full max-w-[1280px] mx-auto grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-16 items-center">
+      <div className="relative z-10 w-full max-w-[1420px] mx-auto grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-16 items-center">
         
         {/* Left Column: Title & Manifesto Narrative */}
         <motion.div
@@ -29,20 +29,29 @@ export default function ServeBesideUsIntroSection({
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, margin: '-50px' }}
           transition={{ duration: 0.85, ease: [0.16, 1, 0.3, 1] }}
-          className="lg:col-span-8 flex flex-col justify-center max-w-2xl"
+          className="lg:col-span-7 flex flex-col justify-center max-w-[790px]"
         >
           <h2
-            style={{ fontFamily: "'Playfair Display', Georgia, serif" }}
-            className="text-3xl sm:text-4xl lg:text-[44px] font-medium tracking-tight text-[#2C261E] mb-3 leading-tight"
+            style={{
+              fontFamily: "'Playfair Display', Georgia, serif",
+              lineHeight: '1.22',
+            }}
+            className="text-3xl sm:text-4xl lg:text-[48px] font-semibold tracking-normal text-[#272624] mb-4"
           >
             Serve Beside Us
           </h2>
 
-          <p className="text-[#8F6629] font-sans text-xs sm:text-[13.5px] italic mb-5">
+          <p
+            style={{ fontFamily: 'Helvetica, Arial, sans-serif' }}
+            className="text-[#272624] text-[15px] sm:text-[18px] leading-[26px] font-normal mb-5"
+          >
             Sometimes purpose begins with saying yes.
           </p>
 
-          <div className="space-y-3.5 text-[#746343] text-xs sm:text-[13.5px] lg:text-[14px] leading-relaxed font-sans font-light">
+          <div
+            style={{ fontFamily: 'Helvetica, Arial, sans-serif' }}
+            className="space-y-4 text-[#272624] text-[15px] sm:text-[18px] leading-[26px] font-normal"
+          >
             <p>
               You don&apos;t have to be extraordinary to make an extraordinary difference.<br className="hidden sm:inline" />
               You simply have to be willing.
@@ -59,9 +68,9 @@ export default function ServeBesideUsIntroSection({
           whileInView={{ opacity: 1, scale: 1 }}
           viewport={{ once: true, margin: '-50px' }}
           transition={{ duration: 0.85, delay: 0.15, ease: [0.16, 1, 0.3, 1] }}
-          className="lg:col-span-4 flex items-center justify-start lg:justify-end"
+          className="lg:col-span-5 flex items-center justify-start lg:justify-end"
         >
-          <div className="grid grid-cols-2 gap-3 sm:gap-4 w-full max-w-xs">
+          <div className="grid grid-cols-2 gap-4 sm:gap-5 w-full max-w-[390px]">
             {fourPills.map((pill, i) => (
               <motion.div
                 key={pill.id}
@@ -69,10 +78,12 @@ export default function ServeBesideUsIntroSection({
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true, margin: '-30px' }}
                 transition={{ duration: 0.6, delay: 0.1 + i * 0.08, ease: [0.16, 1, 0.3, 1] }}
-                className="flex items-center justify-center gap-2 py-3 px-5 rounded-full bg-[#FFF3D9] border border-[#970BCC]/30 shadow-[0_4px_16px_rgba(151,11,204,0.06)] hover:border-[#970BCC] hover:shadow-[0_8px_24px_rgba(151,11,204,0.12)] transition-all duration-300"
+                className="flex items-center justify-center min-h-[52px] py-2.5 px-5 rounded-full bg-[#A009E4]/5 hover:bg-[#A009E4]/10 transition-all duration-300"
               >
-                <span className="w-1.5 h-1.5 rounded-full bg-[#970BCC]" />
-                <span className="text-[#970BCC] font-sans font-semibold text-xs sm:text-[13px] tracking-wide">
+                <span
+                  style={{ fontFamily: "'Playfair Display', Georgia, serif" }}
+                  className="text-[#A009E4] font-bold text-[20px] sm:text-[24px] leading-none"
+                >
                   {pill.label}
                 </span>
               </motion.div>

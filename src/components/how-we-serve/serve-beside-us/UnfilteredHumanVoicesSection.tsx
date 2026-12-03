@@ -48,12 +48,12 @@ export default function UnfilteredHumanVoicesSection() {
       <div 
         className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[900px] h-[600px] rounded-full pointer-events-none"
         style={{
-          background: 'radial-gradient(circle, rgba(151,11,204,0.08) 0%, transparent 75%)',
+          background: 'radial-gradient(circle, rgba(160,9,228,0.08) 0%, transparent 75%)',
           filter: 'blur(90px)',
         }}
       />
 
-      <div className="relative z-10 w-full max-w-[1720px] mx-auto">
+      <div className="relative z-10 w-full max-w-[1420px] mx-auto">
         {/* ─── Centered Header (Figma 1:1) ─── */}
         <div className="max-w-3xl mx-auto text-center mb-14 sm:mb-20">
           <motion.h2
@@ -61,8 +61,11 @@ export default function UnfilteredHumanVoicesSection() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, margin: '-50px' }}
             transition={{ duration: 0.8, ease: [0.16, 1, 0.3, 1] }}
-            style={{ fontFamily: "'Playfair Display', Georgia, serif" }}
-            className="text-3xl sm:text-4xl lg:text-5xl font-normal tracking-tight text-[#1C140D] mb-3"
+            style={{
+              fontFamily: "'Playfair Display', Georgia, serif",
+              lineHeight: '1.22',
+            }}
+            className="text-3xl sm:text-4xl lg:text-[48px] font-semibold tracking-normal text-[#121010] mb-3"
           >
             Unfiltered Human Voices
           </motion.h2>
@@ -72,7 +75,7 @@ export default function UnfilteredHumanVoicesSection() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, margin: '-50px' }}
             transition={{ duration: 0.8, delay: 0.12, ease: [0.16, 1, 0.3, 1] }}
-            className="text-[#554637] text-sm sm:text-base leading-relaxed font-normal max-w-xl mx-auto"
+            className="text-[#746343] text-[15px] sm:text-[18px] leading-[26px] font-normal max-w-xl mx-auto"
           >
             Not institutional praise. Real people recounting how showing up changed their own inner landscape.
           </motion.p>
@@ -87,12 +90,12 @@ export default function UnfilteredHumanVoicesSection() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, margin: '-40px' }}
               transition={{ duration: 0.7, delay: idx * 0.1, ease: [0.16, 1, 0.3, 1] }}
-              className="group relative rounded-[24px] bg-[#FFF3D9] border border-[#970BCC] shadow-[0_4px_24px_rgba(151,11,204,0.06)] hover:shadow-[0_12px_40px_rgba(151,11,204,0.12)] p-7 sm:p-8 flex flex-col justify-between transition-all duration-300"
+              className="group relative rounded-[24px] bg-[#A009E40D] border border-[#A009E4]/30 shadow-[0_4px_24px_rgba(160,9,228,0.05)] hover:border-[#A009E4] hover:shadow-[0_12px_40px_rgba(160,9,228,0.12)] p-7 sm:p-8 flex flex-col justify-between transition-all duration-300"
             >
               <div>
                 {/* Author Info */}
                 <div className="flex items-center gap-3.5 mb-5">
-                  <div className="w-10 h-10 rounded-full overflow-hidden border border-[#970BCC]/40 bg-white flex-shrink-0">
+                  <div className="w-10 h-10 rounded-full overflow-hidden border border-[#A009E4]/40 bg-white flex-shrink-0">
                     <img 
                       src={card.avatar} 
                       alt={card.name} 
@@ -106,27 +109,27 @@ export default function UnfilteredHumanVoicesSection() {
                     >
                       {card.name}
                     </h3>
-                    <p className="text-[11px] uppercase tracking-wider text-[#8F6629] font-sans font-semibold">
+                    <p className="text-[11px] uppercase tracking-wider text-[#A009E4] font-sans font-semibold">
                       {card.role}
                     </p>
                   </div>
                 </div>
 
-                {/* Orange Eyebrow Tag */}
+                {/* Purple Eyebrow Tag */}
                 <p 
-                  className="text-[11px] uppercase tracking-[0.14em] text-[#970BCC] font-sans font-semibold mb-3.5"
+                  className="text-[11px] uppercase tracking-[0.14em] text-[#A009E4] font-sans font-semibold mb-3.5"
                 >
                   {card.eyebrow}
                 </p>
 
                 {/* Quote */}
-                <p className="text-[#443324] text-xs sm:text-[13.5px] leading-relaxed font-sans font-light">
+                <p className="text-[#272624]/80 text-[15px] sm:text-[16px] leading-[24px] font-sans font-normal">
                   {card.quote}
                 </p>
               </div>
 
-              {/* Bottom Subtle Amber Accent */}
-              <div className="w-8 h-0.5 rounded-full bg-[#970BCC]/40 group-hover:w-14 group-hover:bg-[#970BCC] transition-all duration-300 mt-6" />
+              {/* Bottom Subtle Purple Accent */}
+              <div className="w-8 h-0.5 rounded-full bg-[#A009E4]/40 group-hover:w-14 group-hover:bg-[#A009E4] transition-all duration-300 mt-6" />
             </motion.div>
           ))}
         </div>
