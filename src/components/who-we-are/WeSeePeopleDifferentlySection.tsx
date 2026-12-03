@@ -21,7 +21,7 @@ export function WeSeePeopleDifferentlySection({
       id={id}
       className={`relative w-full bg-[#FAF4E6] pt-14 sm:pt-18 lg:pt-24 pb-16 sm:pb-20 lg:pb-28 px-6 sm:px-10 lg:px-16 xl:px-20 select-none overflow-hidden ${className}`}
     >
-      <div className="w-full max-w-[1240px] xl:max-w-[1300px] mx-auto">
+      <div className="w-full max-w-[1420px] mx-auto">
         {/* ─── Top Block: Statement & 4 Colored Value Badges ─── */}
         <motion.div
           initial={{ opacity: 0, y: 22 }}
@@ -88,12 +88,12 @@ export function WeSeePeopleDifferentlySection({
                 color: "#121010",
                 lineHeight: "1.2",
               }}
-              className="text-3xl sm:text-4xl lg:text-[42px] font-semibold tracking-tight mb-5 sm:mb-6"
+              className="text-3xl sm:text-4xl lg:text-[48px] font-semibold tracking-tight mb-5 sm:mb-6"
             >
               We See People Differently.
             </h3>
 
-            <div className="space-y-3.5 font-sans text-xs sm:text-[13px] lg:text-[13.5px] text-[#444444] leading-relaxed">
+            <div className="space-y-3.5 font-sans text-xs sm:text-[13px] lg:text-[13.5px] text-[#444444] leading-[24px]">
               <p>
                 We believe there is more to every person than what meets the eye.
               </p>

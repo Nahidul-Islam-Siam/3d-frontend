@@ -28,7 +28,7 @@ const guideItems: GuideItem[] = [
           strokeWidth="2.5"
           strokeLinecap="round"
           strokeLinejoin="round"
-          stroke="#970BCC"
+          stroke="#A009E4"
         />
       </svg>
     ),
@@ -50,7 +50,7 @@ const guideItems: GuideItem[] = [
           strokeWidth="2.5"
           strokeLinecap="round"
           strokeLinejoin="round"
-          stroke="#970BCC"
+          stroke="#A009E4"
         />
       </svg>
     ),
@@ -73,14 +73,14 @@ const guideItems: GuideItem[] = [
           strokeWidth="2.5"
           strokeLinecap="round"
           strokeLinejoin="round"
-          stroke="#970BCC"
+          stroke="#A009E4"
         />
         <path
           d="M15 25C17.3083 25 19.1797 23.321 19.1797 21.25C19.1797 19.179 17.3083 17.5 15 17.5C15 14.1385 15.7731 10 20.0157 10C22.9997 10 24.7493 12.2903 25 15.25"
           strokeWidth="2.5"
           strokeLinecap="round"
           strokeLinejoin="round"
-          stroke="#970BCC"
+          stroke="#A009E4"
         />
       </svg>
     ),
@@ -103,50 +103,50 @@ const guideItems: GuideItem[] = [
           strokeWidth="2.5"
           strokeLinecap="round"
           strokeLinejoin="round"
-          stroke="#970BCC"
+          stroke="#A009E4"
         />
         <path
           d="M31.6673 6.66634C29.2457 6.66634 27.109 5.85181 25.5533 4.96244C23.9138 4.02516 23.0942 3.55652 22.6735 3.44476C22.2528 3.33301 21.6928 3.33301 20.5725 3.33301H19.4288C18.3085 3.33301 17.7485 3.33301 17.3278 3.44476C16.9072 3.55652 16.0874 4.02516 14.448 4.96244C12.8923 5.85181 10.7557 6.66634 8.33398 6.66634L8.61868 7.23574C9.46565 8.92966 11.197 9.99967 13.0908 9.99967H26.9105C28.8043 9.99967 30.5357 8.92966 31.3827 7.23574L31.6673 6.66634Z"
           strokeWidth="2.5"
           strokeLinecap="round"
           strokeLinejoin="round"
-          stroke="#970BCC"
+          stroke="#A009E4"
         />
         <path
           d="M28.334 16.6667V10"
           strokeWidth="2.5"
           strokeLinecap="round"
-          stroke="#970BCC"
+          stroke="#A009E4"
         />
         <path
           d="M11.666 16.6667V10"
           strokeWidth="2.5"
           strokeLinecap="round"
-          stroke="#970BCC"
+          stroke="#A009E4"
         />
         <path
           d="M31.666 36.6663V23.333"
           strokeWidth="2.5"
           strokeLinecap="round"
-          stroke="#970BCC"
+          stroke="#A009E4"
         />
         <path
           d="M8.33398 36.6663V23.333"
           strokeWidth="2.5"
           strokeLinecap="round"
-          stroke="#970BCC"
+          stroke="#A009E4"
         />
         <path
           d="M5 36.667H35"
           strokeWidth="2.5"
           strokeLinecap="round"
-          stroke="#970BCC"
+          stroke="#A009E4"
         />
         <path
           d="M16.666 36.6663V31.6663C16.666 29.8253 18.1583 28.333 19.9993 28.333C21.8403 28.333 23.3327 29.8253 23.3327 31.6663V36.6663"
           strokeWidth="2.5"
           strokeLinecap="round"
-          stroke="#970BCC"
+          stroke="#A009E4"
         />
       </svg>
     ),
@@ -168,13 +168,13 @@ const guideItems: GuideItem[] = [
           d="M15.0427 21.66C15.1454 19.567 15.4363 18.2202 16.2597 17.1877C16.5322 16.846 16.8422 16.5361 17.1838 16.2637C18.2163 15.4403 19.5632 15.1494 21.6562 15.0466M28.3257 15C31.4118 15.0393 33.1817 15.2398 34.4655 16.2637C34.8072 16.5361 35.117 16.846 35.3895 17.1877C36.6627 18.7843 36.6627 21.1323 36.6627 25.8285V25.8285V25.8285C36.6627 30.5247 36.6627 32.8728 35.3895 34.4693C35.117 34.811 34.8072 35.121 34.4655 35.3935C32.8688 36.6667 30.5208 36.6667 25.8247 36.6667C21.1285 36.6667 18.7803 36.6667 17.1838 35.3935C16.8422 35.121 16.5322 34.811 16.2597 34.4693C15.2359 33.1855 15.0354 31.4157 14.9961 28.3297"
           strokeWidth="2.5"
           strokeLinecap="round"
-          stroke="#970BCC"
+          stroke="#A009E4"
         />
         <path
           d="M24.9542 18.3397C24.8513 20.4327 24.5605 21.7795 23.737 22.812C23.4645 23.1537 23.1546 23.4635 22.813 23.736C21.7805 24.5595 20.4337 24.8503 18.3407 24.9532M11.671 24.9997C8.58497 24.9603 6.81513 24.7598 5.53127 23.736C5.18962 23.4635 4.87965 23.1537 4.6072 22.812C3.33398 21.2153 3.33398 18.8673 3.33398 14.1711C3.33398 9.47494 3.33398 7.12684 4.6072 5.53029C4.87965 5.18864 5.18962 4.87867 5.53127 4.60622C7.12782 3.33301 9.47592 3.33301 14.1721 3.33301C18.8683 3.33301 21.2163 3.33301 22.813 4.60622C23.1546 4.87867 23.4645 5.18864 23.737 5.53029C24.7608 6.81416 24.9613 8.58399 25.0007 11.67"
           strokeWidth="2.5"
           strokeLinecap="round"
-          stroke="#970BCC"
+          stroke="#A009E4"
         />
       </svg>
     ),
@@ -197,35 +197,35 @@ const guideItems: GuideItem[] = [
           strokeWidth="2.5"
           strokeLinecap="round"
           strokeLinejoin="round"
-          stroke="#970BCC"
+          stroke="#A009E4"
         />
         <path
           d="M15.0039 30.0037C12.2425 30.0037 10.0039 27.706 10.0039 24.9445C7.17701 24.5402 5.00391 22.109 5.00391 19.1703C5.00391 16.6757 6.56977 14.5468 8.77221 13.713C8.49269 13.0893 8.33724 12.3979 8.33724 11.6702C8.33724 8.90883 10.5758 6.67025 13.3372 6.67025C13.9877 6.67025 14.6091 6.79445 15.179 7.0204C15.7569 4.8977 17.6982 3.33691 20.004 3.33691C22.3097 3.33691 24.251 4.8977 24.8288 7.0204C25.3988 6.79445 26.0202 6.67025 26.6707 6.67025C29.432 6.67025 31.6707 8.90883 31.6707 11.6702C31.6707 12.3979 31.5152 13.0893 31.2357 13.713C33.438 14.5468 35.004 16.6757 35.004 19.1703C35.004 22.1092 32.8307 24.5403 30.0035 24.9445C30.0035 27.706 27.7653 30.0037 25.004 30.0037"
           strokeWidth="2.5"
           strokeLinecap="round"
           strokeLinejoin="round"
-          stroke="#970BCC"
+          stroke="#A009E4"
         />
         <path
           d="M20 24.9997L24.1667 20.833"
           strokeWidth="2.5"
           strokeLinecap="round"
           strokeLinejoin="round"
-          stroke="#970BCC"
+          stroke="#A009E4"
         />
         <path
           d="M20.0007 21.6667L15.834 17.5"
           strokeWidth="2.5"
           strokeLinecap="round"
           strokeLinejoin="round"
-          stroke="#970BCC"
+          stroke="#A009E4"
         />
         <path
           d="M16.666 36.667H23.3327"
           strokeWidth="2.5"
           strokeLinecap="round"
           strokeLinejoin="round"
-          stroke="#970BCC"
+          stroke="#A009E4"
         />
       </svg>
     ),
@@ -246,7 +246,7 @@ export function WhatGuidesOurHeartsSection({
       id={id}
       className={`relative w-full bg-[#FAF4E6] pt-8 sm:pt-12 lg:pt-16 pb-16 sm:pb-24 lg:pb-32 px-6 sm:px-10 lg:px-16 xl:px-20 select-none overflow-hidden ${className}`}
     >
-      <div className="w-full max-w-[1240px] xl:max-w-[1300px] mx-auto">
+      <div className="w-full max-w-[1420px] mx-auto">
         {/* ─── Section Heading (Left Aligned) ─── */}
         <motion.div
           initial={{ opacity: 0, y: 20 }}
@@ -261,7 +261,7 @@ export function WhatGuidesOurHeartsSection({
               color: "#121010",
               lineHeight: "1.2",
             }}
-            className="text-3xl sm:text-4xl lg:text-[42px] font-semibold tracking-tight"
+            className="text-3xl sm:text-4xl lg:text-[48px] font-semibold tracking-tight"
           >
             What Guides Our Hearts
           </h2>
@@ -280,7 +280,7 @@ export function WhatGuidesOurHeartsSection({
                 delay: idx * 0.08,
                 ease: [0.16, 1, 0.3, 1],
               }}
-              className="flex flex-col items-start gap-3 p-6 flex-1 self-stretch rounded-[12px] border border-[#F4D8A5] shadow-xs hover:border-[#970BCC] transition-all duration-300"
+              className="flex flex-col items-start gap-3 p-6 flex-1 self-stretch rounded-[12px] border border-[#A009E4]/10 shadow-xs hover:border-[#A009E4] transition-all duration-300"
             >
               {/* Icon */}
               <div>{item.icon}</div>
@@ -298,7 +298,7 @@ export function WhatGuidesOurHeartsSection({
               </h3>
 
               {/* Description */}
-              <p className="font-sans text-xs sm:text-[13px] lg:text-[13.5px] text-[#555555] leading-relaxed">
+              <p className="font-sans text-[15px] sm:text-[18px] text-[#121010]/80 leading-[24px]">
                 {item.description}
               </p>
             </motion.div>

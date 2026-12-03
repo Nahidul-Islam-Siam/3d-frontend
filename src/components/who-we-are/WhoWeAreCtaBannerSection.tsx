@@ -26,18 +26,14 @@ export function WhoWeAreCtaBannerSection({
       id={id}
       className={`relative w-full bg-[#FAF4E6] pt-4 pb-20 sm:pb-28 lg:pb-36 px-6 sm:px-10 lg:px-16 xl:px-20 select-none overflow-hidden ${className}`}
     >
-      <div className="w-full max-w-[1240px] xl:max-w-[1300px] mx-auto flex justify-center">
-        {/* ─── Orange Rounded Banner Card ─── */}
+      <div className="w-full max-w-[1420px] mx-auto flex justify-center">
+        {/* ─── Brand Purple Rounded Banner Card ─── */}
         <motion.div
           initial={{ opacity: 0, y: 32 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, margin: "-50px" }}
           transition={{ duration: 0.8, ease: [0.16, 1, 0.3, 1] }}
-          className="relative w-full max-w-5xl mx-auto px-6 sm:px-12 lg:px-16 pt-12 sm:pt-16 lg:pt-20 pb-12 sm:pb-16 lg:pb-20 overflow-hidden"
-          style={{
-            backgroundColor: "#B90EFA",
-            borderRadius: "56px",
-          }}
+          className="relative w-full mx-auto px-6 sm:px-12 lg:px-[75px] py-14 sm:py-[75px] lg:min-h-[626px] flex flex-col justify-center overflow-hidden bg-[#A009E4]/90 rounded-[32px] sm:rounded-[56px]"
         >
           <div className="relative z-10 flex flex-col items-center text-center">
             {/* Title */}
@@ -46,7 +42,7 @@ export function WhoWeAreCtaBannerSection({
                 fontFamily: "'Playfair Display', Georgia, serif",
                 lineHeight: "1.22",
               }}
-              className="text-2xl sm:text-3xl lg:text-[42px] font-semibold text-white text-center tracking-tight mb-8 sm:mb-10 max-w-3xl"
+              className="text-3xl sm:text-4xl lg:text-[48px] font-semibold text-[#F6F6F6] text-center tracking-normal mb-12 sm:mb-16 lg:mb-[92px] max-w-[602px]"
             >
               Think Higher. Feel Deeper.
               <br />

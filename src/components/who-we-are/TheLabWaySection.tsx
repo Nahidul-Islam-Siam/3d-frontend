@@ -32,7 +32,7 @@ export function TheLabWaySection({
   return (
     <section
       id={id}
-      className={`relative w-full bg-[#FFF1D3] pt-14 sm:pt-20 lg:pt-28 pb-16 sm:pb-24 lg:pb-32 px-6 sm:px-10 lg:px-16 xl:px-20 select-none overflow-hidden ${className}`}
+      className={`relative w-full bg-[#A009E40D] border-y border-[#A009E4]/15 pt-14 sm:pt-20 lg:pt-28 pb-16 sm:pb-24 lg:pb-32 px-6 sm:px-10 lg:px-16 xl:px-20 select-none overflow-hidden ${className}`}
     >
       {/* ─── Top Wave Transition Scoop from #FAF4E6 to #FFF3D9 ─── */}
       <div className="absolute top-0 left-0 right-0 w-full overflow-hidden leading-none pointer-events-none">
@@ -50,7 +50,7 @@ export function TheLabWaySection({
         </svg>
       </div>
 
-      <div className="relative z-10 w-full max-w-[1200px] mx-auto">
+      <div className="relative z-10 w-full max-w-[1420px] mx-auto">
         {/* ─── Section Header ─── */}
         <motion.div
           initial={{ opacity: 0, y: 22 }}
@@ -60,7 +60,7 @@ export function TheLabWaySection({
           className="text-center mb-10 sm:mb-14 lg:mb-16"
         >
           {/* Eyebrow */}
-          <p className="font-sans text-[11px] sm:text-xs uppercase tracking-[0.2em] text-[#666666] font-medium mb-3 sm:mb-4">
+          <p className="font-sans text-[15px] sm:text-[18px] leading-[24px] uppercase tracking-normal text-[#121010]/80 font-normal mb-3 sm:mb-4">
             THE LAB WAY
           </p>
 
@@ -68,22 +68,22 @@ export function TheLabWaySection({
           <h2
             style={{
               fontFamily: "'Playfair Display', Georgia, serif",
-              color: "#121010",
-              lineHeight: "1.25",
+              color: "#272624",
+              lineHeight: "1.22",
             }}
-            className="text-3xl sm:text-4xl lg:text-[44px] font-semibold tracking-tight mb-3 sm:mb-4"
+            className="text-3xl sm:text-4xl lg:text-[48px] font-semibold tracking-normal mb-3 sm:mb-4"
           >
             Think Higher. Feel Deeper. Act with Purpose.
           </h2>
 
           {/* Subtitle */}
-          <p className="font-sans text-xs sm:text-[13.5px] lg:text-[14px] text-[#555555] max-w-xl mx-auto leading-relaxed">
+          <p className="font-sans text-[15px] sm:text-[18px] text-[#121010]/80 max-w-xl mx-auto leading-[24px]">
             These words are more than a motto. They are a challenge we give ourselves.
           </p>
         </motion.div>
 
         {/* ─── 3 Cards Grid ─── */}
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-6 sm:gap-7 lg:gap-8 max-w-[1140px] mx-auto mb-10 sm:mb-12">
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-6 sm:gap-7 lg:gap-8 max-w-[1420px] mx-auto mb-10 sm:mb-12">
           {cards.map((card, idx) => (
             <motion.div
               key={card.title}
@@ -95,7 +95,7 @@ export function TheLabWaySection({
                 delay: idx * 0.1,
                 ease: [0.16, 1, 0.3, 1],
               }}
-              className="bg-[#FFEBBE] border-l-[3.5px] border-l-[#970BCC] rounded-r-[10px] p-6 sm:p-7 flex flex-col justify-start shadow-xs hover:bg-[#FFECCC]/85 transition-colors"
+              className="bg-[#FAF4E6] border border-[#A009E4]/15 border-l-[3.5px] border-l-[#A009E4] rounded-[12px] p-6 sm:p-7 flex flex-col justify-start shadow-xs hover:border-[#A009E4]/40 transition-colors"
             >
               {/* Card Title */}
               <h3
@@ -103,13 +103,13 @@ export function TheLabWaySection({
                   fontFamily: "Helvetica, Arial, sans-serif",
                   color: "#121010",
                 }}
-                className="text-[16px] sm:text-[17px] lg:text-[18px] font-bold tracking-tight mb-2.5 sm:mb-3"
+                className="text-[18px] leading-[24px] font-bold tracking-normal mb-2.5 sm:mb-3"
               >
                 {card.title}
               </h3>
 
               {/* Card Body */}
-              <p className="font-sans text-xs sm:text-[13px] lg:text-[13.5px] text-[#555555] leading-relaxed">
+              <p className="font-sans text-[15px] sm:text-[18px] text-[#121010]/80 leading-[24px]">
                 {card.body}
               </p>
             </motion.div>
@@ -122,7 +122,7 @@ export function TheLabWaySection({
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, margin: "-20px" }}
           transition={{ duration: 0.6, delay: 0.25, ease: [0.16, 1, 0.3, 1] }}
-          className="text-center font-sans text-xs sm:text-[13px] lg:text-[13.5px] text-[#555555] leading-relaxed max-w-[780px] mx-auto"
+          className="text-center font-sans text-[15px] sm:text-[18px] text-[#121010]/80 leading-[24px] max-w-[880px] mx-auto"
         >
           Thinking higher helps us see possibilities. Feeling deeper helps us understand people. Acting with purpose helps us make a difference. Together, they shape the way we approach our mission, our relationships, and our community.
         </motion.p>

@@ -34,7 +34,7 @@ export default function CarryingAStorySection() {
       id="carrying-a-story"
       className="relative w-full bg-[#FAF4E6] text-[#2C261E] py-16 sm:py-24 px-6 sm:px-12 lg:px-20 xl:px-28 select-none overflow-hidden"
     >
-      <div className="relative z-10 w-full max-w-[1400px] mx-auto">
+      <div className="relative z-10 w-full max-w-[1420px] mx-auto">
         
         {/* ─── Top Eyebrow Section Title ─── */}
         <motion.div
@@ -45,12 +45,15 @@ export default function CarryingAStorySection() {
           className="text-center mb-14 sm:mb-20"
         >
           <h2
-            style={{ fontFamily: "'Playfair Display', Georgia, serif" }}
-            className="text-3xl sm:text-4xl lg:text-[42px] font-semibold text-[#121010] tracking-tight mb-2.5"
+            style={{
+              fontFamily: "'Playfair Display', Georgia, serif",
+              lineHeight: '1.22',
+            }}
+            className="text-3xl sm:text-4xl lg:text-[48px] font-semibold text-[#121010] tracking-normal mb-2.5"
           >
             Stories That Save Lives
           </h2>
-          <p className="text-[#8F6629] text-xs sm:text-sm italic font-serif">
+          <p className="text-[#A009E4] text-sm sm:text-[18px] italic font-serif">
             Sometimes hope begins with one conversation.
           </p>
         </motion.div>
@@ -64,8 +67,11 @@ export default function CarryingAStorySection() {
           className="max-w-xl mb-12 sm:mb-16"
         >
           <h3
-            style={{ fontFamily: "'Playfair Display', Georgia, serif" }}
-            className="text-2xl sm:text-3xl lg:text-[38px] font-semibold tracking-tight text-[#121010] leading-tight"
+            style={{
+              fontFamily: "'Playfair Display', Georgia, serif",
+              lineHeight: '1.22',
+            }}
+            className="text-3xl sm:text-4xl lg:text-[48px] font-semibold tracking-normal text-[#121010]"
           >
             Every person you meet is
             <br />
@@ -84,21 +90,21 @@ export default function CarryingAStorySection() {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true, margin: '-40px' }}
                 transition={{ duration: 0.7, delay: idx * 0.1, ease: [0.16, 1, 0.3, 1] }}
-                className={`relative group rounded-[22px] bg-white/85 backdrop-blur-sm border border-[#EADCC5] p-7 sm:p-8 flex flex-col justify-between min-h-[260px] sm:min-h-[290px] shadow-[0_6px_24px_rgba(44,38,30,0.05)] hover:border-[#970BCC]/50 hover:bg-white transition-all duration-300 ${dim.staggerClass}`}
+                className={`relative group rounded-[22px] bg-white/85 backdrop-blur-sm border border-[#A009E4]/20 p-7 sm:p-8 flex flex-col justify-between min-h-[260px] sm:min-h-[290px] shadow-[0_6px_24px_rgba(44,38,30,0.05)] hover:border-[#A009E4]/50 hover:bg-white transition-all duration-300 ${dim.staggerClass}`}
               >
                 <div>
-                  <div className="w-10 h-10 rounded-full border border-[#970BCC]/30 bg-[#970BCC]/10 flex items-center justify-center mb-6">
-                    <Icon className="w-5 h-5 text-[#970BCC]" strokeWidth={1.75} />
+                  <div className="w-10 h-10 rounded-full border border-[#A009E4]/30 bg-[#A009E4]/10 flex items-center justify-center mb-6">
+                    <Icon className="w-5 h-5 text-[#A009E4]" strokeWidth={1.75} />
                   </div>
 
                   <h4 
                     style={{ fontFamily: "'Playfair Display', Georgia, serif" }}
-                    className="text-lg sm:text-xl font-bold tracking-wider text-[#970BCC] mb-3 uppercase"
+                    className="text-lg sm:text-xl font-bold tracking-wider text-[#A009E4] mb-3 uppercase"
                   >
                     {dim.title}
                   </h4>
 
-                  <p className="text-[#5A5043] text-xs sm:text-[13.5px] leading-relaxed font-sans font-light">
+                  <p className="text-[#121010]/80 text-[15px] sm:text-[16px] leading-[24px] font-sans font-normal">
                     {dim.description}
                   </p>
                 </div>
@@ -115,13 +121,13 @@ export default function CarryingAStorySection() {
           transition={{ duration: 0.85, ease: [0.16, 1, 0.3, 1] }}
           className="max-w-3xl mx-auto text-center space-y-3.5 pt-6 sm:pt-10"
         >
-          <p className="text-[#5A5043] text-xs sm:text-sm lg:text-[15px] leading-relaxed font-sans">
+          <p className="text-[#121010]/80 text-[15px] sm:text-[18px] leading-[26px] font-sans">
             At Live Achieve Believe, we believe stories remind us that we are never as alone as we think we are.
           </p>
-          <p className="text-[#970BCC] text-xs sm:text-sm lg:text-[15px] font-sans font-medium">
+          <p className="text-[#A009E4] text-[15px] sm:text-[18px] leading-[26px] font-sans font-medium">
             That is why we created Suicide Awareness Showdown, Where Are You Now? Letters to Etcetera.
           </p>
-          <p className="text-[#5A5043] text-xs sm:text-sm lg:text-[15px] leading-relaxed font-sans">
+          <p className="text-[#121010]/80 text-[15px] sm:text-[18px] leading-[26px] font-sans">
             Not simply to tell a story. But to create an experience that reminds people hope is always worth pursuing, conversations are always worth having, and every life has immeasurable value.
           </p>
         </motion.div>

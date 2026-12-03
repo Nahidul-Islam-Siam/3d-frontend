@@ -34,15 +34,15 @@ export default function ClassroomMomentSection() {
   return (
     <section 
       id="classroom-moment"
-      className="relative w-full bg-[#FAF4E6] pt-10 sm:pt-14 lg:pt-16 pb-4 sm:pb-6 lg:pb-8 px-4 sm:px-8 lg:px-12 select-none overflow-hidden"
+      className="relative w-full bg-[#FAF4E6] py-12 sm:py-16 lg:py-20 px-4 sm:px-6 lg:px-10 select-none overflow-hidden"
     >
-      <div className="w-full max-w-[1140px] mx-auto">
+      <div className="w-full max-w-[94vw] xl:max-w-[1720px] mx-auto">
         <motion.div
           initial={{ opacity: 0, y: 28 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, margin: '-50px' }}
           transition={{ duration: 0.85, ease: [0.16, 1, 0.3, 1] }}
-          className="relative w-full aspect-[16/10] sm:aspect-[16/9] lg:aspect-[21/10] rounded-[24px] sm:rounded-[32px] overflow-hidden shadow-[0_12px_40px_rgba(44,36,29,0.08)] bg-stone-900 group"
+          className="relative w-full aspect-[16/10] sm:aspect-[16/9] lg:aspect-[21/9] rounded-[24px] sm:rounded-[32px] md:rounded-[36px] overflow-hidden shadow-[0_12px_40px_rgba(44,36,29,0.08)] bg-stone-900 group"
         >
           <video
             ref={videoRef}
@@ -63,7 +63,7 @@ export default function ClassroomMomentSection() {
               aria-label={isMuted ? "Unmute video sound" : "Mute video sound"}
               className={`flex items-center gap-2 px-3.5 py-1.5 sm:px-4 sm:py-2 rounded-full text-xs font-sans font-semibold tracking-wide uppercase transition-all backdrop-blur-md shadow-xl cursor-pointer ${
                 isMuted
-                  ? 'bg-gradient-to-r from-[#970BCC] to-[#7E09AB] text-white shadow-[0_0_20px_rgba(151,11,204,0.5)] hover:scale-105 animate-pulse'
+                  ? 'bg-[#A009E4] text-white shadow-[0_0_20px_rgba(160,9,228,0.5)] hover:scale-105 animate-pulse'
                   : 'bg-black/70 hover:bg-black/90 text-white border border-white/30'
               }`}
             >
@@ -74,7 +74,7 @@ export default function ClassroomMomentSection() {
                 </>
               ) : (
                 <>
-                  <Volume2 className="w-3.5 h-3.5 text-[#970BCC]" />
+                  <Volume2 className="w-3.5 h-3.5 text-[#A009E4]" />
                   <span>Sound On</span>
                 </>
               )}

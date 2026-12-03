@@ -50,7 +50,7 @@ export default function SanctuaryClimaxSection() {
             {audienceRow1.map((item) => (
               <span
                 key={item}
-                className="px-3.5 sm:px-4 py-1.5 rounded-full bg-white/80 border border-[#EADBBD] text-[#554637] text-xs sm:text-[13px] font-sans font-medium select-none shadow-sm"
+                className="px-3.5 sm:px-4 py-1.5 rounded-full bg-white/80 border border-[#A009E4]/25 text-[#121010]/80 text-xs sm:text-[13px] font-sans font-medium select-none shadow-sm"
               >
                 {item}
               </span>
@@ -62,7 +62,7 @@ export default function SanctuaryClimaxSection() {
             {audienceRow2.map((item) => (
               <span
                 key={item}
-                className="px-3.5 sm:px-4 py-1.5 rounded-full bg-white/80 border border-[#EADBBD] text-[#554637] text-xs sm:text-[13px] font-sans font-medium select-none shadow-sm"
+                className="px-3.5 sm:px-4 py-1.5 rounded-full bg-white/80 border border-[#A009E4]/25 text-[#121010]/80 text-xs sm:text-[13px] font-sans font-medium select-none shadow-sm"
               >
                 {item}
               </span>
@@ -91,7 +91,7 @@ export default function SanctuaryClimaxSection() {
         >
           <span
             style={{ fontFamily: "'Playfair Display', Georgia, serif" }}
-            className="text-6xl sm:text-7xl md:text-8xl lg:text-[96px] font-bold tracking-tight text-[#970BCC] select-none leading-none drop-shadow-[0_4px_24px_rgba(151,11,204,0.22)]"
+            className="text-6xl sm:text-7xl md:text-8xl lg:text-[96px] font-bold tracking-tight text-[#A009E4] select-none leading-none drop-shadow-[0_4px_24px_rgba(160,9,228,0.22)]"
           >
             YOU.
           </span>
@@ -105,25 +105,25 @@ export default function SanctuaryClimaxSection() {
           transition={{ duration: 0.8, delay: 0.25, ease: [0.16, 1, 0.3, 1] }}
           className="space-y-4 max-w-xl mx-auto"
         >
-          <p className="text-[#5A5043] text-xs sm:text-sm font-sans font-light">
+          <p className="text-[#121010]/80 text-[15px] sm:text-[18px] leading-[26px] font-sans font-normal">
             Before your profession. Before your title. Before how others see you.
           </p>
           <p 
             style={{ fontFamily: "'Playfair Display', Georgia, serif" }}
-            className="text-[#3E342B] italic text-sm sm:text-base leading-relaxed"
+            className="text-[#121010] italic text-[16px] sm:text-[19px] leading-relaxed"
           >
             &ldquo;You are a person. A person with a story. A person who matters.
             <br />
             A person who deserves hope.&rdquo;
           </p>
 
-          <div className="pt-4 space-y-1 text-[#5A5043] text-xs sm:text-sm font-sans font-light">
+          <div className="pt-4 space-y-1 text-[#121010]/80 text-[15px] sm:text-[18px] leading-[26px] font-sans font-normal">
             <p>Every story has the power to change another.</p>
             <p>Every conversation has the power to restore hope.</p>
             <p>Every act of kindness has the power to remind someone they matter.</p>
           </div>
 
-          <p className="text-[#970BCC] text-xs sm:text-sm font-sans font-medium pt-3">
+          <p className="text-[#A009E4] text-[15px] sm:text-[18px] leading-[26px] font-sans font-medium pt-3">
             The next chapter of someone else&apos;s story...
             <br />
             may begin with us.

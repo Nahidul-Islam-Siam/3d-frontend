@@ -76,9 +76,9 @@ export default function StoriesFromTheTableSection({
   return (
     <section
       id={id}
-      className={`relative w-full bg-[#FAF4E6] py-8 sm:py-12 lg:py-14 px-4 sm:px-10 lg:px-16 overflow-hidden select-none ${className}`}
+      className={`relative w-full bg-[#FAF4E6] pt-20 sm:pt-24 lg:pt-28 pb-24 sm:pb-28 lg:pb-32 px-4 sm:px-10 lg:px-16 overflow-hidden select-none ${className}`}
     >
-      <div className="w-full max-w-7xl mx-auto">
+      <div className="w-full max-w-[1420px] mx-auto">
         
         {/* ─── Section Header ─── */}
         <motion.div
@@ -91,17 +91,17 @@ export default function StoriesFromTheTableSection({
           <h2
             style={{
               fontFamily: "'Playfair Display', Georgia, serif",
-              color: '#272624',
-              lineHeight: 'normal',
+              color: '#121010',
+              lineHeight: '1.22',
             }}
-            className="text-3xl sm:text-4xl lg:text-[48px] font-semibold tracking-tight"
+            className="text-3xl sm:text-4xl lg:text-[48px] font-semibold tracking-normal"
           >
             Stories From the Table
           </h2>
         </motion.div>
 
         {/* ─── Embla Carousel Container ─── */}
-        <div className="mt-12 sm:mt-16 lg:mt-20 overflow-hidden cursor-grab active:cursor-grabbing" ref={emblaRef}>
+        <div className="mt-14 sm:mt-16 lg:mt-20 overflow-hidden cursor-grab active:cursor-grabbing" ref={emblaRef}>
           <div className="flex gap-6 sm:gap-7 lg:gap-8">
             {testimonials.map((item, idx) => (
               <motion.div
@@ -117,7 +117,7 @@ export default function StoriesFromTheTableSection({
                 className="flex-[0_0_90%] sm:flex-[0_0_58%] lg:flex-[0_0_38%] min-w-0"
               >
                 {/* Testimonial Card (Matches Figma 1:1) */}
-                <div className="h-full bg-white rounded-[22px] sm:rounded-[26px] p-5 sm:p-7 md:p-9 border border-[#EFE5D2] shadow-[0_10px_32px_rgba(44,36,29,0.04)] hover:shadow-[0_16px_44px_rgba(44,36,29,0.08)] transition-all duration-300 flex flex-col justify-between">
+                <div className="h-full bg-white rounded-[22px] sm:rounded-[26px] p-5 sm:p-7 md:p-9 border border-[#A009E4]/25 shadow-[0_10px_32px_rgba(44,36,29,0.04)] hover:shadow-[0_16px_44px_rgba(160,9,228,0.1)] transition-all duration-300 flex flex-col justify-between">
                   
                   {/* Top Quote Icon & Testimonial Paragraph */}
                   <div>

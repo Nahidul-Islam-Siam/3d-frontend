@@ -1,7 +1,7 @@
 import { motion } from 'framer-motion';
 import { ExternalLink } from 'lucide-react';
-import leftLeaf from '@/assets/icons/Group.png';
-import rightLeaf from '@/assets/icons/Group-2.png';
+import leftLeaf from '@/assets/icons/Frame.png';
+import rightLeaf from '@/assets/icons/Frame copy.png';
 
 export interface ServingCommunityTogetherSectionProps {
   id?: string;
@@ -39,7 +39,7 @@ export default function ServingCommunityTogetherSection({
   return (
     <section
       id={id}
-      className={`relative w-full bg-[#FAF4E6] py-8 sm:py-12 lg:py-14 px-4 sm:px-10 lg:px-16 overflow-hidden select-none ${className}`}
+      className={`relative w-full bg-[#FAF4E6] py-16 sm:py-20 lg:py-24 px-4 sm:px-10 lg:px-16 overflow-hidden select-none ${className}`}
     >
       {/* ─── Decorative Leaf Flourish - Bottom Left (Group.png) ─── */}
       <motion.img
@@ -50,7 +50,7 @@ export default function ServingCommunityTogetherSection({
         src={leftLeaf}
         alt=""
         aria-hidden="true"
-        className="absolute -bottom-10 -left-6 w-32 sm:w-44 lg:w-56 opacity-85 pointer-events-none select-none z-0"
+        className="absolute bottom-4 -left-4 w-32 sm:w-44 lg:w-52 opacity-85 pointer-events-none select-none z-0"
       />
 
       {/* ─── Decorative Leaf Flourish - Top Right (Group-2.png) ─── */}
@@ -65,7 +65,7 @@ export default function ServingCommunityTogetherSection({
         className="absolute top-8 sm:top-12 -right-6 w-36 sm:w-48 lg:w-60 opacity-85 pointer-events-none select-none z-0"
       />
 
-      <div className="relative z-10 w-full max-w-7xl mx-auto">
+      <div className="relative z-10 w-full max-w-[1420px] mx-auto">
         
         {/* ─── Section Header (Headline & Narrative) ─── */}
         <motion.div
@@ -73,22 +73,22 @@ export default function ServingCommunityTogetherSection({
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, margin: '-50px' }}
           transition={{ duration: 0.75, ease: [0.16, 1, 0.3, 1] }}
-          className="text-center max-w-3xl mx-auto space-y-3.5"
+          className="text-center max-w-[600px] mx-auto space-y-4"
         >
           <h2
             style={{
               fontFamily: "'Playfair Display', Georgia, serif",
-              color: '#272624',
-              lineHeight: 'normal',
+              color: '#121010',
+              lineHeight: '1.22',
             }}
-            className="text-3xl sm:text-4xl lg:text-[48px] font-semibold text-center tracking-tight"
+            className="text-3xl sm:text-4xl lg:text-[48px] font-semibold text-center tracking-normal"
           >
             Serving Our Community Together
           </h2>
 
           <p
             style={{ fontFamily: 'Helvetica, Arial, sans-serif' }}
-            className="text-xs sm:text-sm lg:text-[14.5px] text-[#746343] font-normal leading-relaxed max-w-xl mx-auto"
+            className="text-[15px] sm:text-[18px] text-[#746343] font-normal leading-[26px] max-w-xl mx-auto"
           >
             We are grateful to serve alongside incredible community partners
             and through direct outreach across our community.
@@ -96,7 +96,7 @@ export default function ServingCommunityTogetherSection({
         </motion.div>
 
         {/* ─── 3 Community Partner Cards with Network Map (Frame 212.png) ─── */}
-        <div className="mt-12 sm:mt-16 lg:mt-20 grid grid-cols-1 md:grid-cols-3 gap-6 sm:gap-8 lg:gap-8">
+        <div className="mt-12 sm:mt-16 lg:mt-20 max-w-[1160px] mx-auto grid grid-cols-1 md:grid-cols-3 gap-6 sm:gap-7 lg:gap-8">
           {partners.map((partner, idx) => (
             <motion.div
               key={partner.id}
@@ -108,7 +108,7 @@ export default function ServingCommunityTogetherSection({
                 delay: idx * 0.12,
                 ease: [0.16, 1, 0.3, 1],
               }}
-              className="bg-white rounded-[22px] sm:rounded-[26px] p-5 sm:p-7 md:p-8 border border-[#EFE5D2] shadow-[0_10px_32px_rgba(44,36,29,0.04)] hover:shadow-[0_16px_44px_rgba(44,36,29,0.08)] transition-all duration-300 flex flex-col justify-between group"
+              className="bg-white rounded-[22px] sm:rounded-[26px] p-5 sm:p-7 md:p-8 border border-[#A009E4]/25 shadow-[0_10px_32px_rgba(44,36,29,0.04)] hover:shadow-[0_16px_44px_rgba(160,9,228,0.1)] transition-all duration-300 flex flex-col justify-between group"
             >
               {/* Upper Content: Title + Description */}
               <div>
@@ -121,7 +121,7 @@ export default function ServingCommunityTogetherSection({
 
                 <p
                   style={{ fontFamily: 'Helvetica, Arial, sans-serif' }}
-                  className="mt-3 text-xs sm:text-[13px] lg:text-[13.5px] leading-relaxed text-[#746343] font-normal"
+                  className="mt-3 text-[14px] sm:text-[15px] leading-[22px] text-[#746343] font-normal"
                 >
                   {partner.description}
                 </p>
@@ -129,8 +129,8 @@ export default function ServingCommunityTogetherSection({
 
               {/* Lower Content: Dotted Divider + Network Map + Map Link */}
               <div className="mt-6 sm:mt-8 flex flex-col">
-                {/* Dotted Divider */}
-                <div className="w-full border-t border-dotted border-[#D4C3A3] mb-4" />
+                {/* Double Dashed Divider */}
+                <div className="w-full h-2 border-y border-dashed border-[#746343]/35 mb-4" />
 
                 {/* Network Map Illustration (partner-map-network.png) */}
                 <div className="w-full py-2 flex items-center justify-center">
@@ -146,7 +146,7 @@ export default function ServingCommunityTogetherSection({
                   href={partner.mapUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-1.5 text-xs sm:text-[13px] font-sans font-medium text-[#970BCC] hover:text-[#7E09AB] transition-colors mt-4 self-start"
+                  className="inline-flex items-center gap-1.5 text-xs sm:text-[13px] font-sans font-medium text-[#A009E4] hover:text-[#8A07C5] transition-colors mt-4 self-start"
                 >
                   <span>View map</span>
                   <ExternalLink className="w-3.5 h-3.5" />

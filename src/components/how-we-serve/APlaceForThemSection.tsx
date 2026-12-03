@@ -1,4 +1,5 @@
 import { motion } from 'framer-motion';
+import waveBg from '@/assets/icons/Frame 350.png';
 
 export interface APlaceForThemSectionProps {
   id?: string;
@@ -11,21 +12,21 @@ const tableCards = [
     title: 'It is about seeing people.',
     image: '/who/table-seeing-people.png',
     alt: 'Close-up of eyes seeing each individual with dignity and compassion',
-    offsetClass: 'mt-2 sm:mt-4 lg:mt-8',
+    offsetClass: 'mt-2 sm:mt-6 lg:mt-14',
   },
   {
     id: 'listening',
     title: 'Listening.',
     image: '/who/table-listening.png',
     alt: 'Attentive, compassionate listening in personal conversation',
-    offsetClass: 'mt-0 sm:mt-1 lg:mt-2',
+    offsetClass: 'mt-0',
   },
   {
     id: 'building-relationships',
     title: 'Building relationships.',
     image: '/who/table-building-relationships.png',
     alt: 'Volunteers and community members sharing a warm meal together at the table',
-    offsetClass: 'mt-2 sm:mt-4 lg:mt-8',
+    offsetClass: 'mt-2 sm:mt-4 lg:mt-10',
   },
   {
     id: 'offering-hope',
@@ -39,7 +40,7 @@ const tableCards = [
     title: 'One conversation at a time.',
     image: '/who/table-one-conversation.png',
     alt: 'Holding hands across the table in deep empathy, love, and care',
-    offsetClass: 'mt-2 sm:mt-4 lg:mt-8',
+    offsetClass: 'mt-2 sm:mt-6 lg:mt-14',
   },
 ];
 
@@ -50,7 +51,7 @@ export default function APlaceForThemSection({
   return (
     <section
       id={id}
-      className={`relative w-full bg-[#FAF4E6] pt-6 sm:pt-8 lg:pt-10 pb-4 sm:pb-6 lg:pb-8 overflow-hidden select-none ${className}`}
+      className={`relative w-full bg-[#FAF4E6] pt-16 sm:pt-20 lg:pt-24 pb-4 sm:pb-6 lg:pb-8 overflow-hidden select-none ${className}`}
     >
       {/* ─── Section Header (Matching Figma Image 2) ─── */}
       <motion.div
@@ -58,38 +59,41 @@ export default function APlaceForThemSection({
         whileInView={{ opacity: 1, y: 0 }}
         viewport={{ once: true, margin: '-50px' }}
         transition={{ duration: 0.75, ease: [0.16, 1, 0.3, 1] }}
-        className="text-center max-w-2xl mx-auto mb-0 sm:mb-2 px-4"
+        className="text-center max-w-[824px] mx-auto mb-8 sm:mb-10 lg:mb-12 px-4"
       >
         <h2
           style={{
             fontFamily: "'Playfair Display', Georgia, serif",
             color: '#121010',
-            lineHeight: '1.2',
+            lineHeight: '1.15',
           }}
-          className="text-3xl sm:text-4xl lg:text-[44px] font-semibold tracking-tight mb-2 sm:mb-2.5"
+          className="text-4xl sm:text-5xl lg:text-[64px] font-semibold tracking-normal mb-3 sm:mb-4"
         >
           A Place At The Table
         </h2>
-        <p className="text-xs sm:text-[13.5px] text-[#746343] font-sans">
+        <p
+          style={{ fontFamily: 'Helvetica, Arial, sans-serif' }}
+          className="text-[15px] sm:text-[18px] leading-[26px] text-[#746343] font-normal"
+        >
           Sometimes hope begins with a meal.
         </p>
       </motion.div>
 
       {/* ─── Undulating Wave Container with 5 Photos ─── */}
-      <div className="relative w-full pt-24 sm:pt-28 lg:pt-32 pb-24 sm:pb-28 lg:pb-32 px-4 sm:px-10 lg:px-16">
+      <div className="relative w-full pt-28 sm:pt-36 lg:pt-48 pb-28 sm:pb-36 lg:pb-44 px-6 sm:px-12 lg:px-20 xl:px-24">
         {/* ─── Undulating Wave Container Background Layer (values-wave-bg.png) ─── */}
         <div 
           className="absolute inset-0 w-full h-full pointer-events-none select-none z-0"
           aria-hidden="true"
         >
           <img
-            src="/who/values-wave-bg.png"
+            src={waveBg}
             alt=""
             className="w-full h-full object-fill object-center"
           />
         </div>
 
-        <div className="relative z-10 w-full max-w-7xl mx-auto">
+        <div className="relative z-10 w-full max-w-[1420px] mx-auto">
         
         {/* ─── Top Row: Headline & Narrative Principle ─── */}
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-start justify-between">
@@ -106,35 +110,35 @@ export default function APlaceForThemSection({
               style={{
                 fontFamily: "'Playfair Display', Georgia, serif",
                 color: '#272624',
-                lineHeight: 'normal',
+                lineHeight: '1.22',
               }}
-              className="text-3xl sm:text-4xl lg:text-[42px] font-semibold tracking-tight max-w-2xl"
+              className="text-3xl sm:text-4xl lg:text-[48px] font-semibold tracking-normal max-w-[680px]"
             >
               No one should have to wonder if there is a place for them.
             </h2>
           </motion.div>
 
-          {/* Right Column: Centered Narrative Card with Dotted Divider */}
+          {/* Right Column: Right-Aligned Narrative Card with Dashed Divider */}
           <motion.div
             initial={{ opacity: 0, y: 22 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, margin: '-50px' }}
             transition={{ duration: 0.8, delay: 0.12, ease: [0.16, 1, 0.3, 1] }}
-            className="lg:col-span-5 flex flex-col items-center lg:items-end text-center lg:text-center justify-center pt-2"
+            className="lg:col-span-5 flex flex-col items-start lg:items-end justify-center pt-1"
           >
-            <div className="flex flex-col items-center text-center max-w-sm sm:max-w-md space-y-3">
+            <div className="flex flex-col items-start lg:items-end text-left lg:text-right w-full max-w-[478px] space-y-3">
               <p
                 style={{ fontFamily: 'Helvetica, Arial, sans-serif' }}
-                className="text-[13px] sm:text-[14px] text-[#746343] font-normal leading-relaxed"
+                className="text-[15px] sm:text-[18px] text-[#746343] font-normal leading-[26px]"
               >
                 Every meal we share is an opportunity to restore dignity, create connection, and remind someone they are not alone.
               </p>
 
-              <div className="w-full max-w-[280px] border-t border-dotted border-[#D4C3A3] my-2" />
+              <div className="w-full max-w-[311px] h-2 border-y border-dashed border-[#746343]/40 my-1" />
 
               <p
                 style={{ fontFamily: 'Helvetica, Arial, sans-serif' }}
-                className="text-[12.5px] sm:text-[13.5px] text-[#746343] font-normal leading-relaxed"
+                className="text-[15px] sm:text-[18px] text-[#746343]/80 font-normal leading-[26px]"
               >
                 For us, serving a meal is never simply about food.
               </p>
@@ -144,7 +148,7 @@ export default function APlaceForThemSection({
         </div>
 
         {/* ─── Bottom Row: 5 Organic Staggered Narrative Photo Cards (Up/Down Alternating) ─── */}
-        <div className="mt-10 sm:mt-12 lg:mt-14 grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-3.5 sm:gap-5 lg:gap-5 xl:gap-6 items-start">
+        <div className="mt-16 sm:mt-20 lg:mt-24 grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-5 sm:gap-6 lg:gap-7 items-start">
           {tableCards.map((card, idx) => (
             <motion.div
               key={card.id}
@@ -160,7 +164,7 @@ export default function APlaceForThemSection({
             >
               <div className="group flex flex-col transition-transform duration-300 hover:-translate-y-1">
                 {/* Card Photo Container */}
-                <div className="relative w-full aspect-square rounded-[18px] sm:rounded-[22px] overflow-hidden bg-[#ECE0D0] shadow-[0_10px_28px_rgba(44,36,29,0.08)]">
+                <div className="relative w-full aspect-[250/203] rounded-[16px] overflow-hidden bg-[#ECE0D0] shadow-[0_10px_28px_rgba(44,36,29,0.08)]">
                   <img
                     src={card.image}
                     alt={card.alt}
@@ -171,7 +175,7 @@ export default function APlaceForThemSection({
                 {/* Caption Underneath */}
                 <p
                   style={{ fontFamily: 'Helvetica, Arial, sans-serif' }}
-                  className="mt-3 sm:mt-3.5 text-xs sm:text-[13px] lg:text-[13.5px] font-normal text-[#594B3C] text-left leading-snug tracking-normal"
+                  className="mt-3 sm:mt-3.5 text-[15px] sm:text-[18px] font-normal text-[#0B0B0A] text-left leading-[26px] tracking-normal"
                 >
                   {card.title}
                 </p>

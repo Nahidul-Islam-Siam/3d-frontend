@@ -85,9 +85,9 @@ export default function HowWeServeHero({
   return (
     <section
       id={id}
-      className={`relative w-full bg-[#FAF4E6] pt-4 sm:pt-6 lg:pt-8 pb-12 sm:pb-16 lg:pb-24 px-4 sm:px-8 lg:px-12 xl:px-16 overflow-hidden select-none ${className}`}
+      className={`relative w-full bg-[#FAF4E6] pt-[84px] xl:pt-[104px] pb-12 sm:pb-16 lg:pb-20 px-4 sm:px-6 lg:px-10 overflow-hidden select-none ${className}`}
     >
-      <div className="w-full max-w-[1720px] mx-auto">
+      <div className="w-full max-w-[94vw] xl:max-w-[1720px] mx-auto">
         {/* ─── Hero Video Cinema Card (Matches Figma 1:1) ─── */}
         <motion.div
           initial={{ opacity: 0, y: 24 }}

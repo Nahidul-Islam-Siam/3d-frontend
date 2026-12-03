@@ -26,10 +26,10 @@ export function TheresRoomForYouSection({
           <h2
             style={{
               fontFamily: "'Playfair Display', Georgia, serif",
-              color: "#121010",
-              lineHeight: "1.2",
+              color: "#272624",
+              lineHeight: "1.22",
             }}
-            className="text-3xl sm:text-4xl lg:text-[44px] font-semibold tracking-tight"
+            className="text-3xl sm:text-4xl lg:text-[48px] font-semibold tracking-normal"
           >
             There&apos;s Room for<br />
             You in This Story.
@@ -42,7 +42,7 @@ export function TheresRoomForYouSection({
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, margin: "-30px" }}
           transition={{ duration: 0.7, delay: 0.1, ease: [0.16, 1, 0.3, 1] }}
-          className="space-y-4 sm:space-y-5 font-sans text-xs sm:text-[13.5px] lg:text-[14px] text-[#444444] leading-relaxed max-w-[680px] mx-auto"
+          className="space-y-4 sm:space-y-5 font-sans text-[15px] sm:text-[18px] text-[#121010]/80 leading-[24px] max-w-[779px] mx-auto"
         >
           <p>
             You don&apos;t need a title to make a difference. You don&apos;t need extraordinary resources. You don&apos;t need to have all the answers.
