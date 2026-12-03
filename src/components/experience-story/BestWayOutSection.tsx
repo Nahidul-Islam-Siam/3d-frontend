@@ -79,7 +79,7 @@ export default function BestWayOutSection({
                   key={index}
                   className="flex items-start text-xs sm:text-[13px] text-[#272624] leading-relaxed"
                 >
-                  <span className="w-2 h-2 bg-[#E2884A] rounded-none mr-2.5 mt-1.5 flex-shrink-0 select-none" />
+                  <span className="w-2 h-2 bg-[#C084FC] rounded-none mr-2.5 mt-1.5 flex-shrink-0 select-none" />
                   <span>{point}</span>
                 </li>
               ))}
@@ -109,7 +109,7 @@ export default function BestWayOutSection({
           >
             {/* Styled Editorial Serif Statement matching Figma */}
             <h3 className="font-serif text-xl sm:text-2xl lg:text-[25px] xl:text-[27px] leading-[1.35] tracking-tight mb-5 sm:mb-6 max-w-[560px] text-left lg:text-right">
-              <span className="text-[#E2884A] font-semibold">At LAB, </span>
+              <span className="text-[#C084FC] font-semibold">At LAB, </span>
               <span className="text-[#8C867D]">
                 we believe that when people come together with compassion and a willingness to act,{" "}
               </span>

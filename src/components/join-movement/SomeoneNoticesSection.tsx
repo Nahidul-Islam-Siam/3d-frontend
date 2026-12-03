@@ -213,7 +213,7 @@ export default function SomeoneNoticesSection({
       if (isHovering && glare) {
         const glareX = ((e.clientX - rect.left) / rect.width) * 100;
         const glareY = ((e.clientY - rect.top) / rect.height) * 100;
-        glare.style.background = `radial-gradient(circle at ${glareX}% ${glareY}%, rgba(255,255,255,0.45) 0%, rgba(151, 11, 204,0.12) 40%, transparent 75%)`;
+        glare.style.background = `radial-gradient(circle at ${glareX}% ${glareY}%, rgba(255,255,255,0.45) 0%, rgba(151,11,204,0.12) 40%, transparent 75%)`;
       }
     };
 

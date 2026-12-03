@@ -852,7 +852,7 @@ export default function SettingsView({
                         height: 44,
                         padding: '0 28px',
                         fontWeight: 600,
-                        boxShadow: '0 2px 10px rgba(151, 11, 204,0.3)',
+                        boxShadow: '0 2px 10px rgba(151,11,204,0.3)',
                       }}
                     >
                       Save Changes
@@ -990,7 +990,7 @@ export default function SettingsView({
                     height: 44,
                     padding: '0 28px',
                     fontWeight: 600,
-                    boxShadow: '0 2px 10px rgba(151, 11, 204,0.3)',
+                    boxShadow: '0 2px 10px rgba(151,11,204,0.3)',
                   }}
                 >
                   Update Password

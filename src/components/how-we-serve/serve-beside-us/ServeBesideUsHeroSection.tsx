@@ -186,7 +186,7 @@ export default function ServeBesideUsHeroSection({ onScrollClick }: ServeBesideU
         <div 
           className="absolute inset-0 w-full h-full pointer-events-none"
           style={{
-            background: 'radial-gradient(ellipse at 40% 50%, rgba(151, 11, 204,0.12) 0%, rgba(126, 9, 171,0.04) 45%, transparent 75%)',
+            background: 'radial-gradient(ellipse at 40% 50%, rgba(151,11,204,0.12) 0%, rgba(126,9,171,0.04) 45%, transparent 75%)',
           }}
         />
 

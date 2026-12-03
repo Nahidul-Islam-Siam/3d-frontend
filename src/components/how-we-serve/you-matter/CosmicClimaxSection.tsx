@@ -15,7 +15,7 @@ export default function CosmicClimaxSection() {
             backgroundImage: `radial-gradient(1px 1px at 35px 45px, #ffffff, rgba(0,0,0,0)),
                               radial-gradient(2px 2px at 180px 140px, #ffd8a8, rgba(0,0,0,0)),
                               radial-gradient(1px 1px at 320px 80px, #ffffff, rgba(0,0,0,0)),
-                              radial-gradient(1.5px 1.5px at 460px 210px, #ffb366, rgba(0,0,0,0)),
+                              radial-gradient(1.5px 1.5px at 460px 210px, #D8B4FE, rgba(0,0,0,0)),
                               radial-gradient(1px 1px at 580px 100px, #ffffff, rgba(0,0,0,0)),
                               radial-gradient(2px 2px at 720px 290px, #ffffff, rgba(0,0,0,0)),
                               radial-gradient(1.5px 1.5px at 850px 180px, #ffd599, rgba(0,0,0,0))`,
@@ -29,7 +29,7 @@ export default function CosmicClimaxSection() {
             backgroundImage: `radial-gradient(1px 1px at 90px 110px, #ffffff, rgba(0,0,0,0)),
                               radial-gradient(1.5px 1.5px at 270px 240px, #ffd8a8, rgba(0,0,0,0)),
                               radial-gradient(1px 1px at 490px 50px, #ffffff, rgba(0,0,0,0)),
-                              radial-gradient(1.5px 1.5px at 660px 170px, #ffb366, rgba(0,0,0,0))`,
+                              radial-gradient(1.5px 1.5px at 660px 170px, #D8B4FE, rgba(0,0,0,0))`,
             backgroundSize: '580px 330px',
           }}
         />
@@ -37,7 +37,7 @@ export default function CosmicClimaxSection() {
         <div 
           className="absolute bottom-0 left-0 right-0 h-[380px] pointer-events-none"
           style={{
-            background: 'radial-gradient(ellipse 90% 55% at 50% 100%, rgba(151, 11, 204, 0.32) 0%, rgba(217, 119, 6, 0.12) 45%, transparent 80%)',
+            background: 'radial-gradient(ellipse 90% 55% at 50% 100%, rgba(151,11,204, 0.32) 0%, rgba(217, 119, 6, 0.12) 45%, transparent 80%)',
           }}
         />
       </div>
@@ -67,7 +67,7 @@ export default function CosmicClimaxSection() {
           viewport={{ once: true }}
           transition={{ duration: 0.95, ease: [0.16, 1, 0.3, 1] }}
           style={{ fontFamily: "'Playfair Display', Georgia, serif" }}
-          className="text-4xl sm:text-5xl md:text-6xl lg:text-[56px] font-bold tracking-tight text-[#970BCC] uppercase leading-none select-none drop-shadow-[0_8px_30px_rgba(151, 11, 204,0.4)]"
+          className="text-4xl sm:text-5xl md:text-6xl lg:text-[56px] font-bold tracking-tight text-[#970BCC] uppercase leading-none select-none drop-shadow-[0_8px_30px_rgba(151,11,204,0.4)]"
         >
           YOU MATTER.
         </motion.h2>

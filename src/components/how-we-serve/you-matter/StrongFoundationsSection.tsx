@@ -88,7 +88,7 @@ export default function StrongFoundationsSection() {
       <div
         className="absolute top-1/2 left-[12%] -translate-y-1/2 w-[700px] h-[700px] rounded-full pointer-events-none z-10"
         style={{
-          background: 'radial-gradient(circle, rgba(151, 11, 204, 0.15) 0%, transparent 65%)',
+          background: 'radial-gradient(circle, rgba(151,11,204, 0.15) 0%, transparent 65%)',
           filter: 'blur(100px)',
         }}
         aria-hidden="true"
@@ -151,7 +151,7 @@ export default function StrongFoundationsSection() {
             {[...lane1, ...lane1, ...lane1].map((item, idx) => (
               <div
                 key={`lane1-${item.id}-${idx}`}
-                className="group relative shrink-0 w-[240px] sm:w-[290px] lg:w-[340px] xl:w-[380px] h-full overflow-hidden rounded-2xl border border-white/10 shadow-2xl transition-all duration-500 ease-out hover:border-amber-400/50 hover:shadow-[0_12px_40px_rgba(151, 11, 204,0.25)] hover:scale-[1.02] cursor-pointer"
+                className="group relative shrink-0 w-[240px] sm:w-[290px] lg:w-[340px] xl:w-[380px] h-full overflow-hidden rounded-2xl border border-white/10 shadow-2xl transition-all duration-500 ease-out hover:border-amber-400/50 hover:shadow-[0_12px_40px_rgba(151,11,204,0.25)] hover:scale-[1.02] cursor-pointer"
               >
                 <img
                   src={item.src}
@@ -177,7 +177,7 @@ export default function StrongFoundationsSection() {
             {[...lane2, ...lane2, ...lane2].map((item, idx) => (
               <div
                 key={`lane2-${item.id}-${idx}`}
-                className="group relative shrink-0 w-[260px] sm:w-[310px] lg:w-[360px] xl:w-[410px] h-full overflow-hidden rounded-2xl border border-white/10 shadow-2xl transition-all duration-500 ease-out hover:border-amber-400/50 hover:shadow-[0_12px_40px_rgba(151, 11, 204,0.25)] hover:scale-[1.02] cursor-pointer"
+                className="group relative shrink-0 w-[260px] sm:w-[310px] lg:w-[360px] xl:w-[410px] h-full overflow-hidden rounded-2xl border border-white/10 shadow-2xl transition-all duration-500 ease-out hover:border-amber-400/50 hover:shadow-[0_12px_40px_rgba(151,11,204,0.25)] hover:scale-[1.02] cursor-pointer"
               >
                 <img
                   src={item.src}
@@ -203,7 +203,7 @@ export default function StrongFoundationsSection() {
             {[...lane3, ...lane3, ...lane3].map((item, idx) => (
               <div
                 key={`lane3-${item.id}-${idx}`}
-                className="group relative shrink-0 w-[240px] sm:w-[290px] lg:w-[340px] xl:w-[380px] h-full overflow-hidden rounded-2xl border border-white/10 shadow-2xl transition-all duration-500 ease-out hover:border-amber-400/50 hover:shadow-[0_12px_40px_rgba(151, 11, 204,0.25)] hover:scale-[1.02] cursor-pointer"
+                className="group relative shrink-0 w-[240px] sm:w-[290px] lg:w-[340px] xl:w-[380px] h-full overflow-hidden rounded-2xl border border-white/10 shadow-2xl transition-all duration-500 ease-out hover:border-amber-400/50 hover:shadow-[0_12px_40px_rgba(151,11,204,0.25)] hover:scale-[1.02] cursor-pointer"
               >
                 <img
                   src={item.src}

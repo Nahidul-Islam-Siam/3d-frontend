@@ -106,7 +106,7 @@ export default function ChoicesFutureSection() {
 
           <h2
             style={{ fontFamily: "'Playfair Display', Georgia, serif" }}
-            className="text-4xl sm:text-5xl md:text-6xl lg:text-[76px] font-bold tracking-tight text-[#970BCC] uppercase leading-none select-none drop-shadow-[0_4px_24px_rgba(151, 11, 204,0.25)]"
+            className="text-4xl sm:text-5xl md:text-6xl lg:text-[76px] font-bold tracking-tight text-[#970BCC] uppercase leading-none select-none drop-shadow-[0_4px_24px_rgba(151,11,204,0.25)]"
           >
             YOU MATTER.
           </h2>

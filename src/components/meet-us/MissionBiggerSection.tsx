@@ -90,7 +90,7 @@ export default function MissionBiggerSection({
           background: useTransform(
             [mouseScreenX, mouseScreenY],
             ([x, y]) =>
-              `radial-gradient(circle 560px at ${x}% ${y}%, rgba(151, 11, 204,0.24) 0%, rgba(126, 9, 171,0.08) 45%, transparent 75%)`
+              `radial-gradient(circle 560px at ${x}% ${y}%, rgba(151,11,204,0.24) 0%, rgba(126,9,171,0.08) 45%, transparent 75%)`
           ),
         }}
         aria-hidden="true"
@@ -98,7 +98,7 @@ export default function MissionBiggerSection({
 
       {/* ─── Subtle Warm Amber Bottom-Left Radial Gradient (Matching Figma) ─── */}
       <div
-        className="absolute inset-0 bg-[radial-gradient(circle_at_bottom_left,_rgba(151, 11, 204,0.22)_0%,_rgba(151, 11, 204,0.05)_40%,_transparent_70%)] pointer-events-none z-0"
+        className="absolute inset-0 bg-[radial-gradient(circle_at_bottom_left,_rgba(151,11,204,0.22)_0%,_rgba(151,11,204,0.05)_40%,_transparent_70%)] pointer-events-none z-0"
         aria-hidden="true"
       />
 
@@ -136,7 +136,7 @@ export default function MissionBiggerSection({
           <span className="block text-white mt-1.5 sm:mt-2.5 transition-transform duration-300 group-hover:scale-[1.01]">
             Than Any
           </span>
-          <span className="block text-[#970BCC] mt-1.5 sm:mt-2.5 transition-all duration-300 drop-shadow-[0_0_35px_rgba(151, 11, 204,0.5)] group-hover:brightness-110">
+          <span className="block text-[#970BCC] mt-1.5 sm:mt-2.5 transition-all duration-300 drop-shadow-[0_0_35px_rgba(151,11,204,0.5)] group-hover:brightness-110">
             One Person.
           </span>
         </motion.h2>

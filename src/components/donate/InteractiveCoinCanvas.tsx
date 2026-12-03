@@ -452,7 +452,7 @@ export default function InteractiveCoinCanvas({
           type="button"
           onClick={() => flipActionRef.current()}
           disabled={isFlipping}
-          className="group inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-[#970BCC] hover:bg-[#7E09AB] text-white text-xs sm:text-sm font-serif font-bold shadow-[0_8px_25px_rgba(151, 11, 204,0.4)] transition-all duration-300 hover:scale-105 active:scale-95 disabled:opacity-60 cursor-pointer"
+          className="group inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-[#970BCC] hover:bg-[#7E09AB] text-white text-xs sm:text-sm font-serif font-bold shadow-[0_8px_25px_rgba(151,11,204,0.4)] transition-all duration-300 hover:scale-105 active:scale-95 disabled:opacity-60 cursor-pointer"
         >
           <RotateCw
             className={`w-4 h-4 text-white transition-transform duration-700 ${

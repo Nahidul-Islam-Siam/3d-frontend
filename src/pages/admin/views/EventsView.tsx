@@ -787,7 +787,7 @@ export default function EventsView({
                 padding: '0 20px',
                 backgroundColor: '#970BCC',
                 fontWeight: 600,
-                boxShadow: '0 2px 8px rgba(151, 11, 204,0.3)',
+                boxShadow: '0 2px 8px rgba(151,11,204,0.3)',
               }}
             >
               {isEdit
@@ -1293,7 +1293,7 @@ export default function EventsView({
                 fontWeight: 600,
                 height: 38,
                 padding: '0 20px',
-                boxShadow: '0 2px 8px rgba(151, 11, 204,0.3)',
+                boxShadow: '0 2px 8px rgba(151,11,204,0.3)',
               }}
             >
               New Event

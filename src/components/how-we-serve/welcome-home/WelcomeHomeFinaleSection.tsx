@@ -22,7 +22,7 @@ export default function WelcomeHomeFinaleSection({
           viewport={{ once: true, margin: '-40px' }}
           transition={{ duration: 0.8, ease: [0.16, 1, 0.3, 1] }}
           className="relative w-full rounded-[28px] sm:rounded-[36px] px-6 sm:px-12 lg:px-16 py-16 sm:py-20 lg:py-24 overflow-hidden"
-          style={{ backgroundColor: '#FF7D43' }}
+          style={{ backgroundColor: '#B90EFA' }}
         >
           <div className="relative z-10 flex flex-col items-center text-center">
             

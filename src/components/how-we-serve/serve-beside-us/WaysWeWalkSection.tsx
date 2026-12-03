@@ -119,7 +119,7 @@ export default function WaysWeWalkSection() {
       viewport={{ once: true, margin: '-40px' }}
       transition={{ duration: 0.7, delay: (idx % 3) * 0.08, ease: [0.16, 1, 0.3, 1] }}
       onClick={() => setActiveCardIdx(idx)}
-      className="group relative rounded-[22px] sm:rounded-[26px] bg-[#F8ECDD] border border-[#EBD6C1] hover:border-[#970BCC] shadow-[0_4px_24px_rgba(44,38,30,0.06)] hover:shadow-[0_12px_40px_rgba(151, 11, 204,0.12)] transition-all duration-300 overflow-hidden flex flex-col justify-between cursor-pointer"
+      className="group relative rounded-[22px] sm:rounded-[26px] bg-[#F8ECDD] border border-[#EBD6C1] hover:border-[#970BCC] shadow-[0_4px_24px_rgba(44,38,30,0.06)] hover:shadow-[0_12px_40px_rgba(151,11,204,0.12)] transition-all duration-300 overflow-hidden flex flex-col justify-between cursor-pointer"
     >
       {/* Card Photo with Hover Zoom */}
       <div className={`w-full ${imgAspectClass} overflow-hidden bg-black/10 relative`}>
@@ -165,7 +165,7 @@ export default function WaysWeWalkSection() {
       <div 
         className="absolute top-1/2 right-1/4 -translate-y-1/2 w-[700px] h-[700px] rounded-full pointer-events-none"
         style={{
-          background: 'radial-gradient(circle, rgba(151, 11, 204,0.08) 0%, transparent 70%)',
+          background: 'radial-gradient(circle, rgba(151,11,204,0.08) 0%, transparent 70%)',
           filter: 'blur(90px)',
         }}
       />

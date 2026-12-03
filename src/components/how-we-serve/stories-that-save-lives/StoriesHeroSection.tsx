@@ -172,7 +172,7 @@ export default function StoriesHeroSection({ onScrollClick }: StoriesHeroSection
         <div 
           className="absolute bottom-0 left-1/2 -translate-x-1/2 w-[1100px] h-[550px] rounded-full pointer-events-none"
           style={{
-            background: 'radial-gradient(ellipse at bottom, rgba(151, 11, 204,0.12) 0%, rgba(126, 9, 171,0.04) 45%, transparent 75%)',
+            background: 'radial-gradient(ellipse at bottom, rgba(151,11,204,0.12) 0%, rgba(126,9,171,0.04) 45%, transparent 75%)',
             filter: 'blur(70px)',
           }}
         />

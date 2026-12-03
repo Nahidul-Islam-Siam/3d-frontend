@@ -132,7 +132,7 @@ export default function Login() {
             <button
               type="submit"
               disabled={forgotStatus === 'sending'}
-              className="w-full h-11 rounded-xl bg-[#970BCC] hover:bg-[#7E09AB] disabled:opacity-60 text-white text-sm font-semibold shadow-[0_8px_20px_rgba(151, 11, 204,0.28)] transition-all cursor-pointer"
+              className="w-full h-11 rounded-xl bg-[#970BCC] hover:bg-[#7E09AB] disabled:opacity-60 text-white text-sm font-semibold shadow-[0_8px_20px_rgba(151,11,204,0.28)] transition-all cursor-pointer"
             >
               {forgotStatus === 'sending' ? 'Sending...' : 'Send Reset Link'}
             </button>
@@ -210,7 +210,7 @@ export default function Login() {
             <button
               type="submit"
               disabled={loading}
-              className="w-full h-11 rounded-xl bg-[#970BCC] hover:bg-[#7E09AB] disabled:opacity-60 text-white text-sm font-semibold shadow-[0_8px_20px_rgba(151, 11, 204,0.28)] transition-all cursor-pointer"
+              className="w-full h-11 rounded-xl bg-[#970BCC] hover:bg-[#7E09AB] disabled:opacity-60 text-white text-sm font-semibold shadow-[0_8px_20px_rgba(151,11,204,0.28)] transition-all cursor-pointer"
             >
               {loading ? 'Signing in...' : 'Sign In'}
             </button>

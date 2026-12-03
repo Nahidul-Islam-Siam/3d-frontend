@@ -21,7 +21,7 @@ export default function EverythingAheadSection({
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, margin: '-40px' }}
           transition={{ duration: 0.85, ease: [0.16, 1, 0.3, 1] }}
-          className="relative w-full rounded-[24px] sm:rounded-[32px] bg-[#FFF3D9] border border-[#970BCC]/40 overflow-hidden shadow-[0_8px_30px_rgba(151, 11, 204,0.06)] group"
+          className="relative w-full rounded-[24px] sm:rounded-[32px] bg-[#FFF3D9] border border-[#970BCC]/40 overflow-hidden shadow-[0_8px_30px_rgba(151,11,204,0.06)] group"
         >
           {/* Top Banner Photo */}
           <div className="w-full aspect-[1455/750] overflow-hidden bg-black/5 relative">

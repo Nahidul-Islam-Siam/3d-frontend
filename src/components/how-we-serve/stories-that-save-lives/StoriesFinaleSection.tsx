@@ -21,7 +21,7 @@ export default function StoriesFinaleSection() {
         <div 
           className="absolute inset-0 pointer-events-none"
           style={{
-            background: 'radial-gradient(ellipse at 50% 25%, rgba(151, 11, 204, 0.08) 0%, rgba(20, 10, 5, 0.25) 80%)',
+            background: 'radial-gradient(ellipse at 50% 25%, rgba(151,11,204, 0.08) 0%, rgba(20, 10, 5, 0.25) 80%)',
           }}
         />
       </div>

@@ -233,7 +233,7 @@ export default function Navbar() {
                     {isActive && (
                       <motion.span 
                         layoutId="activeNavDot"
-                        className="absolute -bottom-1 left-1/2 -translate-x-1/2 w-1.5 h-1.5 rounded-full bg-[#970BCC] shadow-[0_0_8px_1.5px_rgba(151, 11, 204,0.6)]" 
+                        className="absolute -bottom-1 left-1/2 -translate-x-1/2 w-1.5 h-1.5 rounded-full bg-[#970BCC] shadow-[0_0_8px_1.5px_rgba(151,11,204,0.6)]" 
                       />
                     )}
                   </Link>
@@ -262,8 +262,8 @@ export default function Navbar() {
                                   onClick={() => handleChildClick(child.to)}
                                   className={`group/child relative flex items-center justify-between px-3.5 py-2.5 rounded-xl text-[14px] leading-snug transition-all duration-150 ${
                                     isChildActive
-                                      ? 'bg-[#F2E5CA] text-[#E06D28] font-semibold'
-                                      : 'text-[#272624] hover:text-[#E06D28] hover:bg-[#F2E5CA]'
+                                      ? 'bg-[#F2E5CA] text-[#970BCC] font-semibold'
+                                      : 'text-[#272624] hover:text-[#970BCC] hover:bg-[#F2E5CA]'
                                   }`}
                                 >
                                   <span className="whitespace-nowrap font-normal group-hover/child:font-medium transition-all">
@@ -273,8 +273,8 @@ export default function Navbar() {
                                   <span 
                                     className={`w-1.5 h-1.5 rounded-full transition-all duration-150 flex-shrink-0 ${
                                       isChildActive
-                                        ? 'bg-[#E06D28] opacity-100 scale-100'
-                                        : 'bg-[#E06D28] opacity-0 group-hover/child:opacity-80 scale-75 group-hover/child:scale-100'
+                                        ? 'bg-[#970BCC] opacity-100 scale-100'
+                                        : 'bg-[#970BCC] opacity-0 group-hover/child:opacity-80 scale-75 group-hover/child:scale-100'
                                     }`} 
                                   />
                                 </Link>

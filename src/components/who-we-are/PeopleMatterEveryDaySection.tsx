@@ -138,7 +138,7 @@ export default function PeopleMatterEveryDaySection({
                 variant="primary"
                 size="md"
                 to="/movement"
-                className="shadow-[0_6px_20px_rgba(151, 11, 204,0.28)]"
+                className="shadow-[0_6px_20px_rgba(151,11,204,0.28)]"
               >
                 Be Part Of LAB
               </FigmaButton>

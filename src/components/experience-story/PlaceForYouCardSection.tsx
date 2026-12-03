@@ -23,7 +23,7 @@ export default function PlaceForYouCardSection({
           transition={{ duration: 0.85, ease: [0.16, 1, 0.3, 1] }}
           className="relative w-full rounded-[32px] sm:rounded-[40px] px-6 sm:px-12 lg:px-16 pt-12 sm:pt-16 lg:pt-20 pb-12 sm:pb-16 lg:pb-20 overflow-hidden"
           style={{
-            backgroundColor: "#FD7947",
+            backgroundColor: "#B90EFA",
           }}
         >
           <div className="relative z-10 flex flex-col items-center text-center">

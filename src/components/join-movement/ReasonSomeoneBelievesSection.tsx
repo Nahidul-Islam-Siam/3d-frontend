@@ -91,8 +91,8 @@ export default function ReasonSomeoneBelievesSection({
                     alignItems: 'center',
                     gap: '10px',
                     borderRadius: '47px',
-                    background: 'rgba(151, 11, 204, 0.15)',
-                    boxShadow: '0px 4px 20px 0px rgba(151, 11, 204, 0.22)',
+                    background: 'rgba(151,11,204, 0.15)',
+                    boxShadow: '0px 4px 20px 0px rgba(151,11,204, 0.22)',
                     color: '#970BCC',
                     fontFamily: "'Playfair Display', Georgia, serif",
                     fontSize: '16px',
@@ -100,7 +100,7 @@ export default function ReasonSomeoneBelievesSection({
                     fontWeight: 700,
                     lineHeight: '24px',
                   }}
-                  className="flex items-center justify-center gap-[10px] px-6 py-4 rounded-[47px] bg-[rgba(151, 11, 204,0.15)] hover:bg-[rgba(151, 11, 204,0.25)] text-[#970BCC] font-playfair font-bold text-[16px] leading-[24px] hover:scale-[1.02] hover:shadow-[0px_6px_28px_rgba(151, 11, 204,0.32)] transition-all duration-300 group cursor-pointer whitespace-nowrap shrink-0"
+                  className="flex items-center justify-center gap-[10px] px-6 py-4 rounded-[47px] bg-[rgba(151,11,204,0.15)] hover:bg-[rgba(151,11,204,0.25)] text-[#970BCC] font-playfair font-bold text-[16px] leading-[24px] hover:scale-[1.02] hover:shadow-[0px_6px_28px_rgba(151,11,204,0.32)] transition-all duration-300 group cursor-pointer whitespace-nowrap shrink-0"
                 >
                   <Icon className="w-5 h-5 text-[#970BCC] stroke-[2] shrink-0 group-hover:scale-110 transition-transform" />
                   <span
@@ -136,8 +136,8 @@ export default function ReasonSomeoneBelievesSection({
                     alignItems: 'center',
                     gap: '10px',
                     borderRadius: '47px',
-                    background: 'rgba(151, 11, 204, 0.15)',
-                    boxShadow: '0px 4px 20px 0px rgba(151, 11, 204, 0.22)',
+                    background: 'rgba(151,11,204, 0.15)',
+                    boxShadow: '0px 4px 20px 0px rgba(151,11,204, 0.22)',
                     color: '#970BCC',
                     fontFamily: "'Playfair Display', Georgia, serif",
                     fontSize: '16px',
@@ -145,7 +145,7 @@ export default function ReasonSomeoneBelievesSection({
                     fontWeight: 700,
                     lineHeight: '24px',
                   }}
-                  className="flex items-center justify-center gap-[10px] px-6 py-4 rounded-[47px] bg-[rgba(151, 11, 204,0.15)] hover:bg-[rgba(151, 11, 204,0.25)] text-[#970BCC] font-playfair font-bold text-[16px] leading-[24px] hover:scale-[1.02] hover:shadow-[0px_6px_28px_rgba(151, 11, 204,0.32)] transition-all duration-300 group cursor-pointer whitespace-nowrap shrink-0"
+                  className="flex items-center justify-center gap-[10px] px-6 py-4 rounded-[47px] bg-[rgba(151,11,204,0.15)] hover:bg-[rgba(151,11,204,0.25)] text-[#970BCC] font-playfair font-bold text-[16px] leading-[24px] hover:scale-[1.02] hover:shadow-[0px_6px_28px_rgba(151,11,204,0.32)] transition-all duration-300 group cursor-pointer whitespace-nowrap shrink-0"
                 >
                   <Icon className="w-5 h-5 text-[#970BCC] stroke-[2] shrink-0 group-hover:scale-110 transition-transform" />
                   <span
@@ -181,8 +181,8 @@ export default function ReasonSomeoneBelievesSection({
                     alignItems: 'center',
                     gap: '10px',
                     borderRadius: '47px',
-                    background: 'rgba(151, 11, 204, 0.15)',
-                    boxShadow: '0px 4px 20px 0px rgba(151, 11, 204, 0.22)',
+                    background: 'rgba(151,11,204, 0.15)',
+                    boxShadow: '0px 4px 20px 0px rgba(151,11,204, 0.22)',
                     color: '#970BCC',
                     fontFamily: "'Playfair Display', Georgia, serif",
                     fontSize: '16px',
@@ -190,7 +190,7 @@ export default function ReasonSomeoneBelievesSection({
                     fontWeight: 700,
                     lineHeight: '24px',
                   }}
-                  className="flex items-center justify-center gap-[10px] px-6 py-4 rounded-[47px] bg-[rgba(151, 11, 204,0.15)] hover:bg-[rgba(151, 11, 204,0.25)] text-[#970BCC] font-playfair font-bold text-[16px] leading-[24px] hover:scale-[1.02] hover:shadow-[0px_6px_28px_rgba(151, 11, 204,0.32)] transition-all duration-300 group cursor-pointer whitespace-nowrap shrink-0"
+                  className="flex items-center justify-center gap-[10px] px-6 py-4 rounded-[47px] bg-[rgba(151,11,204,0.15)] hover:bg-[rgba(151,11,204,0.25)] text-[#970BCC] font-playfair font-bold text-[16px] leading-[24px] hover:scale-[1.02] hover:shadow-[0px_6px_28px_rgba(151,11,204,0.32)] transition-all duration-300 group cursor-pointer whitespace-nowrap shrink-0"
                 >
                   <Icon className="w-5 h-5 text-[#970BCC] stroke-[2] shrink-0 group-hover:scale-110 transition-transform" />
                   <span

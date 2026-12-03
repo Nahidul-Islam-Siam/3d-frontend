@@ -71,7 +71,7 @@ export default function ShowdownExperienceGallery() {
       <div 
         className="absolute top-1/2 right-0 -translate-y-1/2 w-[700px] h-[700px] rounded-full pointer-events-none"
         style={{
-          background: 'radial-gradient(circle, rgba(151, 11, 204,0.08) 0%, transparent 70%)',
+          background: 'radial-gradient(circle, rgba(151,11,204,0.08) 0%, transparent 70%)',
           filter: 'blur(90px)',
         }}
       />
@@ -115,7 +115,7 @@ export default function ShowdownExperienceGallery() {
                 viewport={{ once: true, margin: '-40px' }}
                 transition={{ duration: 0.7, delay: i * 0.08, ease: [0.16, 1, 0.3, 1] }}
                 onClick={() => setActivePhotoIdx(card.id)}
-                className={`relative w-full ${card.flexWidth} h-[240px] sm:h-[270px] lg:h-[300px] rounded-[20px] sm:rounded-[24px] overflow-hidden bg-white/90 border border-[#EADCC5] hover:border-[#970BCC]/60 shadow-[0_8px_30px_rgba(44,38,30,0.08)] hover:shadow-[0_16px_45px_rgba(151, 11, 204,0.16)] transition-all duration-300 cursor-pointer group`}
+                className={`relative w-full ${card.flexWidth} h-[240px] sm:h-[270px] lg:h-[300px] rounded-[20px] sm:rounded-[24px] overflow-hidden bg-white/90 border border-[#EADCC5] hover:border-[#970BCC]/60 shadow-[0_8px_30px_rgba(44,38,30,0.08)] hover:shadow-[0_16px_45px_rgba(151,11,204,0.16)] transition-all duration-300 cursor-pointer group`}
               >
                 {photoUrls[card.id] ? (
                   <img
@@ -141,7 +141,7 @@ export default function ShowdownExperienceGallery() {
                 viewport={{ once: true, margin: '-40px' }}
                 transition={{ duration: 0.7, delay: (i + 3) * 0.08, ease: [0.16, 1, 0.3, 1] }}
                 onClick={() => setActivePhotoIdx(card.id)}
-                className={`relative w-full ${card.flexWidth} h-[240px] sm:h-[270px] lg:h-[300px] rounded-[20px] sm:rounded-[24px] overflow-hidden bg-white/90 border border-[#EADCC5] hover:border-[#970BCC]/60 shadow-[0_8px_30px_rgba(44,38,30,0.08)] hover:shadow-[0_16px_45px_rgba(151, 11, 204,0.16)] transition-all duration-300 cursor-pointer group`}
+                className={`relative w-full ${card.flexWidth} h-[240px] sm:h-[270px] lg:h-[300px] rounded-[20px] sm:rounded-[24px] overflow-hidden bg-white/90 border border-[#EADCC5] hover:border-[#970BCC]/60 shadow-[0_8px_30px_rgba(44,38,30,0.08)] hover:shadow-[0_16px_45px_rgba(151,11,204,0.16)] transition-all duration-300 cursor-pointer group`}
               >
                 {photoUrls[card.id] ? (
                   <img

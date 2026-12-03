@@ -271,7 +271,7 @@ export default function MomentsWhyWeServeSection({
             transition={{ duration: 0.8, delay: 0.15, ease: [0.16, 1, 0.3, 1] }}
             className="text-left sm:text-right shrink-0 self-start sm:self-auto"
           >
-            <p className="text-[#E06D1A] font-sans font-medium text-sm sm:text-base lg:text-[16px] leading-snug">
+            <p className="text-[#970BCC] font-sans font-medium text-sm sm:text-base lg:text-[16px] leading-snug">
               Every person has a<br className="hidden sm:inline" /> part in the story.
             </p>
           </motion.div>
@@ -289,7 +289,7 @@ export default function MomentsWhyWeServeSection({
               {/* ─── Top Card ─── */}
               <div
                 onClick={() => setSelectedItem(col.topCard.data)}
-                className={`group relative ${col.topCard.heightClass} w-full rounded-[18px] sm:rounded-[22px] lg:rounded-[24px] overflow-hidden border border-[#D2C9B5]/80 bg-stone-200 cursor-pointer shadow-[0_4px_16px_rgba(0,0,0,0.04)] hover:shadow-[0_16px_36px_rgba(151, 11, 204,0.22)] hover:border-[#970BCC] transition-all duration-300 hover:scale-[1.02]`}
+                className={`group relative ${col.topCard.heightClass} w-full rounded-[18px] sm:rounded-[22px] lg:rounded-[24px] overflow-hidden border border-[#D2C9B5]/80 bg-stone-200 cursor-pointer shadow-[0_4px_16px_rgba(0,0,0,0.04)] hover:shadow-[0_16px_36px_rgba(151,11,204,0.22)] hover:border-[#970BCC] transition-all duration-300 hover:scale-[1.02]`}
               >
                 <img
                   src={col.topCard.data.image}
@@ -325,7 +325,7 @@ export default function MomentsWhyWeServeSection({
               {/* ─── Bottom Card ─── */}
               <div
                 onClick={() => setSelectedItem(col.bottomCard.data)}
-                className={`group relative ${col.bottomCard.heightClass} w-full rounded-[18px] sm:rounded-[22px] lg:rounded-[24px] overflow-hidden border border-[#D2C9B5]/80 bg-stone-200 cursor-pointer shadow-[0_4px_16px_rgba(0,0,0,0.04)] hover:shadow-[0_16px_36px_rgba(151, 11, 204,0.22)] hover:border-[#970BCC] transition-all duration-300 hover:scale-[1.02]`}
+                className={`group relative ${col.bottomCard.heightClass} w-full rounded-[18px] sm:rounded-[22px] lg:rounded-[24px] overflow-hidden border border-[#D2C9B5]/80 bg-stone-200 cursor-pointer shadow-[0_4px_16px_rgba(0,0,0,0.04)] hover:shadow-[0_16px_36px_rgba(151,11,204,0.22)] hover:border-[#970BCC] transition-all duration-300 hover:scale-[1.02]`}
               >
                 <img
                   src={col.bottomCard.data.image}

@@ -144,16 +144,16 @@ export default function SideNav({ isOpen, handleClose }: SideNavProps) {
                             onClick={handleClose}
                             className={`group relative flex items-center justify-between px-3.5 py-2.5 rounded-xl transition-all duration-150 text-[13.5px] leading-snug ${
                               active
-                                ? 'bg-[#F2E5CA] text-[#E06D28] font-semibold shadow-xs'
-                                : 'text-[#2B251F] font-medium hover:text-[#E06D28] hover:bg-[#F2E7CF]/70'
+                                ? 'bg-[#F2E5CA] text-[#970BCC] font-semibold shadow-xs'
+                                : 'text-[#2B251F] font-medium hover:text-[#970BCC] hover:bg-[#F2E7CF]/70'
                             }`}
                           >
                             <div className="flex items-center gap-3 min-w-0">
                               <Icon 
                                 className={`w-4 h-4 transition-colors flex-shrink-0 ${
                                   active 
-                                    ? 'text-[#E06D28]' 
-                                    : 'text-[#8C7654] group-hover:text-[#E06D28]'
+                                    ? 'text-[#970BCC]' 
+                                    : 'text-[#8C7654] group-hover:text-[#970BCC]'
                                 }`} 
                               />
                               <span className="truncate">{item.label}</span>
@@ -162,8 +162,8 @@ export default function SideNav({ isOpen, handleClose }: SideNavProps) {
                             <ChevronRight 
                               className={`w-3.5 h-3.5 transition-all flex-shrink-0 ${
                                 active
-                                  ? 'text-[#E06D28] opacity-100 translate-x-0'
-                                  : 'text-[#B8A78D] opacity-40 group-hover:opacity-100 group-hover:text-[#E06D28] group-hover:translate-x-0.5'
+                                  ? 'text-[#970BCC] opacity-100 translate-x-0'
+                                  : 'text-[#B8A78D] opacity-40 group-hover:opacity-100 group-hover:text-[#970BCC] group-hover:translate-x-0.5'
                               }`} 
                             />
                           </Link>
@@ -180,7 +180,7 @@ export default function SideNav({ isOpen, handleClose }: SideNavProps) {
               <Link 
                 to="/donate" 
                 onClick={handleClose}
-                className="w-full flex items-center justify-center gap-2.5 py-3 px-5 rounded-full bg-[#970BCC] hover:bg-[#7E09AB] active:scale-[0.99] text-white text-[14px] font-serif font-bold tracking-wider shadow-[0_4px_16px_rgba(151, 11, 204,0.25)] transition-all"
+                className="w-full flex items-center justify-center gap-2.5 py-3 px-5 rounded-full bg-[#970BCC] hover:bg-[#7E09AB] active:scale-[0.99] text-white text-[14px] font-serif font-bold tracking-wider shadow-[0_4px_16px_rgba(151,11,204,0.25)] transition-all"
               >
                 <span>Give Hope / Donate</span>
                 <img src={btnArrow} alt="" className="h-3.5 w-auto object-contain" />

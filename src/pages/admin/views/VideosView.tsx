@@ -477,7 +477,7 @@ export default function VideosView({
                       fontWeight: 600,
                       color: '#FFFFFF',
                       padding: '0 24px',
-                      boxShadow: '0 2px 8px rgba(151, 11, 204, 0.28)',
+                      boxShadow: '0 2px 8px rgba(151,11,204, 0.28)',
                     }}
                   >
                     {submitLabel}
@@ -933,7 +933,7 @@ export default function VideosView({
               fontWeight: 600,
               padding: '0 20px',
               color: '#FFFFFF',
-              boxShadow: '0 2px 8px rgba(151, 11, 204, 0.28)',
+              boxShadow: '0 2px 8px rgba(151,11,204, 0.28)',
               display: 'inline-flex',
               alignItems: 'center',
               gap: 6,
@@ -1094,11 +1094,11 @@ export default function VideosView({
                             width: 52,
                             height: 52,
                             borderRadius: '50%',
-                            backgroundColor: 'rgba(151, 11, 204, 0.9)',
+                            backgroundColor: 'rgba(151,11,204, 0.9)',
                             display: 'flex',
                             alignItems: 'center',
                             justifyContent: 'center',
-                            boxShadow: '0 4px 14px rgba(151, 11, 204, 0.4)',
+                            boxShadow: '0 4px 14px rgba(151,11,204, 0.4)',
                           }}
                         >
                           <PlayCircleOutlined style={{ fontSize: 28, color: '#FFFFFF', marginLeft: 2 }} />
@@ -1278,7 +1278,7 @@ export default function VideosView({
                                 fontSize: 12,
                                 height: 32,
                                 padding: '0 12px',
-                                boxShadow: '0 2px 6px rgba(151, 11, 204,0.25)',
+                                boxShadow: '0 2px 6px rgba(151,11,204,0.25)',
                               }
                         }
                         onClick={() => handleTogglePublish(slot)}

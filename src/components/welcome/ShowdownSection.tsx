@@ -161,8 +161,8 @@ export default function ShowdownSection({
             className={`relative max-w-[1240px] mx-auto rounded-[28px] sm:rounded-[36px] bg-gradient-to-b from-[#251236] via-[#1A0B26] to-[#12071C] border border-purple-500/20 py-8 sm:py-12 px-4 sm:px-8 shadow-2xl overflow-hidden select-none ${className}`}
           >
             {/* Ambient glows inside card */}
-            <div className="absolute top-1/2 -left-20 sm:-left-32 -translate-y-1/2 w-[420px] sm:w-[540px] h-[650px] sm:h-[800px] bg-[radial-gradient(ellipse_at_center,_rgba(151, 11, 204,0.42)_0%,_rgba(126, 9, 171,0.18)_45%,_transparent_75%)] blur-[85px] pointer-events-none" />
-            <div className="absolute top-1/2 -right-20 sm:-right-32 -translate-y-1/2 w-[400px] sm:w-[500px] h-[620px] sm:h-[750px] bg-[radial-gradient(ellipse_at_center,_rgba(151, 11, 204,0.32)_0%,_rgba(126, 9, 171,0.12)_45%,_transparent_75%)] blur-[85px] pointer-events-none" />
+            <div className="absolute top-1/2 -left-20 sm:-left-32 -translate-y-1/2 w-[420px] sm:w-[540px] h-[650px] sm:h-[800px] bg-[radial-gradient(ellipse_at_center,_rgba(151,11,204,0.42)_0%,_rgba(126,9,171,0.18)_45%,_transparent_75%)] blur-[85px] pointer-events-none" />
+            <div className="absolute top-1/2 -right-20 sm:-right-32 -translate-y-1/2 w-[400px] sm:w-[500px] h-[620px] sm:h-[750px] bg-[radial-gradient(ellipse_at_center,_rgba(151,11,204,0.32)_0%,_rgba(126,9,171,0.12)_45%,_transparent_75%)] blur-[85px] pointer-events-none" />
             <div className="absolute top-1/4 left-1/2 -translate-x-1/2 w-[600px] h-[400px] bg-[#8b5cf6]/10 rounded-full blur-[140px] pointer-events-none" />
 
             {content}
@@ -175,8 +175,8 @@ export default function ShowdownSection({
         >
           <div className={`relative w-full bg-gradient-to-b from-[#251236] via-[#1A0B26] to-[#12071C] ${rounded ? "rounded-[36px] sm:rounded-[52px] lg:rounded-[60px] shadow-2xl" : ""} flex items-center justify-center py-12 sm:py-16 lg:py-20 px-4 sm:px-6 overflow-hidden`}>
             {/* Intense ambient stage lighting glows matching Figma 1:1 */}
-            <div className="absolute top-1/2 -left-20 sm:-left-32 -translate-y-1/2 w-[420px] sm:w-[540px] h-[650px] sm:h-[800px] bg-[radial-gradient(ellipse_at_center,_rgba(151, 11, 204,0.42)_0%,_rgba(126, 9, 171,0.18)_45%,_transparent_75%)] blur-[85px] pointer-events-none" />
-            <div className="absolute top-1/2 -right-20 sm:-right-32 -translate-y-1/2 w-[400px] sm:w-[500px] h-[620px] sm:h-[750px] bg-[radial-gradient(ellipse_at_center,_rgba(151, 11, 204,0.32)_0%,_rgba(126, 9, 171,0.12)_45%,_transparent_75%)] blur-[85px] pointer-events-none" />
+            <div className="absolute top-1/2 -left-20 sm:-left-32 -translate-y-1/2 w-[420px] sm:w-[540px] h-[650px] sm:h-[800px] bg-[radial-gradient(ellipse_at_center,_rgba(151,11,204,0.42)_0%,_rgba(126,9,171,0.18)_45%,_transparent_75%)] blur-[85px] pointer-events-none" />
+            <div className="absolute top-1/2 -right-20 sm:-right-32 -translate-y-1/2 w-[400px] sm:w-[500px] h-[620px] sm:h-[750px] bg-[radial-gradient(ellipse_at_center,_rgba(151,11,204,0.32)_0%,_rgba(126,9,171,0.12)_45%,_transparent_75%)] blur-[85px] pointer-events-none" />
             <div className="absolute top-1/4 left-1/2 -translate-x-1/2 w-[600px] h-[400px] bg-[#8b5cf6]/10 rounded-full blur-[140px] pointer-events-none" />
             
             {content}

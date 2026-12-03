@@ -107,7 +107,7 @@ export default function InvestingInFutureSection() {
               autoAlpha: 1,
               y: 0,
               borderColor: '#970BCC',
-              boxShadow: '0 18px 45px rgba(151, 11, 204, 0.18)',
+              boxShadow: '0 18px 45px rgba(151,11,204, 0.18)',
               duration: stepDuration,
               ease: 'power2.out',
             },
@@ -246,7 +246,7 @@ export default function InvestingInFutureSection() {
         <div 
           className="absolute top-1/3 left-1/3 w-[800px] h-[800px] rounded-full pointer-events-none"
           style={{
-            background: 'radial-gradient(circle, rgba(151, 11, 204, 0.1) 0%, transparent 70%)',
+            background: 'radial-gradient(circle, rgba(151,11,204, 0.1) 0%, transparent 70%)',
             filter: 'blur(100px)',
           }}
           aria-hidden="true"
@@ -301,7 +301,7 @@ export default function InvestingInFutureSection() {
                     }}
                     className="absolute -inset-4 rounded-[32px] pointer-events-none"
                     style={{
-                      background: 'radial-gradient(circle, rgba(151, 11, 204, 0.25) 0%, transparent 70%)',
+                      background: 'radial-gradient(circle, rgba(151,11,204, 0.25) 0%, transparent 70%)',
                       filter: 'blur(30px)',
                     }}
                     aria-hidden="true"
