@@ -33,9 +33,9 @@ export function HowWeServeHeroSection({
   return (
     <section
       id={id}
-      className={`relative w-full bg-[#FAF4E6] pt-14 sm:pt-18 lg:pt-24 pb-14 sm:pb-20 lg:pb-28 px-6 sm:px-10 lg:px-16 xl:px-20 select-none overflow-hidden ${className}`}
+      className={`relative w-full min-h-screen flex items-center bg-[#FAF4E6] pt-28 sm:pt-32 lg:pt-[94px] pb-14 sm:pb-16 lg:pb-16 px-6 sm:px-10 lg:px-16 xl:px-20 select-none overflow-hidden ${className}`}
     >
-      <div className="w-full max-w-[1240px] xl:max-w-[1280px] mx-auto">
+      <div className="w-full max-w-[1420px] mx-auto">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 xl:gap-16 items-center">
           {/* ─── Left Column: Title & Mission Narrative ─── */}
           <motion.div
@@ -48,10 +48,10 @@ export function HowWeServeHeroSection({
             <h1
               style={{
                 fontFamily: "'Playfair Display', Georgia, serif",
-                color: "#121010",
-                lineHeight: "1.14",
+                color: "#141414",
+                lineHeight: "1.15",
               }}
-              className="text-4xl sm:text-5xl lg:text-[54px] xl:text-[58px] font-semibold tracking-tight mb-6 sm:mb-8"
+              className="text-4xl sm:text-5xl lg:text-[58px] xl:text-[64px] font-semibold tracking-normal mb-6 sm:mb-8"
             >
               One Mission.
               <br />
@@ -59,7 +59,7 @@ export function HowWeServeHeroSection({
             </h1>
 
             {/* Narrative Paragraphs */}
-            <div className="space-y-3.5 sm:space-y-4 max-w-xl font-sans text-sm sm:text-base text-[#3E342B] leading-relaxed">
+            <div className="space-y-3.5 sm:space-y-4 max-w-xl font-sans text-[15px] sm:text-[18px] text-[#121010]/80 leading-[24px]">
               <p className="font-medium text-[#121010]">
                 Every door opens because someone matters.
               </p>
@@ -85,7 +85,7 @@ export function HowWeServeHeroSection({
             transition={{ duration: 0.8, delay: 0.1, ease: [0.16, 1, 0.3, 1] }}
             className="lg:col-span-6 flex justify-center lg:justify-end items-center"
           >
-            <div className="relative w-full max-w-[480px] lg:max-w-[520px] xl:max-w-[550px] aspect-[386/357] rounded-[28px] sm:rounded-[36px] lg:rounded-[40px] overflow-hidden shadow-[0_16px_40px_rgba(0,0,0,0.06)] bg-[#FAF4E6] group">
+            <div className="relative w-full max-w-[540px] lg:max-w-[600px] xl:max-w-[660px] aspect-[386/357] rounded-[28px] sm:rounded-[36px] lg:rounded-[48px] overflow-hidden shadow-[0_16px_40px_rgba(0,0,0,0.06)] bg-[#FAF4E6] group">
               <video
                 ref={videoRef}
                 src={heroVideo}
@@ -105,7 +105,7 @@ export function HowWeServeHeroSection({
                   aria-label={isMuted ? "Unmute video sound" : "Mute video sound"}
                   className={`flex items-center gap-2 px-3.5 py-1.5 sm:px-4 sm:py-2 rounded-full text-xs font-sans font-semibold tracking-wide uppercase transition-all backdrop-blur-md shadow-xl cursor-pointer ${
                     isMuted
-                      ? 'bg-gradient-to-r from-[#970BCC] to-[#7E09AB] text-white shadow-[0_0_20px_rgba(151,11,204,0.5)] hover:scale-105 animate-pulse'
+                      ? 'bg-[#A009E4] text-white shadow-[0_0_20px_rgba(160,9,228,0.5)] hover:scale-105 animate-pulse'
                       : 'bg-black/70 hover:bg-black/90 text-white border border-white/30'
                   }`}
                 >
@@ -116,7 +116,7 @@ export function HowWeServeHeroSection({
                     </>
                   ) : (
                     <>
-                      <Volume2 className="w-3.5 h-3.5 text-[#970BCC]" />
+                      <Volume2 className="w-3.5 h-3.5 text-[#A009E4]" />
                       <span>Sound On</span>
                     </>
                   )}

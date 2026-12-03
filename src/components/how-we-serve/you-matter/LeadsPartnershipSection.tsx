@@ -96,7 +96,7 @@ export default function LeadsPartnershipSection() {
             {
               autoAlpha: 1,
               x: 0,
-              borderColor: '#970BCC',
+              borderColor: '#A009E4',
               boxShadow: '0 12px 35px rgba(151,11,204, 0.16)',
               duration: stepDuration,
               ease: 'power2.out',
@@ -121,7 +121,7 @@ export default function LeadsPartnershipSection() {
             tl.to(
               title,
               {
-                color: '#970BCC',
+                color: '#A009E4',
                 duration: stepDuration,
                 ease: 'power2.out',
               },
@@ -198,43 +198,49 @@ export default function LeadsPartnershipSection() {
     <div
       ref={containerRef}
       id="leads-partnership"
-      className="relative w-full bg-[#FFF3D9] text-[#2C261E] border-y border-[rgba(227,182,143,0.35)]"
+      className="relative w-full bg-[#A009E40D] text-[#272624] border-y border-[#A009E4]/15"
     >
       {/* ─── Pinned Stage Viewport ─── */}
       <section 
         ref={stageRef}
-        className="relative w-full h-screen min-h-[700px] flex items-center justify-center py-16 sm:py-20 lg:py-24 px-6 sm:px-12 lg:px-20 xl:px-28 select-none overflow-hidden"
+        className="relative w-full min-h-[760px] lg:min-h-[860px] flex items-center justify-center py-14 sm:py-16 lg:py-[56px] px-6 sm:px-12 lg:px-16 xl:px-20 select-none overflow-hidden"
       >
         {/* ─── Ambient Glow ─── */}
         <div 
           className="absolute top-1/2 right-1/4 -translate-y-1/2 w-[800px] h-[800px] rounded-full pointer-events-none"
           style={{
-            background: 'radial-gradient(circle, rgba(151,11,204, 0.1) 0%, transparent 65%)',
+            background: 'radial-gradient(circle, rgba(160,9,228, 0.08) 0%, transparent 65%)',
             filter: 'blur(100px)',
           }}
           aria-hidden="true"
         />
 
-        <div className="relative z-10 w-full max-w-[1720px] mx-auto grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
+        <div className="relative z-10 w-full max-w-[1420px] mx-auto grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
           
           {/* ─── Left Column: Partner Narrative (Pinned Anchor) ─── */}
-          <div className="lg:col-span-5 space-y-4">
+          <div className="lg:col-span-6 space-y-5">
             <h2
-              style={{ fontFamily: "'Playfair Display', Georgia, serif" }}
-              className="text-3xl sm:text-4xl md:text-5xl font-bold tracking-tight text-[#2C261E] leading-[1.18] max-w-md"
+              style={{
+                fontFamily: "'Playfair Display', Georgia, serif",
+                lineHeight: '1.22',
+              }}
+              className="text-3xl sm:text-4xl lg:text-[48px] font-semibold tracking-normal text-[#272624] max-w-[636px]"
             >
               Building Stronger Foundations Together.
             </h2>
 
-            <p className="text-[#574D3B] text-xs sm:text-sm lg:text-[15px] leading-relaxed font-sans max-w-md pt-1">
+            <p
+              style={{ fontFamily: 'Helvetica, Arial, sans-serif' }}
+              className="text-[15px] sm:text-[18px] leading-[26px] text-[#272624]/80 font-normal max-w-[729px]"
+            >
               Live Achieve Believe proudly partners with Life Skills, Empowerment and Development Services (LEADS) to provide engaging experiences for middle and high school students.
             </p>
           </div>
 
           {/* ─── Right Column: 5 Uniform Spotlight Cards ─── */}
-          <div className="lg:col-span-7 flex flex-col space-y-3 sm:space-y-3.5">
+          <div className="lg:col-span-6 flex flex-col space-y-3.5 sm:space-y-4">
             {leadsModules.map((module, idx) => (
-              <div key={module.id} className="relative">
+              <div key={module.id} className="relative w-full max-w-[614px] lg:ml-auto">
                 {/* Spotlight Aura Layer */}
                 <div
                   ref={(el) => {
@@ -242,29 +248,35 @@ export default function LeadsPartnershipSection() {
                   }}
                   className="absolute -inset-3 rounded-[28px] pointer-events-none"
                   style={{
-                    background: 'radial-gradient(circle, rgba(151,11,204, 0.22) 0%, transparent 70%)',
+                    background: 'radial-gradient(circle, rgba(160,9,228, 0.18) 0%, transparent 70%)',
                     filter: 'blur(25px)',
                   }}
                   aria-hidden="true"
                 />
 
-                {/* Module Card (Warm White Glass) */}
+                {/* Module Card */}
                 <div
                   ref={(el) => {
                     cardRefs.current[idx] = el;
                   }}
-                  className="group relative rounded-[20px] p-5 sm:p-5 lg:py-4.5 lg:px-7 bg-white/90 border border-[#E5D9C3] backdrop-blur-sm transition-colors duration-300 shadow-[0_6px_25px_rgba(116,99,67,0.06)] space-y-1 select-text"
+                  className="group relative rounded-[24px] px-7 sm:px-8 py-5 sm:py-6 min-h-[115px] sm:min-h-[130px] flex flex-col justify-center bg-[#C4BDAD]/10 border border-[#A009E4]/15 backdrop-blur-sm transition-colors duration-300 shadow-[0_6px_25px_rgba(160,9,228,0.04)] space-y-1.5 select-text"
                 >
                   <h3
                     ref={(el) => {
                       titleRefs.current[idx] = el;
                     }}
-                    style={{ fontFamily: "'Playfair Display', Georgia, serif" }}
-                    className="text-lg sm:text-xl lg:text-[21px] font-bold tracking-tight transition-colors text-[#2C261E]"
+                    style={{
+                      fontFamily: "'Playfair Display', Georgia, serif",
+                      lineHeight: '1.22',
+                    }}
+                    className="text-xl sm:text-[24px] lg:text-[28px] font-semibold tracking-normal transition-colors text-[#272624]"
                   >
                     {module.title}
                   </h3>
-                  <p className="text-xs sm:text-sm text-[#746343] font-sans leading-relaxed">
+                  <p
+                    style={{ fontFamily: 'Helvetica, Arial, sans-serif' }}
+                    className="text-[15px] sm:text-[18px] leading-[26px] text-[#272624]/80 font-normal"
+                  >
                     {module.subtitle}
                   </p>
                 </div>

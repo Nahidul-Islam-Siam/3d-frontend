@@ -109,7 +109,7 @@ export default function StaircaseProgressionSection() {
             tl.to(
               num,
               {
-                color: '#970BCC',
+                color: '#A009E4',
                 duration: stepDuration,
                 ease: 'power2.out',
               },
@@ -147,7 +147,7 @@ export default function StaircaseProgressionSection() {
               line,
               {
                 width: 36,
-                backgroundColor: '#970BCC',
+                backgroundColor: '#A009E4',
                 duration: stepDuration,
                 ease: 'power2.out',
               },
@@ -220,40 +220,41 @@ export default function StaircaseProgressionSection() {
     <div
       ref={containerRef}
       id="staircase-progression"
-      className="relative w-full bg-[#FFF3D9] text-[#2C261E] border-y border-[rgba(227,182,143,0.35)]"
+      className="relative w-full bg-[#A009E40D] text-[#2C261E] border-y border-[#A009E4]/15"
     >
       {/* ─── Pinned Stage Viewport ─── */}
       <section
         ref={stageRef}
-        className="relative w-full h-screen min-h-[700px] flex flex-col justify-between py-12 sm:py-16 lg:py-20 px-6 sm:px-12 lg:px-20 xl:px-28 select-none overflow-hidden"
+        className="relative w-full h-screen min-h-[700px] flex flex-col justify-between py-12 sm:py-16 lg:py-20 px-6 sm:px-12 lg:px-16 xl:px-20 select-none overflow-hidden"
       >
         {/* ─── Ambient Glow ─── */}
         <div 
           className="absolute top-1/4 left-10 w-[750px] h-[750px] rounded-full pointer-events-none"
           style={{
-            background: 'radial-gradient(circle, rgba(151,11,204, 0.1) 0%, transparent 65%)',
+            background: 'radial-gradient(circle, rgba(160,9,228, 0.1) 0%, transparent 65%)',
             filter: 'blur(100px)',
           }}
           aria-hidden="true"
         />
 
-        <div className="relative z-10 w-full max-w-[1720px] mx-auto flex-1 flex flex-col justify-between">
+        <div className="relative z-10 w-full max-w-[1420px] mx-auto flex-1 flex flex-col justify-between">
           
           {/* ─── Header: Proposition (Figma 1:1 Scale) ─── */}
-          <div ref={headerRef} className="max-w-4xl space-y-3.5 sm:space-y-4">
+          <div ref={headerRef} className="max-w-[1281px] space-y-4">
             <h2
-              style={{ fontFamily: "'Playfair Display', Georgia, serif" }}
-              className="text-2xl sm:text-3xl md:text-4xl lg:text-[40px] font-bold tracking-tight text-[#2C261E] leading-[1.25] max-w-3xl"
+              style={{
+                fontFamily: "'Playfair Display', Georgia, serif",
+                lineHeight: '1.22',
+              }}
+              className="text-3xl sm:text-4xl lg:text-[48px] font-semibold tracking-normal text-[#272624]"
             >
               Our children and young adults are the future of our families, our communities, and our world.
             </h2>
 
-            {/* Dotted Single Divider (Figma 1:1) */}
-            <div className="w-full max-w-[620px] pt-1 pb-1">
-              <div className="w-full border-t border-dotted border-[#D4C3A3]" />
-            </div>
-
-            <p className="text-[#574D3B] text-xs sm:text-sm lg:text-base leading-relaxed font-sans max-w-3xl">
+            <p
+              style={{ fontFamily: 'Helvetica, Arial, sans-serif' }}
+              className="text-[15px] sm:text-[18px] leading-[26px] text-[#272624]/80 max-w-[1281px]"
+            >
               One of the greatest gifts we can give them is the opportunity to understand their value before the world tries to define it for them. When young people recognize that they are valuable, they begin to value themselves. When they value themselves, they are more likely to value others.
             </p>
           </div>
@@ -277,7 +278,7 @@ export default function StaircaseProgressionSection() {
                       numberRefs.current[idx] = el;
                     }}
                     style={{ fontFamily: "'Playfair Display', Georgia, serif" }}
-                    className="block text-xs font-semibold tracking-widest text-[#A89878] transition-colors"
+                    className="block text-[20px] lg:text-[24px] font-bold leading-none text-[#746343]/25 transition-colors"
                   >
                     {step.number}
                   </span>
@@ -288,7 +289,7 @@ export default function StaircaseProgressionSection() {
                       titleRefs.current[idx] = el;
                     }}
                     style={{ fontFamily: "'Playfair Display', Georgia, serif" }}
-                    className="mt-2 text-xl lg:text-2xl font-bold tracking-tight uppercase text-[#8C7D64] transition-colors"
+                    className="mt-3 text-[20px] lg:text-[24px] font-bold leading-none tracking-normal uppercase text-[#272624] transition-colors"
                   >
                     {step.title}
                   </h3>
@@ -298,7 +299,8 @@ export default function StaircaseProgressionSection() {
                     ref={(el) => {
                       descRefs.current[idx] = el;
                     }}
-                    className="mt-2 text-xs sm:text-sm leading-relaxed text-[#574D3B] font-sans transition-colors max-w-[220px]"
+                    style={{ fontFamily: 'Helvetica, Arial, sans-serif' }}
+                    className="mt-3 text-[15px] lg:text-[18px] leading-[26px] text-[#272624]/80 transition-colors max-w-[277px]"
                   >
                     {step.desc}
                   </p>
@@ -322,9 +324,9 @@ export default function StaircaseProgressionSection() {
                   ref={(el) => {
                     stepCardRefs.current[idx] = el;
                   }}
-                  className="pl-4 border-l-2 border-[#970BCC]/60 space-y-1.5"
+                  className="pl-4 border-l-2 border-[#A009E4]/60 space-y-1.5"
                 >
-                  <span className="text-xs font-serif font-bold text-[#970BCC] tracking-widest">
+                  <span className="text-xs font-serif font-bold text-[#A009E4] tracking-widest">
                     {step.number}
                   </span>
                   <h3
@@ -346,8 +348,9 @@ export default function StaircaseProgressionSection() {
             ref={taglineRef}
             className="w-full text-center pb-2"
           >
-            <span 
-              className="text-[#970BCC] text-sm sm:text-base font-sans font-medium tracking-wide"
+            <span
+              style={{ fontFamily: "'Playfair Display', Georgia, serif" }}
+              className="text-[#A009E4] text-[20px] sm:text-[24px] font-bold leading-none tracking-normal"
             >
               Strong foundations are built.
             </span>

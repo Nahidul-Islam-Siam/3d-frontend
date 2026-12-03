@@ -106,7 +106,7 @@ export default function InvestingInFutureSection() {
             {
               autoAlpha: 1,
               y: 0,
-              borderColor: '#970BCC',
+              borderColor: '#A009E4',
               boxShadow: '0 18px 45px rgba(151,11,204, 0.18)',
               duration: stepDuration,
               ease: 'power2.out',
@@ -144,7 +144,7 @@ export default function InvestingInFutureSection() {
             tl.to(
               title,
               {
-                color: '#970BCC',
+                color: '#A009E4',
                 duration: stepDuration,
                 ease: 'power2.out',
               },
@@ -270,7 +270,7 @@ export default function InvestingInFutureSection() {
                 <div className="w-full border-t border-dotted border-[#D4C3A3]" />
               </div>
 
-              <p className="text-[#574D3B] text-xs sm:text-sm lg:text-[15px] leading-relaxed font-sans max-w-xl">
+              <p className="text-[#121010]/80 text-[15px] sm:text-[18px] leading-[26px] font-sans max-w-xl">
                 At Live Achieve Believe, we believe investing in the mental and emotional well-being of young people is one of the greatest investments we can make.
               </p>
             </div>
@@ -320,7 +320,7 @@ export default function InvestingInFutureSection() {
                         iconRefs.current[idx] = el;
                       }}
                     >
-                      <Icon className="w-7 h-7 text-[#970BCC] stroke-[1.6]" />
+                      <Icon className="w-7 h-7 text-[#A009E4] stroke-[1.6]" />
                     </div>
 
                     {/* Pillar Title */}
@@ -350,7 +350,7 @@ export default function InvestingInFutureSection() {
             className="text-center pb-2"
           >
             <p 
-              className="text-[#970BCC] text-xs sm:text-sm lg:text-base font-sans font-medium tracking-wide"
+              className="text-[#A009E4] text-xs sm:text-sm lg:text-base font-sans font-medium tracking-wide"
             >
               We want to help them build those tools before life asks them to use them.
             </p>

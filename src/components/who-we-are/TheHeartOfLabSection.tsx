@@ -18,7 +18,7 @@ export function TheHeartOfLabSection({
       id={id}
       className={`relative w-full bg-[#FAF4E6] py-16 sm:py-24 lg:py-32 px-6 sm:px-10 lg:px-16 xl:px-20 select-none overflow-hidden ${className}`}
     >
-      <div className="w-full max-w-[1240px] xl:max-w-[1300px] mx-auto">
+      <div className="w-full max-w-[1420px] mx-auto">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 xl:gap-16 items-center">
           {/* ─── Left Column: Heading & Narrative ─── */}
           <motion.div
@@ -29,7 +29,7 @@ export function TheHeartOfLabSection({
             className="lg:col-span-6 flex flex-col justify-center"
           >
             {/* Eyebrow */}
-            <p className="font-sans text-[11px] sm:text-xs uppercase tracking-[0.2em] text-[#666666] font-medium mb-3 sm:mb-4">
+            <p className="font-sans text-[15px] sm:text-[18px] leading-[24px] uppercase tracking-normal text-[#0B0B0A]/80 font-normal mb-3 sm:mb-4">
               THE HEART OF LAB
             </p>
 
@@ -37,16 +37,16 @@ export function TheHeartOfLabSection({
             <h2
               style={{
                 fontFamily: "'Playfair Display', Georgia, serif",
-                color: "#121010",
-                lineHeight: "1.2",
+                color: "#0B0B0A",
+                lineHeight: "1.22",
               }}
-              className="text-3xl sm:text-4xl lg:text-[42px] xl:text-[44px] font-semibold tracking-tight mb-5 sm:mb-6"
+              className="text-3xl sm:text-4xl lg:text-[48px] font-semibold tracking-normal mb-5 sm:mb-6"
             >
               We are people who<br />
               believe in people.
             </h2>
 
-            <div className="space-y-3.5 sm:space-y-4 font-sans text-xs sm:text-[13px] lg:text-[13.5px] text-[#444444] leading-relaxed">
+            <div className="space-y-4 font-sans text-[15px] sm:text-[18px] text-[#0B0B0A]/80 leading-[26px] max-w-[743px]">
               <p>
                 We believe compassion can be courageous. Kindness can be intentional. Faith can inspire meaningful action. And ordinary people, working together, can create extraordinary possibilities.
               </p>
@@ -61,7 +61,7 @@ export function TheHeartOfLabSection({
               </p>
               <p
                 style={{ fontFamily: "'Playfair Display', Georgia, serif" }}
-                className="pt-2 font-bold text-[#970BCC] text-[16px] sm:text-[17px] lg:text-[18px] leading-snug tracking-tight"
+                className="pt-2 font-serif font-bold text-[#A009E4]/80 text-[20px] sm:text-[24px] leading-[1.3] tracking-normal"
               >
                 A person. And that person matters.
               </p>

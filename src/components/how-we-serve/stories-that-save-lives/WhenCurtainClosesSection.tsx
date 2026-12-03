@@ -23,9 +23,9 @@ export default function WhenCurtainClosesSection() {
   return (
     <section 
       id="when-the-curtain-closes"
-      className="relative w-full bg-[#FFF3D9] text-[#2C261E] py-20 sm:py-28 px-6 sm:px-12 lg:px-20 xl:px-28 select-none overflow-hidden border-y border-[rgba(227,182,143,0.35)]"
+      className="relative w-full bg-[#A009E40D] text-[#2C261E] py-20 sm:py-28 px-6 sm:px-12 lg:px-16 xl:px-20 select-none overflow-hidden border-y border-[#A009E4]/15"
     >
-      <div className="relative z-10 w-full max-w-[1400px] mx-auto">
+      <div className="relative z-10 w-full max-w-[1420px] mx-auto">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-16 items-center">
           
           {/* ─── Left Column: Theatrical Narrative ─── */}
@@ -37,13 +37,16 @@ export default function WhenCurtainClosesSection() {
             className="lg:col-span-6 flex flex-col justify-center space-y-5"
           >
             <h2
-              style={{ fontFamily: "'Playfair Display', Georgia, serif" }}
-              className="text-3xl sm:text-4xl lg:text-[46px] font-semibold tracking-tight text-[#121010] leading-tight"
+              style={{
+                fontFamily: "'Playfair Display', Georgia, serif",
+                lineHeight: '1.22',
+              }}
+              className="text-3xl sm:text-4xl lg:text-[48px] font-semibold tracking-normal text-[#121010]"
             >
               When The Curtain Closes.
             </h2>
 
-            <div className="space-y-4 max-w-lg text-[#5A5043] text-xs sm:text-sm lg:text-[15px] leading-relaxed font-sans font-light">
+            <div className="space-y-4 max-w-lg text-[#121010]/80 text-[15px] sm:text-[18px] leading-[26px] font-sans font-normal">
               <p className="text-[#2C261E] font-medium">
                 The experience is only beginning.
               </p>
@@ -65,16 +68,16 @@ export default function WhenCurtainClosesSection() {
                 whileInView={{ opacity: 1, x: 0 }}
                 viewport={{ once: true, margin: '-40px' }}
                 transition={{ duration: 0.7, delay: idx * 0.08, ease: [0.16, 1, 0.3, 1] }}
-                className="group relative rounded-[18px] bg-white/90 backdrop-blur-sm border border-[#EADBBD] p-5 sm:p-6 shadow-[0_4px_16px_rgba(44,38,30,0.04)] hover:border-[#970BCC]/50 hover:bg-white transition-all duration-300"
+                className="group relative rounded-[18px] bg-white/90 backdrop-blur-sm border border-[#A009E4]/20 p-5 sm:p-6 shadow-[0_4px_16px_rgba(44,38,30,0.04)] hover:border-[#A009E4]/50 hover:bg-white transition-all duration-300"
               >
                 <div className="flex flex-col gap-1">
                   <h3
                     style={{ fontFamily: "'Playfair Display', Georgia, serif" }}
-                    className="text-base sm:text-lg font-bold tracking-wider text-[#121010] group-hover:text-[#970BCC] transition-colors uppercase"
+                    className="text-base sm:text-lg font-bold tracking-wider text-[#121010] group-hover:text-[#A009E4] transition-colors uppercase"
                   >
                     {card.role}
                   </h3>
-                  <p className="text-[#5A5043] text-xs sm:text-sm font-sans font-light">
+                  <p className="text-[#121010]/75 text-[14px] sm:text-[16px] leading-[24px] font-sans font-normal">
                     {card.action}
                   </p>
                 </div>

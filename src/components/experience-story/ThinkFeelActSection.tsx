@@ -1,4 +1,5 @@
 import { motion } from "framer-motion";
+import frame350Wave from "@/assets/icons/Frame 350.png";
 
 interface ThinkFeelActSectionProps {
   id?: string;
@@ -14,13 +15,13 @@ export default function ThinkFeelActSection({
       id={id}
       className={`relative w-full bg-[#FAF4E6] py-20 sm:py-28 lg:py-36 select-none overflow-hidden ${className}`}
     >
-      {/* ─── Wave Container Background Layer (values-wave-bg.png from Who We Are) ─── */}
+      {/* ─── Wave Container Background Layer (Frame 350.png) ─── */}
       <div
         className="absolute inset-0 w-full h-full pointer-events-none select-none z-0"
         aria-hidden="true"
       >
         <img
-          src="/who/values-wave-bg.png"
+          src={frame350Wave}
           alt=""
           className="w-full h-full object-fill object-center"
         />
@@ -52,7 +53,7 @@ export default function ThinkFeelActSection({
               Act with Purpose.
             </h2>
 
-            <p className="font-sans text-[15px] sm:text-[18px] leading-[24px] text-[#121010]/80 mt-5 sm:mt-6 max-w-lg">
+            <p className="font-sans text-[15px] sm:text-[16px] leading-[24px] text-[#000000] mt-5 sm:mt-6 max-w-[587px]">
               Because the best way out is always through. And sometimes, the most beautiful
               <br className="hidden sm:inline" /> part of the journey is discovering that we don't have to walk it alone.
             </p>
@@ -70,13 +71,13 @@ export default function ThinkFeelActSection({
             >
               <span
                 style={{ fontFamily: "'Playfair Display', Georgia, serif" }}
-                className="block text-3xl sm:text-4xl lg:text-[44px] font-semibold text-[#272624] tracking-tight leading-none"
+                className="block text-4xl sm:text-5xl lg:text-[64px] font-medium text-[#000000] tracking-normal leading-none"
               >
                 LIVE
               </span>
               <span
                 style={{ fontFamily: "'Playfair Display', Georgia, serif" }}
-                className="block text-xs sm:text-[13px] text-[#272624] font-normal mt-1.5"
+                className="block text-[16px] sm:text-[18px] text-[#000000] font-normal mt-2"
               >
                 with purpose.
               </span>
@@ -92,13 +93,13 @@ export default function ThinkFeelActSection({
             >
               <span
                 style={{ fontFamily: "'Playfair Display', Georgia, serif" }}
-                className="block text-3xl sm:text-4xl lg:text-[44px] font-semibold text-[#272624] tracking-tight leading-none"
+                className="block text-4xl sm:text-5xl lg:text-[64px] font-medium text-[#000000] tracking-normal leading-none"
               >
                 ACHIEVE
               </span>
               <span
                 style={{ fontFamily: "'Playfair Display', Georgia, serif" }}
-                className="block text-xs sm:text-[13px] text-[#272624] font-normal mt-1.5"
+                className="block text-[16px] sm:text-[18px] text-[#000000] font-normal mt-2"
               >
                 with determination.
               </span>
@@ -114,13 +115,13 @@ export default function ThinkFeelActSection({
             >
               <span
                 style={{ fontFamily: "'Playfair Display', Georgia, serif" }}
-                className="block text-3xl sm:text-4xl lg:text-[44px] font-semibold text-[#272624] tracking-tight leading-none"
+                className="block text-4xl sm:text-5xl lg:text-[64px] font-medium text-[#000000] tracking-normal leading-none"
               >
                 BELIEVE
               </span>
               <span
                 style={{ fontFamily: "'Playfair Display', Georgia, serif" }}
-                className="block text-xs sm:text-[13px] text-[#272624] font-normal mt-1.5"
+                className="block text-[16px] sm:text-[18px] text-[#000000] font-normal mt-2"
               >
                 in what's possible.
               </span>

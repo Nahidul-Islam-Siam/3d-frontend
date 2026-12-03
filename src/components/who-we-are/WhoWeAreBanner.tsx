@@ -24,7 +24,7 @@ export default function WhoWeAreBanner({
       id={id}
       className={`relative w-full bg-[#FAF4E6] pt-32 sm:pt-36 lg:pt-40 pb-16 sm:pb-20 lg:pb-24 px-6 sm:px-10 lg:px-14 xl:px-16 overflow-hidden select-none ${className}`}
     >
-      <div className="w-full max-w-[1240px] xl:max-w-[1300px] mx-auto">
+      <div className="w-full max-w-[1420px] mx-auto">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 xl:gap-16 items-center">
           {/* ─── Left Column: Headline, Narrative & Figma Action Buttons ─── */}
           <motion.div
@@ -40,7 +40,7 @@ export default function WhoWeAreBanner({
                 color: "#141414",
                 lineHeight: "1.15",
               }}
-              className="text-4xl sm:text-5xl lg:text-[52px] xl:text-[58px] font-bold tracking-tight mb-5 sm:mb-6"
+              className="text-4xl sm:text-5xl lg:text-[58px] xl:text-[64px] font-semibold tracking-normal mb-5 sm:mb-6"
             >
               People Matter. It&apos;s
               <br />
@@ -48,7 +48,7 @@ export default function WhoWeAreBanner({
             </h1>
 
             {/* Narrative Paragraphs */}
-            <div className="space-y-3 font-sans text-xs sm:text-[13.5px] lg:text-[14px] text-[#4A453E] leading-relaxed max-w-lg mb-8 sm:mb-10">
+            <div className="space-y-3 font-sans text-[15px] sm:text-[18px] leading-[24px] text-[#121010]/80 max-w-xl mb-8 sm:mb-10">
               <p>There is something extraordinary about being seen.</p>
               <p>
                 Not for what you have. Not for what you&apos;ve accomplished. Not for the

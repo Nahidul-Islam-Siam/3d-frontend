@@ -45,7 +45,7 @@ export default function StrongFoundationsSection() {
   return (
     <section
       id="strong-foundations"
-      className="relative w-full min-h-screen bg-[#FAF4E6] text-[#2C261E] flex items-center overflow-hidden select-none"
+      className="relative w-full min-h-[760px] lg:min-h-[820px] my-14 sm:my-20 lg:my-24 bg-[#FAF4E6] text-[#2C261E] flex items-center overflow-hidden select-none"
     >
       {/* ─── Embedded Keyframe Animations ─── */}
       <style>{`
@@ -88,7 +88,7 @@ export default function StrongFoundationsSection() {
       <div
         className="absolute top-1/2 left-[12%] -translate-y-1/2 w-[700px] h-[700px] rounded-full pointer-events-none z-10"
         style={{
-          background: 'radial-gradient(circle, rgba(151,11,204, 0.15) 0%, transparent 65%)',
+          background: 'radial-gradient(circle, rgba(160,9,228, 0.14) 0%, transparent 65%)',
           filter: 'blur(100px)',
         }}
         aria-hidden="true"
@@ -96,18 +96,18 @@ export default function StrongFoundationsSection() {
 
       {/* ─── Left Blend Veil (Ensures Text Stays 100% Legible on All Screens) ─── */}
       <div
-        className="absolute inset-y-0 left-0 w-full lg:w-[48%] bg-gradient-to-r from-[#FAF4E6] via-[#FAF4E6]/95 to-transparent z-15 pointer-events-none"
+        className="absolute inset-y-0 left-0 w-full lg:w-[52%] bg-gradient-to-r from-[#FAF4E6] via-[#FAF4E6] to-transparent z-15 pointer-events-none"
         aria-hidden="true"
       />
 
       {/* ─── Main Content Container (Left-Aligned Text) ─── */}
-      <div className="relative z-20 w-full max-w-[1720px] mx-auto px-6 sm:px-12 lg:px-20 xl:px-28 py-20 lg:py-28 pointer-events-none">
+      <div className="relative z-20 w-full max-w-[1420px] mx-auto px-6 sm:px-12 lg:px-16 xl:px-20 py-20 lg:py-28 pointer-events-none">
         <motion.div
           initial={{ opacity: 0, x: -35 }}
           whileInView={{ opacity: 1, x: 0 }}
           viewport={{ once: true, margin: '-60px' }}
           transition={{ duration: 0.9, ease: [0.16, 1, 0.3, 1] }}
-          className="max-w-xl xl:max-w-2xl space-y-6 sm:space-y-7 pointer-events-auto"
+          className="max-w-md lg:max-w-[440px] xl:max-w-[480px] space-y-6 sm:space-y-7 pointer-events-auto"
         >
           {/* Main Title & Subtitle */}
           <div className="space-y-2.5">
@@ -117,7 +117,7 @@ export default function StrongFoundationsSection() {
             >
               You Matter
             </h2>
-            <p className="text-[#8F6629] text-xs sm:text-sm lg:text-[14px] font-sans tracking-widest uppercase font-semibold">
+            <p className="text-[#A009E4] text-xs sm:text-sm lg:text-[14px] font-sans tracking-widest uppercase font-semibold">
               Strong Foundations
             </p>
           </div>
@@ -130,7 +130,7 @@ export default function StrongFoundationsSection() {
           {/* Italic Quote */}
           <p
             style={{ fontFamily: "'Playfair Display', Georgia, serif" }}
-            className="text-[#574D3B] text-xl sm:text-2xl lg:text-[26px] font-normal leading-relaxed italic max-w-xl"
+            className="text-[#574D3B] text-xl sm:text-2xl lg:text-[26px] font-normal leading-relaxed italic max-w-[440px]"
           >
             “Sometimes hope begins when someone discovers their worth.”
           </p>
@@ -139,7 +139,7 @@ export default function StrongFoundationsSection() {
 
       {/* ─── Right Side: Diagonal Streaming Gallery (Full Bleed to Edges) ─── */}
       <div
-        className="absolute -right-[18%] sm:-right-[12%] md:-right-[8%] lg:right-[-4%] xl:right-[-1%] -top-[35%] sm:-top-[30%] -bottom-[35%] sm:-bottom-[30%] w-[130%] sm:w-[105%] md:w-[90%] lg:w-[68%] xl:w-[62%] flex flex-col justify-center gap-3 sm:gap-4 lg:gap-5 select-none pointer-events-auto z-10"
+        className="absolute -right-[18%] sm:-right-[12%] md:-right-[8%] lg:right-[-8%] xl:right-[-4%] -top-[35%] sm:-top-[30%] -bottom-[35%] sm:-bottom-[30%] w-[130%] sm:w-[105%] md:w-[90%] lg:w-[58%] xl:w-[54%] flex flex-col justify-center gap-3 sm:gap-4 lg:gap-5 select-none pointer-events-auto z-10"
         style={{
           transform: 'rotate(-28.5deg)',
           transformOrigin: 'center center',

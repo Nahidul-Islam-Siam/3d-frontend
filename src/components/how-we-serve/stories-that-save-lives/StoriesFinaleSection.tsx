@@ -21,7 +21,7 @@ export default function StoriesFinaleSection() {
         <div 
           className="absolute inset-0 pointer-events-none"
           style={{
-            background: 'radial-gradient(ellipse at 50% 25%, rgba(151,11,204, 0.08) 0%, rgba(20, 10, 5, 0.25) 80%)',
+            background: 'radial-gradient(ellipse at 50% 25%, rgba(160,9,228, 0.08) 0%, rgba(20, 10, 5, 0.25) 80%)',
           }}
         />
       </div>
@@ -40,7 +40,7 @@ export default function StoriesFinaleSection() {
           Let&apos;s Be The Reason Someone
           <br />
           Believes{' '}
-          <span className="text-[#970BCC]">
+          <span className="text-[#A009E4]">
             Tomorrow Is Worth
             <br />
             Seeing.
@@ -53,7 +53,7 @@ export default function StoriesFinaleSection() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, margin: '-50px' }}
           transition={{ duration: 0.8, delay: 0.12, ease: [0.16, 1, 0.3, 1] }}
-          className="text-white/85 text-xs sm:text-sm lg:text-[14.5px] leading-relaxed font-sans font-light max-w-2xl mb-10 sm:mb-12"
+          className="text-white/85 text-[15px] sm:text-[18px] leading-[26px] font-sans font-normal max-w-2xl mb-10 sm:mb-12"
         >
           Whether you join as an attendee, sponsor a school presentation, or bring this healing theatrical dialogue to your workplace, you are an essential steward of hope.
         </motion.p>

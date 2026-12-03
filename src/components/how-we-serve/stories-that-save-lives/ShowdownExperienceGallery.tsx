@@ -71,22 +71,25 @@ export default function ShowdownExperienceGallery() {
       <div 
         className="absolute top-1/2 right-0 -translate-y-1/2 w-[700px] h-[700px] rounded-full pointer-events-none"
         style={{
-          background: 'radial-gradient(circle, rgba(151,11,204,0.08) 0%, transparent 70%)',
+          background: 'radial-gradient(circle, rgba(160,9,228,0.08) 0%, transparent 70%)',
           filter: 'blur(90px)',
         }}
       />
 
-      <div className="relative z-10 w-full max-w-[1720px] mx-auto">
+      <div className="relative z-10 w-full max-w-[1420px] mx-auto">
         
         {/* ─── Header Section (Figma 1:1) ─── */}
-        <div className="max-w-2xl mb-10 sm:mb-14">
+        <div className="max-w-3xl mb-10 sm:mb-14">
           <motion.h2
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, margin: '-50px' }}
             transition={{ duration: 0.8, ease: [0.16, 1, 0.3, 1] }}
-            style={{ fontFamily: "'Playfair Display', Georgia, serif" }}
-            className="text-2xl sm:text-3xl lg:text-[34px] font-medium tracking-tight text-[#2C261E] mb-3.5 leading-snug"
+            style={{
+              fontFamily: "'Playfair Display', Georgia, serif",
+              lineHeight: '1.22',
+            }}
+            className="text-3xl sm:text-4xl lg:text-[48px] font-semibold tracking-normal text-[#121010] mb-4"
           >
             Life in Full Motion: The Showdown Experience
           </motion.h2>
@@ -96,7 +99,7 @@ export default function ShowdownExperienceGallery() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, margin: '-50px' }}
             transition={{ duration: 0.8, delay: 0.12, ease: [0.16, 1, 0.3, 1] }}
-            className="text-[#5A5043] text-xs sm:text-sm lg:text-[14px] font-light leading-relaxed max-w-xl"
+            className="text-[#121010]/80 text-[15px] sm:text-[18px] font-normal leading-[26px] max-w-2xl"
           >
             Not a lecture. Not clinical detachment. A vibrant theater of human voices, genuine tears of relief, uncurated laughter, and community presence.
           </motion.p>

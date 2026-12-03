@@ -1,6 +1,5 @@
 import { useState } from 'react';
 import { motion } from 'framer-motion';
-import leftLeaf from '@/assets/icons/Group.png';
 
 export interface PurePhotographySectionProps {
   id?: string;
@@ -49,21 +48,9 @@ export default function PurePhotographySection({
   return (
     <section
       id={id}
-      className={`relative w-full bg-[#FAF4E6] py-8 sm:py-12 lg:py-14 px-4 sm:px-10 lg:px-16 overflow-hidden select-none ${className}`}
+      className={`relative w-full bg-[#FAF4E6] py-20 sm:py-24 lg:py-28 px-4 sm:px-10 lg:px-16 overflow-hidden select-none ${className}`}
     >
-      {/* ─── Decorative Leaf Flourish - Top Left (Group.png) ─── */}
-      <motion.img
-        initial={{ opacity: 0, x: -16 }}
-        whileInView={{ opacity: 0.85, x: 0 }}
-        viewport={{ once: true, margin: '-40px' }}
-        transition={{ duration: 0.85, ease: [0.16, 1, 0.3, 1] }}
-        src={leftLeaf}
-        alt=""
-        aria-hidden="true"
-        className="absolute -top-6 -left-6 w-32 sm:w-44 lg:w-56 opacity-85 pointer-events-none select-none z-0"
-      />
-
-      <div className="relative z-10 w-full max-w-7xl mx-auto">
+      <div className="relative z-10 w-full max-w-[1420px] mx-auto">
         
         {/* ─── Section Headline (Exact Figma Specs: 48px, font-weight 600, #272624, line-height normal) ─── */}
         <motion.div
@@ -76,17 +63,17 @@ export default function PurePhotographySection({
           <h2
             style={{
               fontFamily: "'Playfair Display', Georgia, serif",
-              color: '#272624',
-              lineHeight: 'normal',
+              color: '#121010',
+              lineHeight: '1.22',
             }}
-            className="text-3xl sm:text-4xl lg:text-[48px] font-semibold tracking-tight"
+            className="text-3xl sm:text-4xl lg:text-[48px] font-semibold tracking-normal"
           >
             Pure photography, quiet moments, zero staged gloss.
           </h2>
         </motion.div>
 
         {/* ─── Interactive Expanding Accordion Gallery on Hover ─── */}
-        <div className="mt-12 sm:mt-16 lg:mt-20 flex flex-col lg:flex-row gap-6 sm:gap-8 lg:gap-6 items-stretch">
+        <div className="mt-14 sm:mt-16 lg:mt-20 flex flex-col lg:flex-row gap-6 sm:gap-8 lg:gap-7 items-stretch">
           {photoCards.map((card, idx) => {
             const isActive = activeIndex === idx;
 

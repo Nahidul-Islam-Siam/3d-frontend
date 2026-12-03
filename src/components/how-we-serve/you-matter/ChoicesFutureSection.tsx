@@ -27,9 +27,9 @@ export default function ChoicesFutureSection() {
   return (
     <section 
       id="choices-future"
-      className="relative w-full bg-[#FAF4E6] text-[#2C261E] py-20 sm:py-24 lg:py-32 px-6 sm:px-12 lg:px-20 xl:px-28 select-none overflow-hidden"
+      className="relative w-full bg-[#FAF4E6] text-[#2C261E] py-20 sm:py-24 lg:py-28 px-6 sm:px-12 lg:px-20 xl:px-28 select-none overflow-hidden"
     >
-      <div className="relative z-10 w-full max-w-[1720px] mx-auto flex flex-col items-center text-center">
+      <div className="relative z-10 w-full max-w-[1420px] mx-auto flex flex-col items-center text-center">
         
         {/* ─── Part 1: Headline & Subtitle ─── */}
         <motion.div
@@ -40,19 +40,22 @@ export default function ChoicesFutureSection() {
           className="max-w-3xl mx-auto space-y-3.5 mb-14 sm:mb-16 lg:mb-20"
         >
           <h2
-            style={{ fontFamily: "'Playfair Display', Georgia, serif" }}
-            className="text-3xl sm:text-4xl md:text-5xl font-semibold tracking-tight text-[#121010] leading-tight"
+            style={{
+              fontFamily: "'Playfair Display', Georgia, serif",
+              lineHeight: '1.22',
+            }}
+            className="text-3xl sm:text-4xl lg:text-[48px] font-semibold tracking-normal text-[#121010]"
           >
             Our choices help shape
             <br className="hidden sm:inline" /> our future.
           </h2>
-          <p className="text-[#574D3B] text-xs sm:text-sm lg:text-[15px] leading-relaxed font-sans max-w-2xl mx-auto pt-1">
+          <p className="text-[#121010]/80 text-[15px] sm:text-[18px] leading-[26px] font-sans max-w-2xl mx-auto pt-1">
             While none of us can control every circumstance we encounter, we can learn healthy ways to respond, grow, and move forward.
           </p>
         </motion.div>
 
         {/* ─── Part 2: 4 Decision Step Columns (Figma 1:1) ─── */}
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6 w-full max-w-5xl mx-auto mb-20 sm:mb-24 lg:mb-28">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 sm:gap-6 w-full max-w-[1160px] mx-auto mb-16 sm:mb-20 lg:mb-24">
           {choices.map((choice, idx) => (
             <motion.div
               key={choice.step}
@@ -60,27 +63,29 @@ export default function ChoicesFutureSection() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, margin: '-40px' }}
               transition={{ duration: 0.7, delay: idx * 0.1, ease: [0.16, 1, 0.3, 1] }}
-              className={`relative flex flex-col items-center justify-center p-6 sm:p-7 rounded-[22px] transition-all duration-300 ${
-                idx === 3
-                  ? 'bg-white/80 border border-[#E5D9C3] shadow-[0_8px_30px_rgba(116,99,67,0.06)]'
-                  : 'bg-transparent border-t sm:border-t-0 sm:border-l first:border-0 border-[#D4C3A3]/60'
-              }`}
+              className="relative flex flex-col items-center justify-center py-10 sm:py-12 px-6 rounded-[16px] bg-[#A009E4]/[0.02] border border-[#A009E4]/20 transition-all duration-300 hover:border-[#A009E4]/45 hover:bg-[#A009E4]/[0.04]"
             >
               {/* Step Number */}
-              <span className="text-xs sm:text-sm font-semibold tracking-widest text-[#970BCC] font-sans mb-3 block">
+              <span
+                style={{ fontFamily: "'Playfair Display', Georgia, serif" }}
+                className="text-base sm:text-lg font-bold tracking-wider text-[#A009E4] mb-5 block"
+              >
                 {choice.step}
               </span>
 
               {/* Action Title */}
               <h3
                 style={{ fontFamily: "'Playfair Display', Georgia, serif" }}
-                className="text-xl sm:text-2xl font-bold tracking-tight text-[#970BCC] uppercase leading-none mb-3"
+                className="text-xl sm:text-2xl font-bold tracking-tight text-[#A009E4] uppercase leading-none mb-2.5"
               >
                 {choice.action}
               </h3>
 
               {/* Meaning / Agency */}
-              <p className="text-[11px] sm:text-xs font-sans font-semibold tracking-widest text-[#574D3B] uppercase">
+              <p
+                style={{ fontFamily: "'Playfair Display', Georgia, serif" }}
+                className="text-[11px] sm:text-xs font-semibold tracking-wider text-[#121010] uppercase"
+              >
                 {choice.meaning}
               </p>
             </motion.div>
@@ -96,17 +101,17 @@ export default function ChoicesFutureSection() {
           className="max-w-3xl mx-auto space-y-6 sm:space-y-8"
         >
           <div className="space-y-2 max-w-2xl mx-auto">
-            <p className="text-[#574D3B] text-xs sm:text-sm lg:text-[15px] leading-relaxed font-sans">
+            <p className="text-[#121010]/80 text-[15px] sm:text-[18px] leading-[26px] font-sans">
               When young people are equipped with healthy values, supportive relationships, and practical life skills, amazing outcomes become possible.
             </p>
-            <p className="text-[#8F6629] text-xs sm:text-sm font-sans font-medium pt-1">
+            <p className="text-[#121010]/80 text-[15px] sm:text-[18px] font-sans font-normal pt-1">
               Every lesson points back to one simple truth:
             </p>
           </div>
 
           <h2
             style={{ fontFamily: "'Playfair Display', Georgia, serif" }}
-            className="text-4xl sm:text-5xl md:text-6xl lg:text-[76px] font-bold tracking-tight text-[#970BCC] uppercase leading-none select-none drop-shadow-[0_4px_24px_rgba(151,11,204,0.25)]"
+            className="text-4xl sm:text-5xl md:text-6xl lg:text-[64px] font-bold tracking-tight text-[#A009E4] uppercase leading-none select-none"
           >
             YOU MATTER.
           </h2>

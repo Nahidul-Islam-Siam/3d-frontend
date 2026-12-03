@@ -18,7 +18,7 @@ export function WeBelieveInThePowerOfTogetherSection({
       id={id}
       className={`relative w-full bg-[#FAF4E6] py-16 sm:py-24 lg:py-32 px-6 sm:px-10 lg:px-16 xl:px-20 select-none overflow-hidden ${className}`}
     >
-      <div className="w-full max-w-[1240px] xl:max-w-[1300px] mx-auto">
+      <div className="w-full max-w-[1420px] mx-auto">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 xl:gap-16 items-center">
           {/* ─── Left Column: 4-Photo Collage ─── */}
           <motion.div
@@ -86,16 +86,16 @@ export function WeBelieveInThePowerOfTogetherSection({
             <h2
               style={{
                 fontFamily: "'Playfair Display', Georgia, serif",
-                color: "#121010",
-                lineHeight: "1.2",
+                color: "#0B0B0A",
+                lineHeight: "1.22",
               }}
-              className="text-3xl sm:text-4xl lg:text-[42px] xl:text-[44px] font-semibold tracking-tight mb-5 sm:mb-6"
+              className="text-3xl sm:text-4xl lg:text-[48px] font-semibold tracking-normal mb-5 sm:mb-6"
             >
               We Believe in the<br />
               Power of Together.
             </h2>
 
-            <div className="space-y-3.5 sm:space-y-4 font-sans text-xs sm:text-[13px] lg:text-[13.5px] text-[#444444] leading-relaxed">
+            <div className="space-y-4 font-sans text-[15px] sm:text-[18px] text-[#0B0B0A]/80 leading-[26px] max-w-[743px]">
               <p>
                 There is a beautiful truth about meaningful change. It rarely happens in isolation.
               </p>
@@ -108,7 +108,10 @@ export function WeBelieveInThePowerOfTogetherSection({
               <p>
                 We don&apos;t have to think alike, look alike, or have lived the same experiences to work toward something meaningful together.
               </p>
-              <p className="pt-2 font-bold text-[#970BCC] text-[14px] sm:text-[14.5px] lg:text-[15px] leading-snug">
+              <p
+                style={{ fontFamily: "'Playfair Display', Georgia, serif" }}
+                className="pt-2 font-serif font-bold text-[#A009E4]/80 text-[20px] sm:text-[24px] leading-[1.3] max-w-[567px]"
+              >
                 Our differences can become our strengths when our purpose brings us together.
               </p>
             </div>
