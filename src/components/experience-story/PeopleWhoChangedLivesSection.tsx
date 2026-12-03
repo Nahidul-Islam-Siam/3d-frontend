@@ -88,7 +88,7 @@ export default function PeopleWhoChangedLivesSection({
     >
       <div className="w-full max-w-[1360px] xl:max-w-[1440px] mx-auto px-6 sm:px-10 lg:px-16 xl:px-20">
         {/* ─── Header: Section Title & Narrative Intro ─── */}
-        <div className="text-center max-w-4xl mx-auto mb-12 sm:mb-14">
+        <div className="text-center max-w-4xl mx-auto mb-16 sm:mb-20 lg:mb-24">
           <motion.h2
             initial={{ opacity: 0, y: 18 }}
             whileInView={{ opacity: 1, y: 0 }}
@@ -186,8 +186,8 @@ export default function PeopleWhoChangedLivesSection({
         </div>
 
         {/* ─── Narrative Story: "More Than the Circumstances" ─── */}
-        <div className="max-w-[1040px] xl:max-w-[1140px] mx-auto space-y-6 text-left mb-16 sm:mb-24">
-          <div className="border-t border-[#E8DFC9] pt-12 sm:pt-16 mb-8" />
+        <div className="max-w-[1040px] xl:max-w-[1140px] mx-auto space-y-6 text-left mb-10 sm:mb-12">
+          <div className="border-t border-[#E8DFC9]" />
 
           <motion.div
             initial={{ opacity: 0, y: 16 }}
@@ -228,7 +228,7 @@ export default function PeopleWhoChangedLivesSection({
 
         {/* ─── Narrative Story: "The Importance of Human Connection" ─── */}
         <div className="max-w-[1040px] xl:max-w-[1140px] mx-auto space-y-6 text-left mb-20 sm:mb-28">
-          <div className="border-t border-[#E8DFC9] pt-12 sm:pt-16 mb-8" />
+          <div className="border-t border-[#E8DFC9]" />
 
           <motion.div
             initial={{ opacity: 0, y: 16 }}
@@ -237,10 +237,10 @@ export default function PeopleWhoChangedLivesSection({
             transition={{ duration: 0.6, ease: [0.16, 1, 0.3, 1] }}
             className="space-y-3.5"
           >
-            <h3 className="font-serif font-bold text-2xl sm:text-3xl text-[#141414]">
+            <h3 className="font-serif font-bold text-[22px] sm:text-[24px] leading-none text-[#272624]">
               The Importance of Human Connection
             </h3>
-            <p className="font-sans text-xs sm:text-sm lg:text-[14.5px] text-[#444444] leading-relaxed">
+            <p className="font-sans text-[15px] sm:text-[18px] leading-[24px] text-[#121010]/80">
               Through these experiences, the COO and DOO developed an even deeper appreciation for the importance of human connection. Together, these experiences have strengthened their commitment to helping create a community where people feel seen, heard, valued, and supported.
             </p>
           </motion.div>
@@ -258,18 +258,18 @@ export default function PeopleWhoChangedLivesSection({
                   transition={{ duration: 0.5, delay: idx * 0.08, ease: [0.16, 1, 0.3, 1] }}
                   style={{
                     borderRadius: "12px",
-                    border: "1px solid rgba(227, 182, 143, 0.40)",
+                    border: "1px solid rgba(160, 9, 228, 0.15)",
                     backgroundColor: "#A009E40D",
                   }}
-                  className="p-6 sm:p-7 lg:p-8 shadow-sm hover:shadow-md transition-shadow flex flex-col justify-start items-start text-left"
+                  className="p-6 shadow-sm hover:shadow-md transition-shadow flex flex-col justify-start items-start text-left"
                 >
-                  <div className="mb-4 sm:mb-5">
+                  <div className="mb-3.5">
                     <IconComponent className="w-7 h-7 sm:w-8 sm:h-8 text-[#A009E4]" strokeWidth={1.5} />
                   </div>
-                  <span className="font-sans text-xs sm:text-[13px] text-[#555555] font-medium tracking-normal mb-1.5 block">
+                  <span className="font-sans text-[14px] sm:text-[15px] text-[#121010]/80 font-normal tracking-normal mb-1.5 block">
                     {pillar.title}
                   </span>
-                  <p className="font-serif text-[#141414] text-base sm:text-lg lg:text-[19px] leading-snug font-normal">
+                  <p className="font-serif text-[#272624] text-[17px] sm:text-[18px] leading-[24px] font-normal">
                     {pillar.description}
                   </p>
                 </motion.div>
@@ -285,15 +285,15 @@ export default function PeopleWhoChangedLivesSection({
         whileInView={{ opacity: 1 }}
         viewport={{ once: true, margin: "-60px" }}
         transition={{ duration: 0.6, ease: [0.16, 1, 0.3, 1] }}
-        className="w-full bg-[rgba(242,226,203,0.30)] py-14 sm:py-16 lg:py-20 px-6 sm:px-10 text-center mt-16 sm:mt-24"
+        className="w-full bg-[#A009E40D] border-y border-[#A009E4]/15 py-14 sm:py-16 lg:py-20 px-6 sm:px-10 text-center mt-16 sm:mt-24"
       >
         <div className="flex flex-col items-center max-w-5xl mx-auto">
           <Quote className="w-5 h-5 sm:w-6 sm:h-6 text-[#A009E4] fill-[#A009E4] mb-3.5" />
-          <h3 className="font-serif font-bold text-lg sm:text-xl md:text-2xl lg:text-[26px] xl:text-[28px] text-[#141414] leading-snug">
+          <h3 className="font-serif font-bold text-lg sm:text-xl md:text-2xl lg:text-[26px] xl:text-[28px] text-[#272624] leading-snug">
             Because Every Person We Encounter Has A Story We May Not Fully Know.
           </h3>
-          <div className="w-44 sm:w-60 h-[1px] bg-[#E2D6C0] my-3.5 sm:my-4" />
-          <p className="font-sans text-xs sm:text-[13.5px] text-[#555555] font-normal leading-normal">
+          <div className="w-44 sm:w-60 h-[1px] bg-[#A009E4]/20 my-3.5 sm:my-4" />
+          <p className="font-sans text-[15px] sm:text-[18px] leading-[24px] text-[#121010]/80 font-normal">
             And every person deserves to be treated as though that story matters.
           </p>
         </div>
