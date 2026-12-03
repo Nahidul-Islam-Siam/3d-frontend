@@ -57,14 +57,21 @@ export default function NextEventSection({
             }}
             className="flex items-center gap-2.5 shrink-0"
           >
-            <FigmaButton
+            <a
               href="https://tickets.liveachievebelieve.org"
               target="_blank"
-              variant="primary"
-              size="sm"
+              rel="noopener noreferrer"
+              style={{ fontFamily: "'Playfair Display', Georgia, serif" }}
+              className="inline-flex items-center gap-[10px] px-5 py-3 h-[44px] sm:h-[48px] rounded-[32px] border-[0.5px] border-[#F6F6F6] bg-[#A009E4] hover:bg-[#8A07C5] text-[#F6F6F6] text-[13.5px] sm:text-[15px] font-bold uppercase tracking-wide transition-all shadow-[0_4px_16px_rgba(160,9,228,0.28)] hover:scale-[1.02]"
             >
-              TICKETS OPEN NOW
-            </FigmaButton>
+              <span>TICKETS OPEN NOW</span>
+              <svg className="w-5 h-5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.75" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                <path d="M2 9a3 3 0 0 1 0 6v2a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-2a3 3 0 0 1 0-6V7a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2Z" />
+                <path d="m9 15 6-6" />
+                <circle cx="9.5" cy="9.5" r=".75" fill="currentColor" />
+                <circle cx="14.5" cy="14.5" r=".75" fill="currentColor" />
+              </svg>
+            </a>
 
             <FigmaButton
               to="/movement"

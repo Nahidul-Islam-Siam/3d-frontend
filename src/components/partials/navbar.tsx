@@ -157,14 +157,14 @@ export default function Navbar() {
           opacity: isRevealed ? 1 : 0 
         }}
         transition={{ duration: 0.4, ease: [0.16, 1, 0.3, 1] }}
-        className={`fixed top-0 left-0 right-0 h-[74px] z-50 transition-all duration-300 ${
+        className={`fixed top-0 left-0 right-0 h-[74px] xl:h-[94px] z-50 transition-all duration-300 ${
           isTransparent
-            ? 'bg-transparent border-b border-transparent shadow-none'
+            ? 'bg-transparent shadow-none'
             : isDarkScrolled
-              ? 'bg-[#08070B]/90 backdrop-blur-md border-b border-white/10 shadow-[0_4px_30px_rgba(0,0,0,0.5)]'
+              ? 'bg-[#08070B]/90 backdrop-blur-md shadow-[0_1px_4px_rgba(0,0,0,0.45)]'
               : (hasScrolled || isCreamPage)
-                ? 'bg-[#FAF4E6]/95 backdrop-blur-md border-b border-[#e9dcbe] shadow-[0_4px_25px_rgba(0,0,0,0.03)]'
-                : 'bg-transparent border-b border-transparent shadow-none'
+                ? 'bg-[#FAF4E6] shadow-[0_1px_4px_rgba(0,0,0,0.18)]'
+                : 'bg-transparent shadow-none'
         } ${
           isRevealed ? 'pointer-events-auto' : 'pointer-events-none'
         }`}
@@ -248,7 +248,7 @@ export default function Navbar() {
                         transition={{ duration: 0.16, ease: [0.16, 1, 0.3, 1] }}
                         className="absolute top-full left-1/2 -translate-x-1/2 pt-2.5 z-50 pointer-events-auto"
                       >
-                        <div className="w-[285px] rounded-2xl p-2 bg-[#FAF4E6] border border-[#DECDB0] shadow-[0_16px_40px_rgba(40,25,10,0.12),0_2px_6px_rgba(40,25,10,0.04)]">
+                        <div className="w-[285px] rounded-2xl p-2 bg-[#FAF4E6] border border-[#C084FC]/60 shadow-[0_16px_40px_rgba(40,25,10,0.12),0_2px_6px_rgba(151,11,204,0.06)]">
                           <div className="flex flex-col space-y-0.5">
                             {item.children?.map((child) => {
                               const isChildActive = child.to.includes('#')
@@ -290,29 +290,29 @@ export default function Navbar() {
             })}
           </div>
 
-          {/* 3. Donate Button (Figma Outline on Dark Hero, Solid Orange on Cream) */}
+          {/* 3. Donate Button (Figma Exact #A009E4 Pill) */}
           <div className="flex items-center flex-shrink-0 ml-8 lg:ml-16 xl:mr-0 xl:ml-24">
             <Link to="/donate">
               <motion.button
                 whileHover={{ scale: 1.02 }}
                 whileTap={{ scale: 0.98 }}
-                className={`group inline-flex items-center gap-3.5 pl-6 pr-4 py-2 rounded-full transition-all whitespace-nowrap ${
+                className={`group inline-flex items-center gap-3 sm:gap-5 px-5 sm:px-6 py-2.5 sm:py-3 h-[42px] sm:h-[52px] rounded-[32px] transition-all whitespace-nowrap ${
                   isDarkTheme
                     ? isDonatePage
-                      ? 'border border-[#970BCC]/80 text-[#970BCC] bg-transparent hover:bg-[#970BCC]/10 shadow-none'
+                      ? 'border border-[#A009E4]/80 text-[#A009E4] bg-transparent hover:bg-[#A009E4]/10 shadow-none'
                       : 'border border-white/50 hover:border-white text-white bg-transparent hover:bg-white/10 shadow-none'
-                    : 'bg-[#970BCC] hover:bg-[#7E09AB] text-white shadow-sm border border-transparent'
+                    : 'bg-[#A009E4] hover:bg-[#8A07C5] text-[#F6F6F6] shadow-sm border border-transparent'
                 }`}
               >
-                <span className={`font-serif font-bold text-[15px] tracking-wide leading-none whitespace-nowrap ${
-                  isDarkTheme && isDonatePage ? 'text-[#970BCC]' : 'text-white'
+                <span className={`font-serif font-bold text-[15px] sm:text-[18px] tracking-normal leading-[24px] whitespace-nowrap ${
+                  isDarkTheme && isDonatePage ? 'text-[#A009E4]' : 'text-[#F6F6F6]'
                 }`}>
                   Donate
                 </span>
                 <img 
                   src={btnArrow} 
                   alt="" 
-                  className="h-[21px] w-auto object-contain group-hover:translate-x-0.5 transition-transform" 
+                  className="h-[24px] sm:h-[28px] w-auto object-contain group-hover:translate-x-0.5 transition-transform" 
                 />
               </motion.button>
             </Link>

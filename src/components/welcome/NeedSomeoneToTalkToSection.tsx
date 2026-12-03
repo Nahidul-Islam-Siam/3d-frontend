@@ -12,7 +12,7 @@ export function NeedSomeoneToTalkToSection({
   return (
     <section
       id={id}
-      className={`relative w-full bg-[#FFF3D9] py-10 sm:py-14 lg:py-16 px-4 sm:px-8 lg:px-12 select-none overflow-hidden ${className}`}
+      className={`relative w-full bg-[#A009E40D] py-10 sm:py-14 lg:py-16 px-4 sm:px-8 lg:px-12 select-none overflow-hidden ${className}`}
     >
       <div className="w-full max-w-[1080px] mx-auto flex justify-center">
         <motion.div
@@ -27,21 +27,21 @@ export function NeedSomeoneToTalkToSection({
             <h2
               style={{
                 fontFamily: "'Playfair Display', Georgia, serif",
-                lineHeight: "1.2",
+                lineHeight: "100%",
               }}
-              className="text-2xl sm:text-3xl lg:text-[38px] font-semibold tracking-tight text-[#121010] mb-4 sm:mb-5"
+              className="text-3xl sm:text-4xl lg:text-[48px] font-semibold tracking-normal text-[#121010] mb-5 sm:mb-6"
             >
               Need Someone to Talk To?
             </h2>
 
             {/* Supportive Copy & Lifeline Contacts */}
-            <div className="max-w-2xl mx-auto space-y-2.5 font-sans text-xs sm:text-[13px] lg:text-[14px] text-[#444444] leading-relaxed">
+            <div className="max-w-[731px] mx-auto space-y-4 font-sans text-[15px] sm:text-[18px] text-[#121010]/80 leading-[24px] font-normal">
               <p>
                 If you&apos;re experiencing emotional distress or a mental-health crisis in
                 the United States, call or{" "}
                 <a
                   href="sms:988"
-                  className="font-bold text-[#970BCC] underline hover:text-[#7E09AB] transition-colors"
+                  className="font-bold text-[#121010] hover:text-[#A009E4] transition-colors"
                 >
                   text 988
                 </a>{" "}
@@ -52,14 +52,14 @@ export function NeedSomeoneToTalkToSection({
                 Veterans and service members can{" "}
                 <a
                   href="tel:988"
-                  className="font-bold text-[#970BCC] underline hover:text-[#7E09AB] transition-colors"
+                  className="font-bold text-[#121010] hover:text-[#A009E4] transition-colors"
                 >
                   call 988
                 </a>{" "}
                 and press 1, or{" "}
                 <a
                   href="sms:838255"
-                  className="font-bold text-[#970BCC] underline hover:text-[#7E09AB] transition-colors"
+                  className="font-bold text-[#121010] hover:text-[#A009E4] transition-colors"
                 >
                   text 838255
                 </a>
@@ -67,21 +67,21 @@ export function NeedSomeoneToTalkToSection({
               </p>
 
               <p>
-                If you or someone else is in immediate danger, call{" "}
+                If you or someone else is in immediate danger,{" "}
                 <a
                   href="tel:911"
-                  className="font-bold text-[#970BCC] underline hover:text-[#7E09AB] transition-colors"
+                  className="text-[#121010]/80 hover:text-[#A009E4] transition-colors"
                 >
-                  911
+                  call 911
                 </a>
                 .
               </p>
             </div>
 
-            {/* Italic Affirmation Note in Orange */}
+            {/* Italic Affirmation Note in Primary Purple */}
             <p
               style={{ fontFamily: "'Playfair Display', Georgia, serif" }}
-              className="italic text-sm sm:text-base lg:text-[17px] font-medium text-[#970BCC] mt-5 sm:mt-6"
+              className="italic text-[20px] sm:text-[24px] leading-[24px] font-bold text-[#A009E4]/80 mt-6 sm:mt-7"
             >
               Your life matters. Support is available.
             </p>

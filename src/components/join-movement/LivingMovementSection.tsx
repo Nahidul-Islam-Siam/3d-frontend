@@ -281,7 +281,7 @@ export default function LivingMovementSection({
                 gradientUnits="userSpaceOnUse"
                 gradientTransform="translate(29.6348 28.2488) scale(29.6348 28.2488)"
               >
-                <stop stopColor="#FFB298" stopOpacity="0.84" />
+                <stop stopColor="#E9D5FF" stopOpacity="0.84" />
                 <stop offset="1" stopColor="#970BCC" stopOpacity="0.25" />
               </radialGradient>
 
@@ -294,7 +294,7 @@ export default function LivingMovementSection({
                 gradientUnits="userSpaceOnUse"
                 gradientTransform="translate(29.6348 28.2488) scale(29.6348 28.2488)"
               >
-                <stop stopColor="#FFC8B5" stopOpacity="0.95" />
+                <stop stopColor="#F3E8FF" stopOpacity="0.95" />
                 <stop offset="0.65" stopColor="#970BCC" stopOpacity="0.55" />
                 <stop offset="1" stopColor="#970BCC" stopOpacity="0.30" />
               </radialGradient>
@@ -426,8 +426,8 @@ export default function LivingMovementSection({
           </svg>
         </div>
 
-        {/* ─── Bottom Category Pills Container (Exact Orange Rounded Box from Figma) ─── */}
-        <div className="w-full max-w-[1100px] mx-auto mt-4 sm:mt-6 border border-[#F8A161] rounded-[20px] sm:rounded-[24px] p-3 sm:p-4.5 bg-[#FAF4E6] shadow-[0_4px_20px_rgba(126,9,171,0.04)]">
+        {/* ─── Bottom Category Pills Container (Brand Purple Rounded Box) ─── */}
+        <div className="w-full max-w-[1100px] mx-auto mt-4 sm:mt-6 border border-[#C084FC] rounded-[20px] sm:rounded-[24px] p-3 sm:p-4.5 bg-[#FAF4E6] shadow-[0_4px_20px_rgba(151,11,204,0.06)]">
           <div className="flex flex-wrap items-center justify-center gap-2 sm:gap-2.5 lg:gap-3">
             {categories.map((cat) => {
               const Icon = cat.icon;
@@ -440,7 +440,7 @@ export default function LivingMovementSection({
                   onClick={() => setActiveCategory(cat.name)}
                   className={`flex items-center gap-2 px-3.5 sm:px-4.5 py-1.5 sm:py-2 rounded-full text-xs sm:text-[13px] font-sans transition-all duration-300 cursor-pointer border ${
                     isActive
-                      ? 'border-[#970BCC] text-[#970BCC] bg-[#FFF6EE] font-semibold shadow-sm scale-[1.02]'
+                      ? 'border-[#970BCC] text-[#970BCC] bg-[#FAF5FF] font-semibold shadow-sm scale-[1.02]'
                       : 'border-[#C9BFB0] text-[#3F3730] hover:border-[#9C8C7A] hover:bg-[#F0E5D3]/50 font-medium'
                   }`}
                 >

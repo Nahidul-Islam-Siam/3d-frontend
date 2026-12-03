@@ -52,7 +52,7 @@ export default function JourneyStorySection({
           whileInView={{ opacity: 1, scale: 1 }}
           viewport={{ once: true, margin: "-60px" }}
           transition={{ duration: 0.6, delay: 0.2, ease: [0.16, 1, 0.3, 1] }}
-          className="font-serif italic font-bold text-[#970BCC] text-xl sm:text-2xl lg:text-[26px] tracking-wide mt-8 sm:mt-10"
+          className="playfair-display  font-bold text-[#970BCC] text-xl sm:text-2xl lg:text-[26px] tracking-wide mt-8 sm:mt-10"
         >
           People Matter. It’s That Simple.
         </motion.p>
