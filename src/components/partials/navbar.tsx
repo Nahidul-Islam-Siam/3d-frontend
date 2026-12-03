@@ -29,11 +29,11 @@ export default function Navbar() {
   const isHomePage = location.pathname === '/';
   const isDonatePage = location.pathname === '/donate';
   const isShowdownPage = location.pathname === '/suicide-awareness-showdown' || location.pathname === '/showdown';
-  const isDarkHeroPage = isDonatePage || isShowdownPage;
+  const isDarkHeroPage = isShowdownPage;
   const isTransparent = isDarkHeroPage && !hasScrolled;
   const isDarkScrolled = isDarkHeroPage && hasScrolled;
   const isDarkTheme = isDarkHeroPage;
-  const isCreamPage = location.pathname.startsWith('/how-we-serve') || location.pathname === '/welcome-home' || location.pathname === '/you-matter' || location.pathname === '/strong-foundations' || location.pathname === '/serve-beside-us' || location.pathname === '/stories-that-save-lives' || location.pathname === '/your-story' || location.pathname === '/a-new-beginning';
+  const isCreamPage = isDonatePage || location.pathname.startsWith('/how-we-serve') || location.pathname === '/welcome-home' || location.pathname === '/you-matter' || location.pathname === '/strong-foundations' || location.pathname === '/serve-beside-us' || location.pathname === '/stories-that-save-lives' || location.pathname === '/your-story' || location.pathname === '/a-new-beginning';
   const [isRevealed, setIsRevealed] = useState(true);
 
   const toggleOpen = () => setIsOpen(!isOpen);
