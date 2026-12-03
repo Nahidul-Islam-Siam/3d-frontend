@@ -13,9 +13,9 @@ export default function ComingFullCircleSection({
   return (
     <section
       id={id}
-      className={`relative w-full bg-[#FAF4E6] text-[#2C261E] py-16 sm:py-20 lg:py-28 px-6 sm:px-12 lg:px-20 xl:px-28 select-none overflow-hidden ${className}`}
+      className={`relative w-full bg-[#FAF4E6] text-[#2C261E] py-16 sm:py-20 lg:py-28 px-6 sm:px-12 lg:px-16 xl:px-20 select-none overflow-hidden ${className}`}
     >
-      <div className="relative z-10 w-full max-w-[1280px] mx-auto grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-16 items-center">
+      <div className="relative z-10 w-full max-w-[1420px] mx-auto grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-16 items-center">
         
         {/* Left Column: Narrative Copy */}
         <motion.div
@@ -23,23 +23,26 @@ export default function ComingFullCircleSection({
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, margin: '-50px' }}
           transition={{ duration: 0.85, ease: [0.16, 1, 0.3, 1] }}
-          className="lg:col-span-7 flex flex-col justify-center max-w-xl"
+          className="lg:col-span-7 flex flex-col justify-center max-w-2xl"
         >
           <h2
-            style={{ fontFamily: "'Playfair Display', Georgia, serif" }}
-            className="text-3xl sm:text-4xl lg:text-[42px] font-normal tracking-tight text-[#1C140D] mb-5 leading-tight"
+            style={{
+              fontFamily: "'Playfair Display', Georgia, serif",
+              lineHeight: '1.22',
+            }}
+            className="text-3xl sm:text-4xl lg:text-[48px] font-semibold tracking-normal text-[#121010] mb-5"
           >
             Life Has a Wonderful Way of<br />Coming Full Circle.
           </h2>
 
-          <div className="space-y-3.5 text-[#746343] font-sans font-light text-xs sm:text-[13.5px] lg:text-[14px] leading-relaxed">
+          <div className="space-y-3.5 text-[#746343] font-sans font-normal text-[15px] sm:text-[18px] leading-[26px]">
             <p>
               Think about how much we share without even realizing it.
             </p>
             <p>
               A neighbor lends a hand. A friend passes along something useful. A family shares what they&apos;ve outgrown. Someone offers a skill, a connection, or a few hours of their time.
             </p>
-            <p className="italic text-[#8F6629]">
+            <p className="italic text-[#A009E4] font-medium">
               It&apos;s the beautiful rhythm of community.
             </p>
             <p>
@@ -51,7 +54,7 @@ export default function ComingFullCircleSection({
             <p>
               It&apos;s not about who has more or who has less.
             </p>
-            <p className="font-normal text-[#1C140D]">
+            <p className="font-medium text-[#121010]">
               It&apos;s about recognizing that we all have something to offer one another.
             </p>
           </div>

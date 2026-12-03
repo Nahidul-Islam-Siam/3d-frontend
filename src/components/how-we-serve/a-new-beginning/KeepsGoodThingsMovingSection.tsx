@@ -13,9 +13,9 @@ export default function KeepsGoodThingsMovingSection({
   return (
     <section
       id={id}
-      className={`relative w-full bg-[#FAF4E6] text-[#2C261E] py-16 sm:py-20 lg:py-28 px-6 sm:px-12 lg:px-20 xl:px-28 select-none overflow-hidden ${className}`}
+      className={`relative w-full bg-[#FAF4E6] text-[#2C261E] py-16 sm:py-20 lg:py-28 px-6 sm:px-12 lg:px-16 xl:px-20 select-none overflow-hidden ${className}`}
     >
-      <div className="relative z-10 w-full max-w-[1280px] mx-auto grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-16 items-center">
+      <div className="relative z-10 w-full max-w-[1420px] mx-auto grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-16 items-center">
         
         {/* Left Column: Photo Card */}
         <motion.div
@@ -40,23 +40,26 @@ export default function KeepsGoodThingsMovingSection({
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, margin: '-50px' }}
           transition={{ duration: 0.85, delay: 0.15, ease: [0.16, 1, 0.3, 1] }}
-          className="lg:col-span-7 flex flex-col justify-center max-w-xl order-1 lg:order-2"
+          className="lg:col-span-7 flex flex-col justify-center max-w-2xl order-1 lg:order-2"
         >
           <h2
-            style={{ fontFamily: "'Playfair Display', Georgia, serif" }}
-            className="text-3xl sm:text-4xl lg:text-[42px] font-normal tracking-tight text-[#1C140D] mb-5 leading-tight"
+            style={{
+              fontFamily: "'Playfair Display', Georgia, serif",
+              lineHeight: '1.22',
+            }}
+            className="text-3xl sm:text-4xl lg:text-[48px] font-semibold tracking-normal text-[#121010] mb-5"
           >
             A Community That Keeps<br />Good Things Moving
           </h2>
 
-          <div className="space-y-3.5 text-[#746343] font-sans font-light text-xs sm:text-[13.5px] lg:text-[14px] leading-relaxed">
+          <div className="space-y-3.5 text-[#746343] font-sans font-normal text-[15px] sm:text-[18px] leading-[26px]">
             <p>
               There&apos;s a special kind of satisfaction in seeing something useful continue its journey.
             </p>
             <p>
               Maybe it&apos;s a local business sharing household goods. A family passing along gently used clothing. A group of friends organizing a neighborhood collection. Or volunteers bringing their creativity and organizational talents to the table.
             </p>
-            <p className="italic text-[#8F6629]">
+            <p className="italic text-[#A009E4] font-medium">
               Each person adds something different.
             </p>
             <p>
@@ -66,7 +69,7 @@ export default function KeepsGoodThingsMovingSection({
               No one has to do it all.<br className="hidden sm:inline" />
               And no one is defined by what they give or receive.
             </p>
-            <p className="font-normal text-[#1C140D]">
+            <p className="font-medium text-[#121010]">
               We simply make more possible by staying connected.
             </p>
           </div>

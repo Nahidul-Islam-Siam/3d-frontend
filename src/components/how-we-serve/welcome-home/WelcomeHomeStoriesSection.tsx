@@ -16,19 +16,22 @@ export default function WelcomeHomeStoriesSection({
   return (
     <section
       id={id}
-      className={`relative w-full bg-[#FAF4E6] text-[#2C261E] py-14 sm:py-20 lg:py-24 px-6 sm:px-12 lg:px-20 xl:px-28 select-none overflow-hidden ${className}`}
+      className={`relative w-full bg-[#FAF4E6] text-[#2C261E] py-16 sm:py-20 lg:py-24 px-6 sm:px-12 lg:px-16 xl:px-20 select-none overflow-hidden ${className}`}
     >
-      <div className="relative z-10 w-full max-w-[1280px] mx-auto">
+      <div className="relative z-10 w-full max-w-[1420px] mx-auto">
         
         {/* ─── Top Center Title Stage (Figma 1:1) ─── */}
-        <div className="text-center max-w-xl mx-auto mb-16 sm:mb-20 lg:mb-24">
+        <div className="text-center max-w-2xl mx-auto mb-16 sm:mb-20 lg:mb-24">
           <motion.h2
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, margin: '-50px' }}
             transition={{ duration: 0.8, ease: [0.16, 1, 0.3, 1] }}
-            style={{ fontFamily: "'Playfair Display', Georgia, serif" }}
-            className="text-3xl sm:text-4xl lg:text-[44px] font-medium tracking-tight text-[#2C261E] mb-2.5"
+            style={{
+              fontFamily: "'Playfair Display', Georgia, serif",
+              lineHeight: '1.15',
+            }}
+            className="text-4xl sm:text-5xl lg:text-[64px] font-semibold tracking-normal text-[#121010] mb-3"
           >
             Welcome Home
           </motion.h2>
@@ -38,7 +41,7 @@ export default function WelcomeHomeStoriesSection({
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, margin: '-50px' }}
             transition={{ duration: 0.8, delay: 0.1, ease: [0.16, 1, 0.3, 1] }}
-            className="text-[#746343] text-xs sm:text-sm font-sans tracking-wide"
+            className="text-[#746343] text-[15px] sm:text-[18px] leading-[26px] font-sans"
           >
             Sometimes hope begins with a key.
           </motion.p>
@@ -55,13 +58,16 @@ export default function WelcomeHomeStoriesSection({
             className="lg:col-span-6 flex flex-col justify-center"
           >
             <h3
-              style={{ fontFamily: "'Playfair Display', Georgia, serif" }}
-              className="text-2xl sm:text-3xl lg:text-[34px] font-medium tracking-tight text-[#2C261E] leading-[1.2] mb-5 sm:mb-6 max-w-md"
+              style={{
+                fontFamily: "'Playfair Display', Georgia, serif",
+                lineHeight: '1.22',
+              }}
+              className="text-3xl sm:text-4xl lg:text-[48px] font-semibold tracking-normal text-[#121010] mb-5 sm:mb-6 max-w-xl"
             >
               Sometimes hope begins with a key.
             </h3>
 
-            <div className="space-y-2 text-[#746343] text-xs sm:text-[13.5px] lg:text-[14px] leading-relaxed font-sans max-w-md">
+            <div className="space-y-2.5 text-[#746343] text-[15px] sm:text-[18px] leading-[26px] font-sans max-w-lg">
               <p>Sometimes hope begins with a key.</p>
               <p>It is where healing has room to grow.</p>
               <p>Where birthdays are celebrated.</p>
@@ -141,17 +147,20 @@ export default function WelcomeHomeStoriesSection({
             className="lg:col-span-6 flex flex-col justify-center order-1 lg:order-2"
           >
             <h3
-              style={{ fontFamily: "'Playfair Display', Georgia, serif" }}
-              className="text-2xl sm:text-3xl lg:text-[34px] font-medium tracking-tight text-[#2C261E] leading-[1.2] mb-5 sm:mb-6 max-w-lg"
+              style={{
+                fontFamily: "'Playfair Display', Georgia, serif",
+                lineHeight: '1.22',
+              }}
+              className="text-3xl sm:text-4xl lg:text-[48px] font-semibold tracking-normal text-[#121010] mb-5 sm:mb-6 max-w-xl"
             >
               For many veterans, the journey home continues long after military service ends.
             </h3>
 
-            <p className="text-[#746343] text-xs sm:text-[13.5px] lg:text-[14px] leading-relaxed font-sans mb-5 max-w-md">
+            <p className="text-[#746343] text-[15px] sm:text-[18px] leading-[26px] font-sans mb-5 max-w-lg">
               Whether your memories bring pride, pain, or a little of both, we hope this home becomes a place where peace has room to grow.
             </p>
 
-            <div className="space-y-1.5 text-[#746343] text-xs sm:text-[13px] font-sans max-w-md">
+            <div className="space-y-2 text-[#746343] text-[15px] sm:text-[18px] leading-[26px] font-sans max-w-lg">
               <p>Every veteran deserves appreciation.</p>
               <p>Every veteran deserves respect.</p>
               <p>Every veteran deserves dignity.</p>

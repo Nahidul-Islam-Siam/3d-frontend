@@ -73,9 +73,9 @@ export default function WhatVeteransFeelSection({
   return (
     <section
       id={id}
-      className={`relative w-full bg-[#FAF4E6] text-[#2C261E] py-16 sm:py-24 lg:py-28 px-6 sm:px-12 lg:px-20 xl:px-28 select-none overflow-hidden ${className}`}
+      className={`relative w-full bg-[#FAF4E6] text-[#2C261E] py-16 sm:py-24 lg:py-28 px-6 sm:px-12 lg:px-16 xl:px-20 select-none overflow-hidden ${className}`}
     >
-      <div className="relative z-10 w-full max-w-[1280px] mx-auto">
+      <div className="relative z-10 w-full max-w-[1420px] mx-auto">
         
         {/* ─── Top Header Section: Title (Left) & Covenant Statement (Right) ─── */}
         <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-12 sm:mb-16">
@@ -88,8 +88,11 @@ export default function WhatVeteransFeelSection({
             className="max-w-xl"
           >
             <h2
-              style={{ fontFamily: "'Playfair Display', Georgia, serif" }}
-              className="text-2xl sm:text-3xl lg:text-[36px] font-medium leading-[1.2] text-[#2C261E] tracking-tight"
+              style={{
+                fontFamily: "'Playfair Display', Georgia, serif",
+                lineHeight: '1.22',
+              }}
+              className="text-3xl sm:text-4xl lg:text-[48px] font-semibold text-[#121010] tracking-normal"
             >
               What We Hope Every<br className="hidden sm:inline" /> Veteran Feels
             </h2>
@@ -103,7 +106,7 @@ export default function WhatVeteransFeelSection({
             transition={{ duration: 0.8, delay: 0.1, ease: [0.16, 1, 0.3, 1] }}
             className="max-w-md lg:text-right"
           >   
-            <p className="text-[#746343] text-xs sm:text-[13px] leading-relaxed font-sans font-light">
+            <p className="text-[#746343] text-[15px] sm:text-[18px] leading-[26px] font-sans font-normal">
               Not institutional placement. Not temporary shelter.<br className="hidden sm:inline" />
               These are the five unwavering covenants we build into every doorway.
             </p>
@@ -123,16 +126,16 @@ export default function WhatVeteransFeelSection({
                   whileInView={{ opacity: 1, y: 0 }}
                   viewport={{ once: true, margin: '-40px' }}
                   transition={{ duration: 0.7, delay: index * 0.1, ease: [0.16, 1, 0.3, 1] }}
-                  className="bg-[#FFF3D9] rounded-[24px] p-6 sm:p-7 border border-[#970BCC] shadow-[0_4px_20px_rgba(151,11,204,0.06)] hover:shadow-[0_10px_30px_rgba(151,11,204,0.14)] transition-all duration-300 flex flex-col justify-between"
+                  className="bg-[#A009E40D] rounded-[24px] p-6 sm:p-7 border border-[#A009E4] shadow-[0_4px_20px_rgba(160,9,228,0.06)] hover:shadow-[0_10px_30px_rgba(160,9,228,0.14)] transition-all duration-300 flex flex-col justify-between"
                 >
                   <div>
-                    <div className="w-10 h-10 flex items-center justify-center text-[#970BCC] mb-4">
+                    <div className="w-10 h-10 flex items-center justify-center text-[#A009E4] mb-4">
                       {card.icon}
                     </div>
-                    <h3 className="text-[#970BCC] font-bold text-xs sm:text-[13px] tracking-wider uppercase mb-2 font-sans">
+                    <h3 className="text-[#A009E4] font-bold text-sm sm:text-[16px] tracking-wider uppercase mb-2.5 font-sans">
                       {card.title}
                     </h3>
-                    <p className="text-[#746343] text-xs sm:text-[13px] leading-relaxed font-sans font-light">
+                    <p className="text-[#746343] text-[15px] sm:text-[16px] leading-[24px] font-sans font-normal">
                       {card.desc}
                     </p>
                   </div>
@@ -151,16 +154,16 @@ export default function WhatVeteransFeelSection({
                   whileInView={{ opacity: 1, y: 0 }}
                   viewport={{ once: true, margin: '-40px' }}
                   transition={{ duration: 0.7, delay: 0.3 + index * 0.1, ease: [0.16, 1, 0.3, 1] }}
-                  className="bg-[#FFF3D9] rounded-[24px] p-6 sm:p-7 border border-[#970BCC] shadow-[0_4px_20px_rgba(151,11,204,0.06)] hover:shadow-[0_10px_30px_rgba(151,11,204,0.14)] transition-all duration-300 flex flex-col justify-between"
+                  className="bg-[#A009E40D] rounded-[24px] p-6 sm:p-7 border border-[#A009E4] shadow-[0_4px_20px_rgba(160,9,228,0.06)] hover:shadow-[0_10px_30px_rgba(160,9,228,0.14)] transition-all duration-300 flex flex-col justify-between"
                 >
                   <div>
-                    <div className="w-10 h-10 flex items-center justify-center text-[#970BCC] mb-4">
+                    <div className="w-10 h-10 flex items-center justify-center text-[#A009E4] mb-4">
                       {card.icon}
                     </div>
-                    <h3 className="text-[#970BCC] font-bold text-xs sm:text-[13px] tracking-wider uppercase mb-2 font-sans">
+                    <h3 className="text-[#A009E4] font-bold text-sm sm:text-[16px] tracking-wider uppercase mb-2.5 font-sans">
                       {card.title}
                     </h3>
-                    <p className="text-[#746343] text-xs sm:text-[13px] leading-relaxed font-sans font-light">
+                    <p className="text-[#746343] text-[15px] sm:text-[16px] leading-[24px] font-sans font-normal">
                       {card.desc}
                     </p>
                   </div>

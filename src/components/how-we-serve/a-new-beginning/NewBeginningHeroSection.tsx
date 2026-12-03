@@ -13,9 +13,9 @@ export default function NewBeginningHeroSection({
   return (
     <section
       id={id}
-      className={`relative w-full bg-[#FAF4E6] pt-4 sm:pt-6 lg:pt-8 pb-12 sm:pb-16 lg:pb-20 px-4 sm:px-8 lg:px-12 xl:px-16 overflow-hidden select-none ${className}`}
+      className={`relative w-full bg-[#FAF4E6] pt-[84px] xl:pt-[104px] pb-16 sm:pb-20 lg:pb-24 px-4 sm:px-6 lg:px-10 overflow-hidden select-none ${className}`}
     >
-      <div className="w-full max-w-[1720px] mx-auto">
+      <div className="w-full max-w-[94vw] xl:max-w-[1720px] mx-auto">
         {/* ─── 1. Hero Cinema Photo Card (Figma 1:1) ─── */}
         <motion.div
           initial={{ opacity: 0, y: 24 }}
@@ -41,27 +41,36 @@ export default function NewBeginningHeroSection({
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8, delay: 0.15, ease: [0.16, 1, 0.3, 1] }}
-          className="mt-12 sm:mt-16 flex flex-col items-center text-center max-w-2xl mx-auto"
+          className="mt-14 sm:mt-16 lg:mt-20 flex flex-col items-center text-center max-w-[964px] mx-auto"
         >
           <h1
-            style={{ fontFamily: "'Playfair Display', Georgia, serif" }}
-            className="text-3xl sm:text-4xl lg:text-[44px] font-normal tracking-tight text-[#1C140D] mb-3 leading-tight"
+            style={{
+              fontFamily: "'Playfair Display', Georgia, serif",
+              lineHeight: '1.15',
+            }}
+            className="text-3xl sm:text-4xl lg:text-[48px] font-semibold tracking-normal text-[#0B0B0A] mb-3"
           >
             A New Beginning
           </h1>
 
           <p 
             style={{ fontFamily: "'Playfair Display', Georgia, serif" }}
-            className="text-base sm:text-lg font-medium text-[#1C140D] mb-1.5"
+            className="text-xl sm:text-[24px] font-bold text-[#272624]/80 mb-2"
           >
             There&apos;s Something Beautiful About What We Can Do Together.
           </p>
 
-          <p className="text-[#8F6629] font-sans text-xs sm:text-[13.5px] italic mb-6">
+          <p
+            style={{ fontFamily: 'Helvetica, Arial, sans-serif' }}
+            className="text-[#272624]/80 text-[15px] sm:text-[18px] leading-[26px] font-normal mb-8"
+          >
             Good things have a way of finding their place.
           </p>
 
-          <div className="space-y-3.5 text-[#746343] font-sans font-light text-xs sm:text-[13.5px] leading-relaxed">
+          <div
+            style={{ fontFamily: 'Helvetica, Arial, sans-serif' }}
+            className="space-y-4 text-[#272624]/80 font-normal text-[15px] sm:text-[18px] leading-[26px]"
+          >
             <p>
               A set of dishes finds a new kitchen. A favorite jacket becomes someone else&apos;s favorite. A collection of household essentials helps turn an unfamiliar space into one that feels comfortable and welcoming.
             </p>
