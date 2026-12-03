@@ -25,7 +25,7 @@ export default function OurStoryStillWrittenSection({
             transition={{ duration: 0.7, ease: [0.16, 1, 0.3, 1] }}
             style={{
               fontFamily: "'Playfair Display', Georgia, serif",
-              lineHeight: "100%",
+              lineHeight: "1.22",
             }}
             className="text-3xl sm:text-4xl lg:text-[48px] font-semibold text-[#272624] tracking-normal"
           >
@@ -41,11 +41,11 @@ export default function OurStoryStillWrittenSection({
             transition={{ duration: 0.7, delay: 0.1, ease: [0.16, 1, 0.3, 1] }}
             className="mt-4 sm:mt-5"
           >
-            <p className="font-sans text-[15px] sm:text-[18px] leading-[24px] text-[#121010]/80 max-w-2xl mx-auto">
+            <p className="font-sans text-[15px] sm:text-[16px] leading-[30px] text-[#272624] max-w-[1013px] mx-auto">
               The founder, COO, and DOO each bring different experiences, gifts, and perspectives to this journey.
               <br className="hidden sm:inline" /> Together, they share a commitment to turning compassion into meaningful action.
             </p>
-            <p className="font-sans text-[15px] sm:text-[18px] leading-[24px] text-[#A009E4] font-medium mt-2">
+            <p className="font-sans text-[15px] sm:text-[16px] leading-[30px] text-[#A009E4] font-bold">
               And the most exciting part?
             </p>
           </motion.div>
@@ -87,11 +87,11 @@ export default function OurStoryStillWrittenSection({
             </div>
 
             {/* Three Value Statements with dividers */}
-            <div className="space-y-0 max-w-sm">
+            <div className="space-y-0 max-w-[470px]">
               <div className="py-2.5 sm:py-3 border-b border-[#E5DDD0]">
                 <p
                   style={{ fontFamily: "'Playfair Display', Georgia, serif" }}
-                  className="font-semibold text-sm sm:text-[15px] text-[#272624]"
+                  className="font-medium text-[16px] sm:text-[18px] leading-[24px] text-[#121010]/80"
                 >
                   Your experiences have value.
                 </p>
@@ -99,7 +99,7 @@ export default function OurStoryStillWrittenSection({
               <div className="py-2.5 sm:py-3 border-b border-[#E5DDD0]">
                 <p
                   style={{ fontFamily: "'Playfair Display', Georgia, serif" }}
-                  className="font-semibold text-sm sm:text-[15px] text-[#272624]"
+                  className="font-medium text-[16px] sm:text-[18px] leading-[24px] text-[#121010]/80"
                 >
                   Your gifts have purpose.
                 </p>
@@ -107,7 +107,7 @@ export default function OurStoryStillWrittenSection({
               <div className="py-2.5 sm:py-3 border-b border-[#E5DDD0]">
                 <p
                   style={{ fontFamily: "'Playfair Display', Georgia, serif" }}
-                  className="font-semibold text-sm sm:text-[15px] text-[#272624]"
+                  className="font-medium text-[16px] sm:text-[18px] leading-[24px] text-[#121010]/80"
                 >
                   Your presence can make a difference.
                 </p>
@@ -137,7 +137,7 @@ export default function OurStoryStillWrittenSection({
               <div className="absolute right-0 bottom-0 w-[63%] h-[12.3%] flex items-center justify-end pr-2 sm:pr-4 md:pr-6 pointer-events-none">
                 <p
                   style={{ fontFamily: "'Playfair Display', Georgia, serif" }}
-                  className="italic text-xs sm:text-[13px] md:text-[14px] text-[#272624] tracking-normal select-none"
+                  className="font-medium whitespace-nowrap text-[12px] sm:text-[15px] md:text-[17px] lg:text-[16px] xl:text-[19px] 2xl:text-[22px] leading-[26px] text-[#171717]/80 tracking-normal select-none"
                 >
                   And your story is still being written, too...
                 </p>

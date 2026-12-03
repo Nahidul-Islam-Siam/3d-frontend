@@ -1,6 +1,6 @@
 import { motion } from "framer-motion";
-import leftLeaf from "@/assets/icons/Group.png";
-import rightLeaf from "@/assets/icons/Group-2.png";
+import leftLeaf from "@/assets/icons/Frame.png";
+import rightLeaf from "@/assets/icons/Frame copy.png";
 
 export interface BestWayOutSectionProps {
   id?: string;
@@ -62,31 +62,34 @@ export default function BestWayOutSection({
             transition={{ duration: 0.6, ease: [0.16, 1, 0.3, 1] }}
             className="flex flex-col justify-start"
           >
-            <h2 className="font-serif text-3xl sm:text-4xl lg:text-[48px] font-semibold text-[#272624] tracking-normal leading-none mb-4 sm:mb-5">
+            <h2
+              style={{ fontFamily: "'Playfair Display', Georgia, serif", lineHeight: "1.22" }}
+              className="font-serif text-3xl sm:text-4xl lg:text-[48px] font-semibold text-[#272624] tracking-normal mb-4 sm:mb-5"
+            >
               The Best Way Out Is
               <br />
               Always Through
             </h2>
 
-            <p className="font-sans text-[15px] sm:text-[18px] leading-[24px] text-[#121010]/80 mb-6 sm:mb-7 font-normal">
+            <p className="font-sans text-[15px] sm:text-[16px] leading-[28px] text-[#272624] mb-6 sm:mb-7 font-normal">
               There is something extraordinary about the human spirit.
             </p>
 
             {/* Brand Purple Square Bullets */}
-            <ul className="space-y-3 mb-6 sm:mb-7">
+            <ul className="space-y-2.5 mb-6 sm:mb-7">
               {orangeBulletPoints.map((point, index) => (
                 <li
                   key={index}
-                  className="flex items-start text-[15px] sm:text-[18px] leading-[24px] text-[#121010]"
+                  className="flex items-start text-[15px] sm:text-[16px] leading-[28px] text-[#272624]"
                 >
-                  <span className="w-2 h-2 bg-[#A009E4] rounded-none mr-3 mt-2 flex-shrink-0 select-none" />
+                  <span className="w-2.5 h-2.5 bg-[#A009E4] rounded-none mr-3 mt-2.5 flex-shrink-0 select-none" />
                   <span>{point}</span>
                 </li>
               ))}
             </ul>
 
             {/* Narrative Paragraphs */}
-            <div className="space-y-2 font-sans text-[15px] sm:text-[18px] text-[#121010]/80 leading-[24px]">
+            <div className="space-y-1 font-sans text-[15px] sm:text-[16px] text-[#272624] leading-[28px] max-w-[652px]">
               <p>Moving forward does not mean every day will be easy.</p>
               <p>It doesn&apos;t mean we have to walk alone, or that asking for help makes us less capable.</p>
               <p>It means believing that another step is possible.</p>
@@ -108,18 +111,21 @@ export default function BestWayOutSection({
             className="flex flex-col items-start lg:items-end text-left lg:text-right justify-end"
           >
             {/* Styled Editorial Serif Statement matching Figma */}
-            <h3 className="font-serif text-xl sm:text-2xl lg:text-[25px] xl:text-[27px] leading-[1.35] tracking-tight mb-5 sm:mb-6 max-w-[560px] text-left lg:text-right">
+            <h3
+              style={{ fontFamily: "'Playfair Display', Georgia, serif", lineHeight: "1.2" }}
+              className="font-serif text-2xl sm:text-[28px] lg:text-[32px] font-semibold tracking-normal mb-5 sm:mb-6 max-w-[651px] text-left lg:text-right"
+            >
               <span className="text-[#A009E4] font-semibold">At LAB, </span>
-              <span className="text-[#8C867D]">
+              <span className="text-[#9C968D]">
                 we believe that when people come together with compassion and a willingness to act,{" "}
               </span>
-              <span className="text-[#1E1E1E] font-bold">
+              <span className="text-[#272624] font-semibold">
                 extraordinary things become possible.
               </span>
             </h3>
 
             {/* Poetic Reflections */}
-            <div className="space-y-1 font-sans text-xs sm:text-[12.5px] lg:text-[13px] text-[#4A453E] leading-[1.65] max-w-lg text-left lg:text-right">
+            <div className="space-y-0.5 font-sans text-[15px] sm:text-[16px] text-[#272624] leading-[28px] max-w-[651px] text-left lg:text-right">
               <p>A shared meal can create a friendship.</p>
               <p>A welcoming home can provide a foundation for a fresh start.</p>
               <p>A few words of encouragement can inspire a young person to believe in their potential.</p>

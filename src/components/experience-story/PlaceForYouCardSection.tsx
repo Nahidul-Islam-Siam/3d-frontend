@@ -31,7 +31,7 @@ export default function PlaceForYouCardSection({
             <h2
               style={{
                 fontFamily: "'Playfair Display', Georgia, serif",
-                lineHeight: "100%",
+                lineHeight: "1.22",
               }}
               className="text-3xl sm:text-4xl lg:text-[48px] font-semibold text-[#F6F6F6] tracking-normal mb-4 sm:mb-5 max-w-xl text-center"
             >

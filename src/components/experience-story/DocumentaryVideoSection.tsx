@@ -57,10 +57,10 @@ export default function DocumentaryVideoSection({
   return (
     <section 
       id={id}
-      className={`relative w-full bg-[#FAF4E6] flex items-center justify-center overflow-hidden select-none ${className} py-12 sm:py-16 lg:py-20 px-4 sm:px-6 lg:px-8`}
+      className={`relative w-full bg-[#FAF4E6] flex items-center justify-center overflow-hidden select-none ${className} py-16 sm:py-24 lg:py-28 px-4 sm:px-6 lg:px-10`}
     >
-      {/* ─── Inset Rounded Video Card (Exact Figma Image 4 Layout) ─── */}
-      <div className="relative w-full max-w-[1240px] xl:max-w-[1300px] mx-auto">
+      {/* ─── Inset Rounded Video Card (Almost Full Width) ─── */}
+      <div className="relative w-full max-w-[94vw] xl:max-w-[1720px] mx-auto">
         <div className="relative w-full aspect-[16/9] sm:aspect-[21/9] lg:aspect-[16/8.5] rounded-[24px] sm:rounded-[36px] overflow-hidden shadow-2xl bg-black flex items-center justify-center group">
           <video
             ref={videoRef}
