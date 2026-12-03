@@ -37,14 +37,14 @@ export default function ThreeJourneysSection({
       className={`relative w-full bg-[#FAF4E6] py-16 sm:py-24 lg:py-28 scroll-mt-24 select-none ${className}`}
     >
       <div className="w-full max-w-[1420px] mx-auto px-6 sm:px-10 lg:px-12">
-        {/* ─── Header: Section Title & Subtitle (3-line wrap matching Figma) ─── */}
-        <div className="text-center max-w-3xl mx-auto mb-16 sm:mb-20">
+        {/* ─── Header: Section Title & Subtitle (Matching PeopleWhoChangedLivesSection spacing) ─── */}
+        <div className="text-center max-w-4xl mx-auto mb-16 sm:mb-20 lg:mb-24">
           <motion.h2
             initial={{ opacity: 0, y: 18 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, margin: "-50px" }}
             transition={{ duration: 0.6, ease: [0.16, 1, 0.3, 1] }}
-            className="font-serif text-3xl sm:text-4xl lg:text-[48px] font-semibold text-[#272624] tracking-normal leading-none mb-4"
+            className="font-serif text-3xl sm:text-4xl lg:text-[48px] font-semibold text-[#272624] tracking-normal leading-[1.2] mb-6 sm:mb-7"
           >
             Three Journeys. One Shared Purpose.
           </motion.h2>
@@ -54,7 +54,7 @@ export default function ThreeJourneysSection({
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, margin: "-50px" }}
             transition={{ duration: 0.6, delay: 0.1, ease: [0.16, 1, 0.3, 1] }}
-            className="text-[#121010]/80 font-sans text-[15px] sm:text-[18px] leading-[24px] max-w-2xl mx-auto space-y-0.5"
+            className="space-y-3 text-[#121010]/80 font-sans text-[15px] sm:text-[18px] leading-[1.55] max-w-[680px] mx-auto"
           >
             <p>Different experiences. Different roads. Different chapters.</p>
             <p>Yet the founder, COO, and DOO share a conviction that has become</p>
@@ -72,27 +72,27 @@ export default function ThreeJourneysSection({
             transition={{ duration: 0.7, ease: [0.16, 1, 0.3, 1] }}
             className="flex flex-col justify-start"
           >
-            <h3 className="font-serif font-bold text-2xl sm:text-3xl lg:text-[32px] text-[#141414] leading-snug mb-5">
-              We don't just see a need.
+            <h3 className="font-serif font-semibold text-3xl sm:text-[36px] lg:text-[40px] text-[#272624] leading-[1.15] mb-5 max-w-[488px]">
+              We don&apos;t just see a need.
               <br />
               We see a person.
             </h3>
 
             {/* Bullet Points */}
-            <ul className="space-y-2.5 mb-5">
+            <ul className="space-y-1.5 mb-6 max-w-[698px]">
               {bulletPoints.map((point, index) => (
                 <li
                   key={index}
-                  className="flex items-start text-xs sm:text-[13px] text-[#444444] leading-relaxed"
+                  className="flex items-start text-[15px] sm:text-[18px] text-[#272624] leading-[30px]"
                 >
-                  <span className="mr-2 text-[#141414] font-bold select-none">•</span>
+                  <span className="mr-2.5 text-[#272624] font-bold select-none">•</span>
                   <span>{point}</span>
                 </li>
               ))}
             </ul>
 
             {/* Paragraphs */}
-            <div className="space-y-3.5 text-xs sm:text-[13px] text-[#444444] leading-relaxed">
+            <div className="space-y-4 text-[15px] sm:text-[18px] text-[#272624] leading-[30px] max-w-[698px]">
               <p>
                 Every person carries possibilities, strengths, and a future worth investing in.
                 That belief inspires LAB to serve in ways that reach beyond any single circumstance.
@@ -225,13 +225,13 @@ export default function ThreeJourneysSection({
             transition={{ duration: 0.7, delay: 0.15, ease: [0.16, 1, 0.3, 1] }}
             className="flex flex-col justify-start order-1 lg:order-2"
           >
-            <h3 className="font-serif font-bold text-2xl sm:text-3xl lg:text-[32px] text-[#141414] leading-snug mb-5">
+            <h3 className="font-serif font-semibold text-3xl sm:text-[36px] lg:text-[40px] text-[#272624] leading-[1.15] mb-5">
               No one person, and no one
               <br />
               organization, can do everything.
             </h3>
 
-            <div className="space-y-3.5 text-xs sm:text-[13px] text-[#444444] leading-relaxed mb-6">
+            <div className="space-y-4 text-[15px] sm:text-[18px] text-[#272624] leading-[30px] mb-6">
               <p>
                 That's why partnership is such an important part of our journey.
               </p>

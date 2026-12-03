@@ -24,7 +24,8 @@ export default function StoriesStageForHopeSection({
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, margin: "-50px" }}
             transition={{ duration: 0.6, ease: [0.16, 1, 0.3, 1] }}
-            className="font-serif text-3xl sm:text-4xl lg:text-[48px] font-semibold text-[#272624] tracking-normal leading-none mb-4"
+            style={{ fontFamily: "'Playfair Display', Georgia, serif", lineHeight: "1.22" }}
+            className="font-serif text-3xl sm:text-4xl lg:text-[48px] font-semibold text-[#272624] tracking-normal mb-4"
           >
             When Stories Become a
             <br />
@@ -36,7 +37,7 @@ export default function StoriesStageForHopeSection({
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, margin: "-50px" }}
             transition={{ duration: 0.6, delay: 0.1, ease: [0.16, 1, 0.3, 1] }}
-            className="text-[#121010]/80 font-sans text-[15px] sm:text-[18px] leading-[24px]"
+            className="text-[#272624] font-sans text-[15px] sm:text-[16px] leading-[30px]"
           >
             One expression of this shared purpose is our original theatrical production: Suicide
           </motion.p>
@@ -64,18 +65,18 @@ export default function StoriesStageForHopeSection({
 
             {/* Narrative Content */}
             <div className="flex flex-col justify-start">
-              <h3 className="font-serif font-bold text-[22px] sm:text-[24px] text-[#272624] leading-snug mb-3.5">
+              <h3 className="font-serif font-semibold text-[22px] sm:text-[24px] text-[#272624] leading-none mb-4">
                 Putting Words to Silent Screams.
               </h3>
-              <p className="font-sans text-[15px] sm:text-[18px] text-[#121010]/80 leading-[24px] mb-3">
+              <p className="font-sans text-[15px] sm:text-[18px] text-[#272624] leading-[30px] mb-3">
                 Born from a deep appreciation for life and the importance of connection, this production
                 brings together storytelling, music, dance, humor, and meaningful reflection.
               </p>
-              <p className="font-sans text-[15px] sm:text-[18px] text-[#121010]/80 leading-[24px] mb-3">
+              <p className="font-sans text-[15px] sm:text-[18px] text-[#272624] leading-[30px] mb-3">
                 It invites audiences to look beyond appearances, recognize the humanity in one another,
                 and discover how powerful it can be to feel understood.
               </p>
-              <div className="space-y-1.5 font-sans text-[15px] sm:text-[18px] text-[#121010]/80 leading-[24px]">
+              <div className="space-y-1.5 font-sans text-[15px] sm:text-[18px] text-[#272624] leading-[30px]">
                 <p>It reminds us that people can be navigating challenges we know nothing about.</p>
                 <p>That compassion can open doors.</p>
                 <p>That asking for support is an act of courage.</p>
@@ -110,19 +111,19 @@ export default function StoriesStageForHopeSection({
 
             {/* Narrative Content */}
             <div className="flex flex-col justify-start">
-              <span className="font-sans text-xs sm:text-[12px] text-[#666666] font-medium tracking-normal mb-1.5 block">
+              <span className="font-sans text-[14px] sm:text-[15px] text-[#272624]/75 font-medium tracking-normal mb-1.5 block">
                 Awareness Showdown
               </span>
-              <h3 className="font-serif font-bold text-xl sm:text-2xl lg:text-[26px] text-[#141414] leading-snug mb-2.5">
+              <h3 className="font-serif font-semibold text-[22px] sm:text-[24px] lg:text-[26px] text-[#272624] leading-snug mb-2.5">
                 Where Are You Now?
                 <br />
                 Letters to Etcetera
               </h3>
-              <h4 className="font-serif font-bold text-sm sm:text-base text-[#141414] leading-snug mb-3">
+              <h4 className="font-serif font-bold text-[17px] sm:text-[19px] text-[#272624] leading-snug mb-3">
                 Beyond the silence, there&apos;s a story. Beyond the struggle,
                 <br className="hidden sm:inline" /> there&apos;s possibility.
               </h4>
-              <div className="space-y-3 font-sans text-xs sm:text-[13px] text-[#444444] leading-relaxed">
+              <div className="space-y-3 font-sans text-[15px] sm:text-[18px] text-[#272624] leading-[30px]">
                 <p>
                   Imagine an evening where laughter opens hearts, music stirs emotions, and stories illuminate the beautiful, sometimes unexpected ways our lives touch one another.
                 </p>

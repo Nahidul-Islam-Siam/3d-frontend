@@ -41,7 +41,7 @@ export default function ThinkFeelActSection({
               style={{
                 fontFamily: "'Playfair Display', Georgia, serif",
                 color: "#272624",
-                lineHeight: "100%",
+                lineHeight: "1.22",
               }}
               className="text-3xl sm:text-4xl lg:text-[48px] font-semibold tracking-normal"
             >
