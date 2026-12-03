@@ -59,9 +59,9 @@ export default function FamilyTableVideoInterludeSection({
   return (
     <section 
       id={id}
-      className={`relative w-full bg-[#FAF4E6] py-10 sm:py-14 lg:py-18 px-4 sm:px-8 lg:px-12 xl:px-16 overflow-hidden select-none ${className}`}
+      className={`relative w-full bg-[#FAF4E6] py-10 sm:py-14 lg:py-18 px-4 sm:px-6 lg:px-10 overflow-hidden select-none ${className}`}
     >
-      <div className="w-full max-w-[1720px] mx-auto">
+      <div className="w-full max-w-[94vw] xl:max-w-[1720px] mx-auto">
         <motion.div
           initial={{ opacity: 0, y: 24 }}
           whileInView={{ opacity: 1, y: 0 }}
@@ -122,7 +122,7 @@ export default function FamilyTableVideoInterludeSection({
                 </>
               ) : (
                 <>
-                  <Volume2 className="w-3.5 h-3.5 text-[#970BCC] animate-pulse" />
+                  <Volume2 className="w-3.5 h-3.5 text-[#A009E4] animate-pulse" />
                   <span className="text-white">Sound Active</span>
                 </>
               )}
