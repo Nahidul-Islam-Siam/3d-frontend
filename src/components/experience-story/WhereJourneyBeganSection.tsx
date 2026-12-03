@@ -17,16 +17,16 @@ export default function WhereJourneyBeganSection({
   return (
     <section
       id={id}
-      className={`relative w-full bg-[#FAF4E6] pt-12 sm:pt-16 lg:pt-20 pb-16 sm:pb-24 lg:pb-32 px-6 sm:px-10 lg:px-16 xl:px-20 scroll-mt-24 select-none ${className}`}
+      className={`relative w-full mt-14 sm:mt-20 bg-[#A009E40D] border border-[#A009E4]/15 rounded-[32px] lg:rounded-[50px] pt-14 lg:pt-20 pb-24 sm:pb-28 lg:pb-32 px-6 sm:px-10 lg:px-16 xl:px-20 scroll-mt-24 select-none ${className}`}
     >
-      <div className="w-full max-w-[1360px] xl:max-w-[1440px] mx-auto">
+      <div className="w-full max-w-[1420px] mx-auto">
         {/* Section Heading */}
         <motion.h2
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, margin: "-60px" }}
           transition={{ duration: 0.6, ease: [0.16, 1, 0.3, 1] }}
-          className="font-serif text-3xl sm:text-4xl lg:text-[44px] font-bold text-[#141414] tracking-tight mb-12 sm:mb-16 lg:mb-20 text-left"
+          className="font-serif text-3xl sm:text-4xl lg:text-[48px] font-semibold text-[#272624] tracking-normal leading-none mb-12 sm:mb-14 text-left"
         >
           Where the Journey Began
         </motion.h2>
@@ -55,10 +55,10 @@ export default function WhereJourneyBeganSection({
 
               {/* Floating Quote Callout (Bottom-Right Overlap) */}
               <div
-                className="absolute -bottom-8 -right-2 sm:-bottom-10 sm:-right-6 z-30 bg-[#FFFDF9]/95 backdrop-blur-md border border-[#E8DEC7] shadow-[0_14px_36px_rgba(0,0,0,0.1)] rounded-xl sm:rounded-2xl p-4 sm:p-5 max-w-[270px] sm:max-w-[310px]"
+                className="absolute -bottom-8 -right-2 sm:-bottom-10 sm:-right-6 z-30 bg-[#FFFDF9]/95 backdrop-blur-md border border-[#A009E4]/15 shadow-[0_14px_36px_rgba(0,0,0,0.1)] rounded-xl sm:rounded-2xl p-4 sm:p-5 max-w-[300px] sm:max-w-[386px]"
               >
                 <div className="border-l-[3.5px] border-[#A009E4] pl-3.5 sm:pl-4">
-                  <p className="font-serif italic text-xs sm:text-[13px] lg:text-[13.5px] text-[#222222] font-medium leading-[1.6]">
+                  <p className="font-serif text-[17px] sm:text-[22px] text-[#121010]/80 font-medium leading-tight">
                     Your circumstances may be part of your story, but they do not have to determine its ending.
                   </p>
                 </div>
@@ -72,10 +72,10 @@ export default function WhereJourneyBeganSection({
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, margin: "-60px" }}
             transition={{ duration: 0.7, delay: 0.1, ease: [0.16, 1, 0.3, 1] }}
-            className="lg:col-span-7 xl:col-span-7 flex flex-col text-left space-y-6 sm:space-y-7 text-[#444444] font-sans text-xs sm:text-sm lg:text-[14.5px] leading-[1.72]"
+            className="lg:col-span-7 xl:col-span-7 flex flex-col text-left space-y-4 sm:space-y-5 text-[#121010]/80 font-sans text-[15px] sm:text-[18px] leading-[24px] max-w-[685px]"
           >
             {/* Opening Chapter */}
-            <div className="space-y-3.5">
+            <div className="space-y-2.5">
               <p>
                 Long before Live Achieve Believe became an organization, its founder was discovering the meaning of perseverance, compassion, and faith.
               </p>
@@ -88,12 +88,12 @@ export default function WhereJourneyBeganSection({
             </div>
 
             {/* Subheading 1 */}
-            <h3 className="font-serif font-bold text-lg sm:text-xl lg:text-[22px] text-[#141414] pt-2">
+            <h3 className="font-serif font-bold text-[22px] sm:text-[24px] leading-none text-[#121010]/80 pt-1">
               But her journey was only beginning.
             </h3>
 
             {/* Missionary & Hardship */}
-            <div className="space-y-3.5">
+            <div className="space-y-2.5">
               <p>
                 By the age of eleven, she had stepped into the world of foreign missionary service, walking alongside individuals navigating mental-health challenges while learning to navigate struggles of her own.
               </p>
@@ -103,14 +103,14 @@ export default function WhereJourneyBeganSection({
             </div>
 
             {/* Personal Seasons (With delicate dividers) */}
-            <div className="space-y-3 pt-1">
-              <div className="border-b border-[#E8DFC9] pb-3">
+            <div className="space-y-2 pt-0.5 max-w-[470px]">
+              <div className="border-b border-[#E8DFC9] pb-2 font-serif font-medium text-[16px] sm:text-[18px] leading-[24px] text-[#121010]/80">
                 <p>She experienced homelessness.</p>
               </div>
-              <div className="border-b border-[#E8DFC9] pb-3">
+              <div className="border-b border-[#E8DFC9] pb-2 font-serif font-medium text-[16px] sm:text-[18px] leading-[24px] text-[#121010]/80">
                 <p>She knew what it meant to be hungry.</p>
               </div>
-              <div className="border-b border-[#E8DFC9] pb-3">
+              <div className="border-b border-[#E8DFC9] pb-2 font-serif font-medium text-[16px] sm:text-[18px] leading-[24px] text-[#121010]/80">
                 <p>
                   She endured significant abuse and faced seasons when the road ahead seemed uncertain.
                 </p>
@@ -121,11 +121,11 @@ export default function WhereJourneyBeganSection({
             </div>
 
             {/* Subheading 2 */}
-            <h3 className="font-serif font-bold text-lg sm:text-xl lg:text-[22px] text-[#141414] pt-4">
+            <h3 className="font-serif font-bold text-[22px] sm:text-[24px] leading-none text-[#121010]/80 pt-2">
               Her faith became an anchor.
             </h3>
 
-            <div className="space-y-3.5">
+            <div className="space-y-2.5">
               <p>
                 By the age of eleven, she had stepped into the world of foreign missionary service, walking alongside individuals navigating mental-health challenges while learning to navigate struggles of her own.
               </p>
