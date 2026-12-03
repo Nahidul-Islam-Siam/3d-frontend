@@ -120,9 +120,9 @@ export default function MovementHeroBanner({
   return (
     <section
       id={id}
-      className={`relative w-full bg-[#FAF4E6] pt-4 sm:pt-6 lg:pt-8 pb-8 sm:pb-12 lg:pb-16 px-4 sm:px-8 lg:px-12 xl:px-16 overflow-hidden select-none ${className}`}
+      className={`relative w-full bg-[#FAF4E6] pt-[84px] xl:pt-[104px] pb-8 sm:pb-12 lg:pb-16 px-4 sm:px-6 lg:px-10 overflow-hidden select-none ${className}`}
     >
-      <div className="w-full max-w-[1720px] mx-auto">
+      <div className="w-full max-w-[94vw] xl:max-w-[1720px] mx-auto">
         {/* ─── Hero Video Cinema Card (Matches Figma 1:1) ─── */}
         <motion.div
           initial={{ opacity: 0, y: 24 }}
@@ -187,7 +187,7 @@ export default function MovementHeroBanner({
                 </>
               ) : (
                 <>
-                  <Volume2 className="w-4 h-4 text-[#970BCC] animate-pulse" />
+                  <Volume2 className="w-4 h-4 text-[#A009E4] animate-pulse" />
                   <span className="text-white">Sound Active</span>
                 </>
               )}

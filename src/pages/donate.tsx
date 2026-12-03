@@ -4,6 +4,7 @@ import { Heart, ShieldCheck, X } from 'lucide-react';
 import Seo from '@/components/Seo';
 import FigmaButton from '@/components/common/FigmaButton';
 import DonateHeroSection from '@/components/donate/DonateHeroSection';
+import ShowdownSection from '@/components/welcome/ShowdownSection';
 import WhyYourGiftMattersSection from '@/components/donate/WhyYourGiftMattersSection';
 import DonateFinaleSection from '@/components/donate/DonateFinaleSection';
 
@@ -30,20 +31,30 @@ export default function DonatePage() {
         description="Your generosity can become part of someone else's story. Explore the 3D coin of hope and see what actually happens when we show up."
       />
 
-      <div className="w-full bg-[#08070B] text-white">
+      <div className="w-full bg-[#FAF4E6] text-[#121010]">
         
-        {/* ─── 1. HERO SECTION ("GIVE HOPE" + Charity Jar) ─── */}
+        {/* ─── 1. HERO SECTION ("Give Hope" + Charity Jar) ─── */}
         <DonateHeroSection
           onDonateClick={() => setShowModal(true)}
           onScrollClick={handleScrollToWhy}
         />
 
-        {/* ─── 2. STICKY 3D SCROLLYTELLING ("WHY YOUR GIFT MATTERS" + Oryzo.ai 3D Coin) ─── */}
+        {/* ─── 2. WHAT'S COMING UP NEXT SHOWDOWN BANNER ─── */}
+        <ShowdownSection
+          id="what-coming-up-next"
+          rounded={true}
+          title="What's Coming Up Next"
+          subtitle="Discover our next event—an inspiring experience filled with meaningful stories, connection, and hope."
+          hideBadge
+          hideEventsStrip
+        />
+
+        {/* ─── 3. STICKY 3D SCROLLYTELLING ("WHY YOUR GIFT MATTERS" + 3D Coin) ─── */}
         <div ref={whySectionRef}>
           <WhyYourGiftMattersSection />
         </div>
 
-        {/* ─── 3. FINALE SECTION ("YOUR GIFT BECOMES PART OF A STORY") ─── */}
+        {/* ─── 4. FINALE SECTION ("YOUR GIFT BECOMES PART OF A STORY") ─── */}
         <DonateFinaleSection
           onDonateClick={() => setShowModal(true)}
         />
@@ -78,7 +89,7 @@ export default function DonatePage() {
 
               {isSubmitted ? (
                 <div className="py-8 text-center space-y-4">
-                  <div className="w-14 h-14 rounded-full bg-purple-100 text-[#970BCC] flex items-center justify-center mx-auto">
+                  <div className="w-14 h-14 rounded-full bg-purple-100 text-[#A009E4] flex items-center justify-center mx-auto">
                     <Heart className="w-7 h-7 fill-current" />
                   </div>
                   <h3
@@ -104,7 +115,7 @@ export default function DonatePage() {
               ) : (
                 <div className="space-y-6">
                   <div>
-                    <span className="text-xs uppercase font-bold text-[#970BCC] tracking-wider font-sans">
+                    <span className="text-xs uppercase font-bold text-[#A009E4] tracking-wider font-sans">
                       Tax-Deductible 501(c)(3)
                     </span>
                     <h3
@@ -123,8 +134,8 @@ export default function DonatePage() {
                         onClick={() => setSelectedAmount(amt)}
                         className={`py-2.5 rounded-xl border text-sm font-bold font-serif transition-all cursor-pointer ${
                           selectedAmount === amt
-                            ? 'bg-[#970BCC] text-white border-[#970BCC] shadow-md'
-                            : 'bg-stone-50 text-stone-700 border-stone-200 hover:border-[#970BCC]'
+                            ? 'bg-[#A009E4] text-white border-[#A009E4] shadow-md'
+                            : 'bg-stone-50 text-stone-700 border-stone-200 hover:border-[#A009E4]'
                         }`}
                       >
                         ${amt}
@@ -133,7 +144,7 @@ export default function DonatePage() {
                   </div>
 
                   <div className="p-3.5 rounded-xl bg-purple-50 border border-purple-200/60 text-xs text-stone-700 font-sans flex items-start gap-2.5">
-                    <ShieldCheck className="w-4 h-4 text-[#970BCC] shrink-0 mt-0.5" />
+                    <ShieldCheck className="w-4 h-4 text-[#A009E4] shrink-0 mt-0.5" />
                     <span>
                       92¢ of every dollar directly funds community meals, youth LEADS development, and veteran housing.
                     </span>

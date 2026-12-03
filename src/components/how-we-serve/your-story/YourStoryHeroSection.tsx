@@ -15,9 +15,9 @@ export default function YourStoryHeroSection({
   return (
     <section
       id={id}
-      className={`relative w-full bg-[#FAF4E6] pt-4 sm:pt-6 lg:pt-8 pb-12 sm:pb-16 lg:pb-20 px-4 sm:px-8 lg:px-12 xl:px-16 overflow-hidden select-none ${className}`}
+      className={`relative w-full bg-[#FAF4E6] pt-[84px] xl:pt-[104px] pb-12 sm:pb-16 lg:pb-20 px-4 sm:px-6 lg:px-10 overflow-hidden select-none ${className}`}
     >
-      <div className="w-full max-w-[1720px] mx-auto">
+      <div className="w-full max-w-[94vw] xl:max-w-[1720px] mx-auto">
         {/* ─── 1. Hero Cinema Image Card (Matches Figma 1:1) ─── */}
         <motion.div
           initial={{ opacity: 0, y: 24 }}
@@ -46,19 +46,22 @@ export default function YourStoryHeroSection({
           className="mt-10 sm:mt-12 flex flex-col items-center text-center"
         >
           <h1
-            style={{ fontFamily: "'Playfair Display', Georgia, serif" }}
-            className="text-3xl sm:text-4xl lg:text-[44px] font-normal tracking-tight text-[#1C140D] mb-2 leading-tight"
+            style={{
+              fontFamily: "'Playfair Display', Georgia, serif",
+              lineHeight: '1.15',
+            }}
+            className="text-3xl sm:text-4xl lg:text-[48px] font-semibold tracking-normal text-[#121010] mb-2"
           >
             Your Story
           </h1>
 
-          <p className="text-[#8F6629] font-sans text-xs sm:text-[14px] italic mb-6 max-w-md">
+          <p className="text-[#A009E4] font-sans text-[15px] sm:text-[18px] leading-[26px] italic mb-6 max-w-md">
             Every story has the power to change another.
           </p>
 
           <Link
             to="/movement"
-            className="inline-flex items-center gap-2.5 px-6 sm:px-7 py-3 rounded-full bg-[#970BCC] hover:bg-[#7E09AB] text-white text-xs sm:text-[13px] font-medium tracking-wide shadow-[0_4px_20px_rgba(151,11,204,0.3)] transition-all duration-200 hover:scale-105 active:scale-95"
+            className="inline-flex items-center gap-2.5 px-6 sm:px-7 py-3 rounded-full bg-[#A009E4] hover:bg-[#8A07C5] text-white text-sm sm:text-[15px] font-medium tracking-wide shadow-[0_4px_20px_rgba(160,9,228,0.3)] transition-all duration-200 hover:scale-105 active:scale-95"
           >
             <span>Join the Movement</span>
             <ArrowRight className="w-3.5 h-3.5" />

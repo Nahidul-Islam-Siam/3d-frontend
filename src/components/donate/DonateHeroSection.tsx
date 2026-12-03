@@ -1,13 +1,6 @@
 import { motion } from 'framer-motion';
-import { ArrowRight } from 'lucide-react';
-import charityJarBg from '@/assets/donate/Rectangle 57.png';
-
-/*
-// ─── PREVIOUS 3D COIN HERO IMPORTS (COMMENTED OUT) ───
-// import { Sparkles } from 'lucide-react';
-// import FigmaButton from '@/components/common/FigmaButton';
-// import Coin3DCanvas from '@/components/donate/Coin3DCanvas';
-*/
+import FigmaButton from '@/components/common/FigmaButton';
+import charityJarImg from '@/assets/donate/image 109.png';
 
 interface DonateHeroSectionProps {
   onDonateClick: () => void;
@@ -19,106 +12,62 @@ export default function DonateHeroSection({
   onScrollClick: _onScrollClick,
 }: DonateHeroSectionProps) {
   return (
-    <section 
+    <section
       id="donate-hero-banner"
-      className="relative w-full min-h-screen bg-[#08070B] text-white flex flex-col justify-between overflow-hidden select-none"
+      className="relative w-full min-h-[700px] lg:min-h-[85vh] bg-[#FAF4E6] text-[#121010] pt-28 sm:pt-32 lg:pt-[110px] pb-12 sm:pb-16 lg:pb-20 px-6 sm:px-10 lg:px-16 xl:px-20 flex items-center overflow-hidden select-none"
     >
-      {/* ─── Background Art Layer: Rectangle 57.png (Hand dropping coin into Charity Jar) ─── */}
-      <div 
-        className="absolute inset-0 w-full h-full bg-cover bg-center lg:bg-center bg-no-repeat pointer-events-none select-none"
-        style={{ backgroundImage: `url("${charityJarBg}")` }}
-        aria-hidden="true"
-      />
-
-      {/* ─── Mobile / Tablet Gradient Protection ─── */}
-      <div 
-        className="absolute inset-0 bg-gradient-to-t from-[#08070B] via-[#08070B]/50 to-transparent lg:hidden pointer-events-none"
-        aria-hidden="true"
-      />
-
-      {/* ─── Bottom Fade Gradient: Blends Jar Seamlessly into Section 2 ─── */}
-      <div 
-        className="absolute bottom-0 left-0 right-0 h-64 bg-gradient-to-t from-[#08070B] via-[#08070B]/85 to-transparent pointer-events-none z-10"
-        aria-hidden="true"
-      />
-
-      {/* ─── Main Content Container (Aligned with Navbar 24px/64px/96px margins) ─── */}
-      <div className="relative z-10 w-full px-6 sm:px-10 lg:px-16 xl:px-24 h-full flex-1 flex flex-col justify-center pt-20 sm:pt-24 lg:pt-0">
-        <div className="w-full max-w-[430px] text-left">
-          
-          {/* Main Title: GIVE HOPE */}
+      <div className="relative z-10 w-full max-w-[1420px] mx-auto grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+        {/* ─── Left Column: Give Hope Typography & CTA ─── */}
+        <div className="lg:col-span-6 text-left">
           <motion.h1
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8, ease: [0.16, 1, 0.3, 1] }}
-            style={{ fontFamily: "'Playfair Display', Georgia, serif" }}
-            className="text-white text-4xl sm:text-5xl md:text-6xl lg:text-[70px] font-bold tracking-tight leading-[1.06]"
+            style={{
+              fontFamily: "'Playfair Display', Georgia, serif",
+              lineHeight: '1.12',
+            }}
+            className="text-4xl sm:text-5xl lg:text-[64px] font-semibold tracking-normal text-[#000000]"
           >
-            GIVE HOPE
+            Give Hope
           </motion.h1>
 
-          {/* Subtext Paragraph (Exact 3-Line Wrap Matching Figma) */}
           <motion.p
             initial={{ opacity: 0, y: 16 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8, delay: 0.15, ease: [0.16, 1, 0.3, 1] }}
-            className="mt-5 sm:mt-6 text-stone-300 text-[13.5px] sm:text-[14.5px] lg:text-[15.5px] leading-[22px] sm:leading-[25px] font-normal font-sans"
+            style={{ fontFamily: 'Helvetica, Arial, sans-serif' }}
+            className="mt-5 sm:mt-6 text-[#272624]/85 text-[15px] sm:text-[18px] leading-[26px] font-normal max-w-[490px]"
           >
-            Your generosity can become part of someone else&apos;s story. In a world<br className="hidden sm:inline" />
-            of cold transactions, we create quiet, enduring spaces where<br className="hidden sm:inline" />
-            people are recognized, heard, and held.
+            Your generosity can become part of someone else&apos;s story. In a world of cold transactions, we create quiet, enduring spaces where people are recognized, heard, and held.
           </motion.p>
 
-          {/* DONATE NOW CTA Pill Button (Exact Figma Capsule) */}
           <motion.div
             initial={{ opacity: 0, y: 14 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8, delay: 0.28, ease: [0.16, 1, 0.3, 1] }}
             className="mt-7 sm:mt-8"
           >
-            <button
-              type="button"
-              onClick={onDonateClick}
-              className="group inline-flex items-center gap-3 pl-6 pr-3.5 py-2.5 rounded-full bg-[#970BCC] hover:bg-[#7E09AB] text-white hover:scale-[1.02] active:scale-[0.98] transition-all duration-300 cursor-pointer"
-            >
-              <span className="font-serif font-bold text-[13px] sm:text-[14px] uppercase tracking-wider text-white leading-none">
-                DONATE NOW
-              </span>
-              <span className="w-8 h-5 rounded-full border border-white/40 flex items-center justify-center group-hover:translate-x-0.5 transition-transform">
-                <ArrowRight className="w-3.5 h-3.5 text-white" />
-              </span>
-            </button>
+            <FigmaButton onClick={onDonateClick} variant="primary" size="md">
+              DONATE NOW
+            </FigmaButton>
           </motion.div>
-
         </div>
+
+        {/* ─── Right Column: Charity Jar Visual (image 109.png) ─── */}
+        <motion.div
+          initial={{ opacity: 0, scale: 0.96, y: 20 }}
+          animate={{ opacity: 1, scale: 1, y: 0 }}
+          transition={{ duration: 0.9, delay: 0.1, ease: [0.16, 1, 0.3, 1] }}
+          className="lg:col-span-6 flex justify-center lg:justify-end items-center"
+        >
+          <img
+            src={charityJarImg}
+            alt="Hand dropping a coin into a charity jar"
+            className="w-full max-w-[460px] lg:max-w-[580px] h-auto object-contain select-none pointer-events-none"
+          />
+        </motion.div>
       </div>
-
-
-
-      {/*
-      // ─── PREVIOUS CODE WITH 3D COIN CANVAS (COMMENTED OUT) ───
-      // <div className="relative z-10 w-full max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center my-auto">
-      //   <motion.div className="lg:col-span-5 space-y-6 sm:space-y-8">
-      //     <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-purple-500/10 border border-purple-500/20 text-[#970BCC] text-[11px] uppercase tracking-widest font-sans font-semibold">
-      //       <Sparkles className="w-3.5 h-3.5 text-[#970BCC]" />
-      //       <span>Minted For Human Dignity</span>
-      //     </div>
-      //     <h1 style={{ fontFamily: "'Playfair Display', Georgia, serif" }} className="text-5xl sm:text-6xl lg:text-7xl xl:text-[80px] font-bold text-white tracking-tight leading-[1.04]">
-      //       GIVE HOPE
-      //     </h1>
-      //     <p className="text-stone-300 text-base sm:text-lg lg:text-xl font-sans leading-relaxed max-w-xl">
-      //       Your generosity can become part of someone else's story...
-      //     </p>
-      //     <div className="pt-2">
-      //       <FigmaButton onClick={onDonateClick} variant="primary" size="lg">DONATE NOW</FigmaButton>
-      //     </div>
-      //   </motion.div>
-      //   <motion.div className="lg:col-span-7 flex flex-col items-center justify-center relative w-full">
-      //     <Coin3DCanvas className="w-full" />
-      //   </motion.div>
-      // </div>
-      */}
-
     </section>
   );
 }

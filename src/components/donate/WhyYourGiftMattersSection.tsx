@@ -4,6 +4,8 @@ import Coin3DCanvas from './Coin3DCanvas';
 import story1 from '@/assets/donate/story-1-living-room.png';
 import story2 from '@/assets/donate/story-2-woodworking.png';
 import story3 from '@/assets/donate/story-3-robotics.png';
+import leftLeaf from '@/assets/icons/Frame.png';
+import rightLeaf from '@/assets/icons/Frame copy.png';
 
 const stories = [
   {
@@ -63,42 +65,52 @@ export default function WhyYourGiftMattersSection() {
     <section
       ref={sectionRef}
       id="why-your-gift-matters"
-      className="relative w-full bg-[#08070B] text-white py-16 sm:py-20 lg:py-28 px-6 sm:px-10 lg:px-16 xl:px-24 select-none"
+      className="relative w-full bg-[#FAF4E6] text-[#121010] py-16 sm:py-20 lg:py-28 px-6 sm:px-10 lg:px-16 xl:px-20 select-none overflow-hidden"
       aria-label="Why Your Gift Matters Stories"
     >
-      {/* ─── Ambient Warm Golden Atmosphere (Matching Figma Glow) ─── */}
+      {/* Decorative Bottom Leaves */}
+      <img
+        src={leftLeaf}
+        alt=""
+        aria-hidden="true"
+        className="absolute left-0 bottom-10 w-24 sm:w-32 lg:w-40 opacity-80 pointer-events-none select-none z-0"
+      />
+      <img
+        src={rightLeaf}
+        alt=""
+        aria-hidden="true"
+        className="absolute right-0 bottom-10 w-24 sm:w-32 lg:w-40 opacity-80 pointer-events-none select-none z-0"
+      />
+
+      {/* ─── Ambient Purple Atmosphere (Matching Figma Glow) ─── */}
       <div 
         className="absolute inset-0 pointer-events-none overflow-hidden"
         aria-hidden="true"
       >
         <div 
-          className="absolute top-1/4 left-1/2 -translate-x-1/2 w-[800px] lg:w-[1100px] h-[800px] lg:h-[1100px] rounded-full pointer-events-none"
+          className="absolute top-1/3 left-1/2 -translate-x-1/2 w-[700px] lg:w-[900px] h-[700px] lg:h-[900px] rounded-full pointer-events-none"
           style={{
-            background: 'radial-gradient(circle, rgba(151,11,204, 0.16) 0%, rgba(217, 119, 6, 0.06) 45%, transparent 70%)',
+            background: 'radial-gradient(circle, rgba(160,9,228, 0.14) 0%, transparent 65%)',
             filter: 'blur(90px)',
-          }}
-        />
-        <div 
-          className="absolute bottom-1/4 right-1/4 w-[600px] h-[600px] rounded-full pointer-events-none"
-          style={{
-            background: 'radial-gradient(circle, rgba(151,11,204, 0.1) 0%, transparent 65%)',
-            filter: 'blur(80px)',
           }}
         />
       </div>
 
-      <div className="relative z-10 w-full max-w-7xl mx-auto">
+      <div className="relative z-10 w-full max-w-[1420px] mx-auto">
         
         {/* ─── Header: Left Title | Right Narrative (Exact Figma) ─── */}
-        <header className="w-full flex flex-col md:flex-row md:items-end justify-between gap-6 pb-8 sm:pb-12 border-b border-white/15">
+        <header className="w-full flex flex-col md:flex-row md:items-end justify-between gap-6 pb-8 sm:pb-12 border-b border-[#272624]/10">
           <h2
-            style={{ fontFamily: "'Playfair Display', Georgia, serif" }}
-            className="text-white text-3xl sm:text-4xl lg:text-[44px] font-bold tracking-tight leading-[1.05] uppercase"
+            style={{
+              fontFamily: "'Playfair Display', Georgia, serif",
+              lineHeight: '1.15',
+            }}
+            className="text-[#121010] text-3xl sm:text-4xl lg:text-[48px] font-semibold tracking-normal"
           >
-            WHY YOUR GIFT<br />MATTERS
+            Why Your Gift<br />Matters
           </h2>
-          <p className="text-stone-300 text-[13px] sm:text-[14px] lg:text-[14.5px] leading-relaxed max-w-md font-sans font-normal">
-            Your generosity helps create a continuum of care, belonging, and new beginnings. We focus on community-rooted struggles, one individual family, home, school, and individual program.
+          <p className="text-[#746343] text-[15px] sm:text-[17px] leading-[24px] max-w-md font-sans font-normal md:text-right">
+            Your generosity helps create moments of hope, belonging, and new beginnings. We refuse to commodify human struggle into abstract vanity charts. Here is what actually happens.
           </p>
         </header>
 
@@ -111,12 +123,12 @@ export default function WhyYourGiftMattersSection() {
               <div className="w-full grid grid-cols-12 items-center pointer-events-none">
                 <div className="col-start-6 col-span-2 flex items-center justify-center -ml-3 xl:-ml-5">
                   <div className="relative flex items-center justify-center">
-                    {/* Warm Ambient Radial Glow Halo */}
+                    {/* Ambient Radial Glow Halo */}
                     <div
                       className="absolute w-[280px] h-[280px] rounded-full pointer-events-none"
                       style={{
                         background:
-                          'radial-gradient(circle, rgba(151,11,204, 0.45) 0%, rgba(217, 119, 6, 0.15) 45%, transparent 70%)',
+                          'radial-gradient(circle, rgba(160,9,228, 0.35) 0%, transparent 70%)',
                         filter: 'blur(35px)',
                       }}
                       aria-hidden="true"
@@ -133,28 +145,31 @@ export default function WhyYourGiftMattersSection() {
           </div>
 
           {/* Vertical Stack of 3 Stories */}
-          <div className="w-full flex flex-col divide-y divide-white/15">
+          <div className="w-full flex flex-col divide-y divide-[#272624]/10">
             {stories.map((story) => (
               <article
                 key={story.id}
-                className="w-full min-h-[60vh] lg:min-h-[75vh] py-16 sm:py-20 lg:py-28 grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center"
+                className="w-full py-16 sm:py-20 lg:py-24 grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center"
               >
                 {/* Left Column: Title & Subtitle */}
                 <div className="lg:col-span-6 space-y-4 max-w-xl pr-0 lg:pr-12">
                   <h3
-                    style={{ fontFamily: "'Playfair Display', Georgia, serif" }}
-                    className="text-white text-2xl sm:text-3xl lg:text-[34px] font-normal leading-[1.18]"
+                    style={{
+                      fontFamily: "'Playfair Display', Georgia, serif",
+                      lineHeight: '1.22',
+                    }}
+                    className="text-[#121010] text-2xl sm:text-3xl lg:text-[38px] font-semibold"
                   >
                     {story.title}
                   </h3>
-                  <p className="text-stone-300 text-[13px] sm:text-[14px] lg:text-[14.5px] leading-relaxed font-sans font-normal max-w-lg">
+                  <p className="text-[#272624]/80 text-[15px] sm:text-[17px] leading-[26px] font-sans font-normal max-w-lg">
                     {story.narrative}
                   </p>
                 </div>
 
                 {/* Right Column: Photo Card */}
                 <div className="lg:col-span-6 flex justify-end pl-0 lg:pl-12">
-                  <div className="relative rounded-2xl lg:rounded-3xl overflow-hidden border border-white/10 shadow-[0_16px_50px_rgba(0,0,0,0.8)] w-full max-w-[380px] sm:max-w-[440px] lg:max-w-[480px] aspect-[16/10]">
+                  <div className="relative rounded-2xl lg:rounded-[24px] overflow-hidden border border-[#A009E4]/15 shadow-[0_12px_36px_rgba(44,36,29,0.08)] w-full max-w-[380px] sm:max-w-[440px] lg:max-w-[480px] aspect-[16/10]">
                     <img
                       src={story.image}
                       alt={story.alt}

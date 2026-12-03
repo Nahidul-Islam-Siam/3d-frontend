@@ -7,8 +7,8 @@ import {
   HandHeart, 
   Heart 
 } from 'lucide-react';
-import leftLeaf from '@/assets/icons/Group.png';
-import rightLeaf from '@/assets/icons/Group-2.png';
+import leftLeaf from '@/assets/icons/Frame.png';
+import rightLeaf from '@/assets/icons/Frame copy.png';
 import youBadge from '@/assets/join-movement/you-community-badge.png';
 
 export interface BuiltByCommunitySectionProps {
@@ -59,7 +59,7 @@ export default function BuiltByCommunitySection({
         >
           <span className="text-[#1F1E1C]">Live Achieve Believe Was</span>
           <span className="text-[#1F1E1C]">Never Meant To Be Built By</span>
-          <span className="text-[#970BCC]">One Person.</span>
+          <span className="text-[#A009E4]">One Person.</span>
         </h2>
 
         {/* ─── 7 Pillar White Cards in 2 Balanced Rows (4 on Top, 3 Below) ─── */}
@@ -72,10 +72,10 @@ export default function BuiltByCommunitySection({
               return (
                 <div
                   key={item.label}
-                  className="bg-white/95 rounded-[16px] sm:rounded-[20px] shadow-[0_4px_24px_rgba(0,0,0,0.04)] border border-[#F0E6D8]/60 py-5 sm:py-6 px-3 sm:px-4 flex flex-col items-center justify-center gap-2 sm:gap-2.5 transition-transform duration-300 hover:scale-[1.03] hover:shadow-[0_8px_30px_rgba(0,0,0,0.08)] cursor-default"
+                  className="bg-white/95 rounded-[16px] sm:rounded-[20px] shadow-[0_4px_24px_rgba(0,0,0,0.04)] border border-[#A009E4]/15 py-5 sm:py-6 px-3 sm:px-4 flex flex-col items-center justify-center gap-2 sm:gap-2.5 transition-transform duration-300 hover:scale-[1.03] hover:shadow-[0_8px_30px_rgba(0,0,0,0.08)] cursor-default"
                 >
-                  <Icon className="w-6 h-6 sm:w-7 sm:h-7 text-[#7E09AB] stroke-[1.65]" />
-                  <span className="text-xs sm:text-[13px] font-sans font-medium text-[#7E09AB] tracking-wide text-center whitespace-nowrap">
+                  <Icon className="w-6 h-6 sm:w-7 sm:h-7 text-[#A009E4] stroke-[1.65]" />
+                  <span className="text-xs sm:text-[13px] font-sans font-medium text-[#A009E4] tracking-wide text-center whitespace-nowrap">
                     {item.label}
                   </span>
                 </div>
@@ -90,10 +90,10 @@ export default function BuiltByCommunitySection({
               return (
                 <div
                   key={item.label}
-                  className="bg-white/95 rounded-[16px] sm:rounded-[20px] shadow-[0_4px_24px_rgba(0,0,0,0.04)] border border-[#F0E6D8]/60 py-5 sm:py-6 px-3 sm:px-4 flex flex-col items-center justify-center gap-2 sm:gap-2.5 transition-transform duration-300 hover:scale-[1.03] hover:shadow-[0_8px_30px_rgba(0,0,0,0.08)] cursor-default"
+                  className="bg-white/95 rounded-[16px] sm:rounded-[20px] shadow-[0_4px_24px_rgba(0,0,0,0.04)] border border-[#A009E4]/15 py-5 sm:py-6 px-3 sm:px-4 flex flex-col items-center justify-center gap-2 sm:gap-2.5 transition-transform duration-300 hover:scale-[1.03] hover:shadow-[0_8px_30px_rgba(0,0,0,0.08)] cursor-default"
                 >
-                  <Icon className="w-6 h-6 sm:w-7 sm:h-7 text-[#7E09AB] stroke-[1.65]" />
-                  <span className="text-xs sm:text-[13px] font-sans font-medium text-[#7E09AB] tracking-wide text-center whitespace-nowrap">
+                  <Icon className="w-6 h-6 sm:w-7 sm:h-7 text-[#A009E4] stroke-[1.65]" />
+                  <span className="text-xs sm:text-[13px] font-sans font-medium text-[#A009E4] tracking-wide text-center whitespace-nowrap">
                     {item.label}
                   </span>
                 </div>
@@ -110,7 +110,7 @@ export default function BuiltByCommunitySection({
             className="text-base sm:text-lg lg:text-[21px] text-[#1F1E1C] font-normal tracking-wide flex items-center justify-center flex-wrap gap-1.5"
           >
             <span>There Is Room For</span>
-            <span className="inline-flex items-center mx-1 font-bold text-[#970BCC] tracking-wider">
+            <span className="inline-flex items-center mx-1 font-bold text-[#A009E4] tracking-wider">
               <span>Y</span>
               <img
                 src={youBadge}

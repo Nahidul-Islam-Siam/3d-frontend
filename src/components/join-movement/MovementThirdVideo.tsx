@@ -74,12 +74,12 @@ export default function MovementThirdVideo({
   return (
     <section 
       id={id}
-      className={`relative w-full bg-[#FAF4E6] pt-8 sm:pt-12 pb-12 sm:pb-20 px-3 sm:px-6 lg:px-12 xl:px-16 flex items-center justify-center ${className}`}
+      className={`relative w-full bg-[#FAF4E6] pt-8 sm:pt-12 pb-12 sm:pb-20 px-4 sm:px-6 lg:px-10 flex items-center justify-center ${className}`}
     >
       {/* ─── Rounded 16:9 Video Card (Exact Figma Design) ─── */}
       <div 
         onClick={togglePlay}
-        className="relative w-full max-w-[1720px] aspect-video rounded-[18px] sm:rounded-[30px] lg:rounded-[36px] overflow-hidden bg-black shadow-[0_20px_50px_rgba(0,0,0,0.18)] border border-stone-800/15 flex items-center justify-center group cursor-pointer select-none"
+        className="relative w-full max-w-[94vw] xl:max-w-[1720px] aspect-video rounded-[18px] sm:rounded-[30px] lg:rounded-[36px] overflow-hidden bg-black shadow-[0_20px_50px_rgba(0,0,0,0.18)] border border-stone-800/15 flex items-center justify-center group cursor-pointer select-none"
       >
         <video
           ref={videoRef}

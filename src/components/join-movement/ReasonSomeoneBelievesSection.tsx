@@ -49,11 +49,11 @@ export default function ReasonSomeoneBelievesSection({
       id={id}
       className={`relative w-full bg-[#FAF4E6] py-20 sm:py-28 lg:py-36 px-4 sm:px-8 lg:px-12 flex flex-col items-center justify-center overflow-hidden select-none ${className}`}
     >
-      <div className="max-w-[1160px] w-full mx-auto text-center relative z-10 px-2 sm:px-4">
+      <div className="max-w-[1420px] w-full mx-auto text-center relative z-10 px-2 sm:px-4">
         
         {/* ─── Top Header: TOGETHER... & Title with Generous Vertical Line Spacing ─── */}
         <div className="max-w-3xl mx-auto text-center">
-          <span className="text-[#970BCC] text-xs sm:text-[13px] font-sans tracking-[0.24em] uppercase font-semibold block mb-3 sm:mb-4">
+          <span className="text-[#A009E4] text-xs sm:text-[13px] font-sans tracking-[0.24em] uppercase font-semibold block mb-3 sm:mb-4">
             TOGETHER...
           </span>
 
@@ -66,7 +66,7 @@ export default function ReasonSomeoneBelievesSection({
             <span>Worth Seeing.</span>
           </h2>
 
-          <p className="text-xs sm:text-sm lg:text-[14.5px] text-[#5A5048] font-sans font-normal max-w-xl mx-auto leading-relaxed">
+          <p className="text-[15px] sm:text-[18px] leading-[26px] text-[#5A5048] font-sans font-normal max-w-xl mx-auto leading-relaxed">
             Select the door you wish to open today. Our team follows up with a genuine human
             <span className="hidden sm:inline"><br /></span>
             phone call or tea invitation—never an automated marketing sequence.
@@ -93,26 +93,26 @@ export default function ReasonSomeoneBelievesSection({
                     borderRadius: '47px',
                     background: 'rgba(151,11,204, 0.15)',
                     boxShadow: '0px 4px 20px 0px rgba(151,11,204, 0.22)',
-                    color: '#970BCC',
+                    color: '#A009E4',
                     fontFamily: "'Playfair Display', Georgia, serif",
                     fontSize: '16px',
                     fontStyle: 'normal',
                     fontWeight: 700,
                     lineHeight: '24px',
                   }}
-                  className="flex items-center justify-center gap-[10px] px-6 py-4 rounded-[47px] bg-[rgba(151,11,204,0.15)] hover:bg-[rgba(151,11,204,0.25)] text-[#970BCC] font-playfair font-bold text-[16px] leading-[24px] hover:scale-[1.02] hover:shadow-[0px_6px_28px_rgba(151,11,204,0.32)] transition-all duration-300 group cursor-pointer whitespace-nowrap shrink-0"
+                  className="flex items-center justify-center gap-[10px] px-6 py-4 rounded-[47px] bg-[rgba(151,11,204,0.15)] hover:bg-[rgba(151,11,204,0.25)] text-[#A009E4] font-playfair font-bold text-[16px] leading-[24px] hover:scale-[1.02] hover:shadow-[0px_6px_28px_rgba(151,11,204,0.32)] transition-all duration-300 group cursor-pointer whitespace-nowrap shrink-0"
                 >
-                  <Icon className="w-5 h-5 text-[#970BCC] stroke-[2] shrink-0 group-hover:scale-110 transition-transform" />
+                  <Icon className="w-5 h-5 text-[#A009E4] stroke-[2] shrink-0 group-hover:scale-110 transition-transform" />
                   <span
                     style={{
-                      color: '#970BCC',
+                      color: '#A009E4',
                       fontFamily: "'Playfair Display', Georgia, serif",
                       fontSize: '16px',
                       fontStyle: 'normal',
                       fontWeight: 700,
                       lineHeight: '24px',
                     }}
-                    className="font-playfair font-bold text-[16px] leading-[24px] text-[#970BCC]"
+                    className="font-playfair font-bold text-[16px] leading-[24px] text-[#A009E4]"
                   >
                     {pill.label}
                   </span>
@@ -138,26 +138,26 @@ export default function ReasonSomeoneBelievesSection({
                     borderRadius: '47px',
                     background: 'rgba(151,11,204, 0.15)',
                     boxShadow: '0px 4px 20px 0px rgba(151,11,204, 0.22)',
-                    color: '#970BCC',
+                    color: '#A009E4',
                     fontFamily: "'Playfair Display', Georgia, serif",
                     fontSize: '16px',
                     fontStyle: 'normal',
                     fontWeight: 700,
                     lineHeight: '24px',
                   }}
-                  className="flex items-center justify-center gap-[10px] px-6 py-4 rounded-[47px] bg-[rgba(151,11,204,0.15)] hover:bg-[rgba(151,11,204,0.25)] text-[#970BCC] font-playfair font-bold text-[16px] leading-[24px] hover:scale-[1.02] hover:shadow-[0px_6px_28px_rgba(151,11,204,0.32)] transition-all duration-300 group cursor-pointer whitespace-nowrap shrink-0"
+                  className="flex items-center justify-center gap-[10px] px-6 py-4 rounded-[47px] bg-[rgba(151,11,204,0.15)] hover:bg-[rgba(151,11,204,0.25)] text-[#A009E4] font-playfair font-bold text-[16px] leading-[24px] hover:scale-[1.02] hover:shadow-[0px_6px_28px_rgba(151,11,204,0.32)] transition-all duration-300 group cursor-pointer whitespace-nowrap shrink-0"
                 >
-                  <Icon className="w-5 h-5 text-[#970BCC] stroke-[2] shrink-0 group-hover:scale-110 transition-transform" />
+                  <Icon className="w-5 h-5 text-[#A009E4] stroke-[2] shrink-0 group-hover:scale-110 transition-transform" />
                   <span
                     style={{
-                      color: '#970BCC',
+                      color: '#A009E4',
                       fontFamily: "'Playfair Display', Georgia, serif",
                       fontSize: '16px',
                       fontStyle: 'normal',
                       fontWeight: 700,
                       lineHeight: '24px',
                     }}
-                    className="font-playfair font-bold text-[16px] leading-[24px] text-[#970BCC]"
+                    className="font-playfair font-bold text-[16px] leading-[24px] text-[#A009E4]"
                   >
                     {pill.label}
                   </span>
@@ -183,26 +183,26 @@ export default function ReasonSomeoneBelievesSection({
                     borderRadius: '47px',
                     background: 'rgba(151,11,204, 0.15)',
                     boxShadow: '0px 4px 20px 0px rgba(151,11,204, 0.22)',
-                    color: '#970BCC',
+                    color: '#A009E4',
                     fontFamily: "'Playfair Display', Georgia, serif",
                     fontSize: '16px',
                     fontStyle: 'normal',
                     fontWeight: 700,
                     lineHeight: '24px',
                   }}
-                  className="flex items-center justify-center gap-[10px] px-6 py-4 rounded-[47px] bg-[rgba(151,11,204,0.15)] hover:bg-[rgba(151,11,204,0.25)] text-[#970BCC] font-playfair font-bold text-[16px] leading-[24px] hover:scale-[1.02] hover:shadow-[0px_6px_28px_rgba(151,11,204,0.32)] transition-all duration-300 group cursor-pointer whitespace-nowrap shrink-0"
+                  className="flex items-center justify-center gap-[10px] px-6 py-4 rounded-[47px] bg-[rgba(151,11,204,0.15)] hover:bg-[rgba(151,11,204,0.25)] text-[#A009E4] font-playfair font-bold text-[16px] leading-[24px] hover:scale-[1.02] hover:shadow-[0px_6px_28px_rgba(151,11,204,0.32)] transition-all duration-300 group cursor-pointer whitespace-nowrap shrink-0"
                 >
-                  <Icon className="w-5 h-5 text-[#970BCC] stroke-[2] shrink-0 group-hover:scale-110 transition-transform" />
+                  <Icon className="w-5 h-5 text-[#A009E4] stroke-[2] shrink-0 group-hover:scale-110 transition-transform" />
                   <span
                     style={{
-                      color: '#970BCC',
+                      color: '#A009E4',
                       fontFamily: "'Playfair Display', Georgia, serif",
                       fontSize: '16px',
                       fontStyle: 'normal',
                       fontWeight: 700,
                       lineHeight: '24px',
                     }}
-                    className="font-playfair font-bold text-[16px] leading-[24px] text-[#970BCC]"
+                    className="font-playfair font-bold text-[16px] leading-[24px] text-[#A009E4]"
                   >
                     {pill.label}
                   </span>

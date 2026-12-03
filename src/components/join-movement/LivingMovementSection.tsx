@@ -250,7 +250,7 @@ export default function LivingMovementSection({
       id={id}
       className={`relative w-full bg-[#FAF4E6] py-16 sm:py-24 lg:py-28 px-4 sm:px-8 lg:px-12 flex flex-col items-center justify-center overflow-hidden select-none ${className}`}
     >
-      <div className="max-w-[1240px] w-full mx-auto flex flex-col justify-between">
+      <div className="max-w-[1420px] w-full mx-auto flex flex-col justify-between">
         
         {/* ─── Top-Left Section Header (Exact Match to Figma Reference) ─── */}
         <div className="text-left mb-6 sm:mb-8 lg:mb-10 max-w-[1100px] w-full mx-auto">
@@ -282,7 +282,7 @@ export default function LivingMovementSection({
                 gradientTransform="translate(29.6348 28.2488) scale(29.6348 28.2488)"
               >
                 <stop stopColor="#E9D5FF" stopOpacity="0.84" />
-                <stop offset="1" stopColor="#970BCC" stopOpacity="0.25" />
+                <stop offset="1" stopColor="#A009E4" stopOpacity="0.25" />
               </radialGradient>
 
               {/* Hover highlight halo gradient with heightened bloom */}
@@ -295,8 +295,8 @@ export default function LivingMovementSection({
                 gradientTransform="translate(29.6348 28.2488) scale(29.6348 28.2488)"
               >
                 <stop stopColor="#F3E8FF" stopOpacity="0.95" />
-                <stop offset="0.65" stopColor="#970BCC" stopOpacity="0.55" />
-                <stop offset="1" stopColor="#970BCC" stopOpacity="0.30" />
+                <stop offset="0.65" stopColor="#A009E4" stopOpacity="0.55" />
+                <stop offset="1" stopColor="#A009E4" stopOpacity="0.30" />
               </radialGradient>
             </defs>
 
@@ -326,7 +326,7 @@ export default function LivingMovementSection({
                       y1={nodeA.y}
                       x2={nodeB.x}
                       y2={nodeB.y}
-                      stroke={isEdgeActive ? '#970BCC' : '#746343'}
+                      stroke={isEdgeActive ? '#A009E4' : '#746343'}
                       strokeWidth={isEdgeActive ? 1.6 : 1}
                       strokeDasharray="2 3.8"
                       className="transition-colors duration-300"
@@ -375,7 +375,7 @@ export default function LivingMovementSection({
                         />
                       </motion.g>
 
-                      {/* Solid Center Dot from Figma SVG (10x10 centered at 0, 0 with #970BCC) */}
+                      {/* Solid Center Dot from Figma SVG (10x10 centered at 0, 0 with #A009E4) */}
                       <motion.g
                         initial={{ scale: 0 }}
                         animate={{ scale: isHovered ? 1.3 : 1 }}
@@ -384,7 +384,7 @@ export default function LivingMovementSection({
                         <path
                           d="M0 5C0 7.75957 2.24042 10 5 10C7.75957 10 10 7.75957 10 5C10 2.24042 7.75957 0 5 0C2.24042 0 0 2.24042 0 5V5"
                           transform="translate(-5, -5)"
-                          fill="#970BCC"
+                          fill="#A009E4"
                         />
                       </motion.g>
 
@@ -440,13 +440,13 @@ export default function LivingMovementSection({
                   onClick={() => setActiveCategory(cat.name)}
                   className={`flex items-center gap-2 px-3.5 sm:px-4.5 py-1.5 sm:py-2 rounded-full text-xs sm:text-[13px] font-sans transition-all duration-300 cursor-pointer border ${
                     isActive
-                      ? 'border-[#970BCC] text-[#970BCC] bg-[#FAF5FF] font-semibold shadow-sm scale-[1.02]'
+                      ? 'border-[#A009E4] text-[#A009E4] bg-[#FAF5FF] font-semibold shadow-sm scale-[1.02]'
                       : 'border-[#C9BFB0] text-[#3F3730] hover:border-[#9C8C7A] hover:bg-[#F0E5D3]/50 font-medium'
                   }`}
                 >
                   <Icon 
                     className={`w-3.5 h-3.5 sm:w-4 sm:h-4 stroke-[1.8] ${
-                      isActive ? 'text-[#970BCC]' : 'text-[#3F3730]'
+                      isActive ? 'text-[#A009E4]' : 'text-[#3F3730]'
                     }`} 
                   />
                   <span>{cat.name}</span>
