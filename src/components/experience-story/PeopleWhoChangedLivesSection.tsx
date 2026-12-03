@@ -84,17 +84,18 @@ export default function PeopleWhoChangedLivesSection({
   return (
     <section
       id={id}
-      className={`relative w-full bg-[#FAF4E6] pt-14 sm:pt-20 lg:pt-24 pb-0 scroll-mt-24 select-none ${className}`}
+      className={`relative w-full bg-[#FAF4E6] pt-24 sm:pt-32 lg:pt-36 pb-0 scroll-mt-24 select-none ${className}`}
     >
       <div className="w-full max-w-[1360px] xl:max-w-[1440px] mx-auto px-6 sm:px-10 lg:px-16 xl:px-20">
         {/* ─── Header: Section Title & Narrative Intro ─── */}
-        <div className="text-center max-w-4xl mx-auto mb-14 sm:mb-20">
+        <div className="text-center max-w-4xl mx-auto mb-12 sm:mb-14">
           <motion.h2
             initial={{ opacity: 0, y: 18 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, margin: "-50px" }}
             transition={{ duration: 0.6, ease: [0.16, 1, 0.3, 1] }}
-            className="font-serif text-3xl sm:text-4xl lg:text-[46px] font-bold text-[#141414] tracking-tight leading-tight mb-6"
+            style={{ fontFamily: "'Playfair Display', Georgia, serif", lineHeight: "1.2" }}
+            className="font-serif text-3xl sm:text-4xl lg:text-[48px] font-semibold text-[#272624] tracking-normal mb-6 sm:mb-7"
           >
             The People Who Forever
             <br className="hidden sm:inline" /> Changed Our Lives
@@ -105,15 +106,15 @@ export default function PeopleWhoChangedLivesSection({
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, margin: "-50px" }}
             transition={{ duration: 0.6, delay: 0.1, ease: [0.16, 1, 0.3, 1] }}
-            className="space-y-3.5 text-[#444444] font-sans text-xs sm:text-sm lg:text-[15px] leading-relaxed max-w-3xl mx-auto"
+            className="space-y-5 text-[#121010]/80 font-sans text-[15px] sm:text-[18px] leading-[1.55] max-w-[803px] mx-auto"
           >
             <p>
-              Alongside the founder's journey are the personal experiences of LAB's Chief Operating Officer (COO) and Director of Operations (DOO).
+              Alongside the founder&apos;s journey are the personal experiences of LAB&apos;s Chief Operating Officer (COO) and Director of Operations (DOO).
             </p>
             <p>
               Both have known the joy of meaningful friendships, the laughter that comes from shared memories, and the blessing of having people in their lives who leave lasting impressions.
             </p>
-            <p className="font-medium text-[#222222]">
+            <p>
               Both have also experienced the heartbreaking loss of very close friends to suicide.
             </p>
           </motion.div>
@@ -147,7 +148,7 @@ export default function PeopleWhoChangedLivesSection({
                 />
               </div>
             </div>
-            <p className="font-sans text-xs sm:text-sm lg:text-[14.5px] text-[#333333] font-medium mt-5 tracking-wide text-center">
+            <p className="font-sans text-[15px] sm:text-[18px] leading-[24px] text-[#121010]/80 font-medium mt-5 tracking-wide text-center">
               Chief Operating Officer
             </p>
           </motion.div>
@@ -178,7 +179,7 @@ export default function PeopleWhoChangedLivesSection({
                 />
               </div>
             </div>
-            <p className="font-sans text-xs sm:text-sm lg:text-[14.5px] text-[#333333] font-medium mt-5 tracking-wide text-center">
+            <p className="font-sans text-[15px] sm:text-[18px] leading-[24px] text-[#121010]/80 font-medium mt-5 tracking-wide text-center">
               Director of Operations
             </p>
           </motion.div>
@@ -195,10 +196,10 @@ export default function PeopleWhoChangedLivesSection({
             transition={{ duration: 0.6, ease: [0.16, 1, 0.3, 1] }}
             className="space-y-2.5"
           >
-            <h3 className="font-serif font-bold text-2xl sm:text-3xl text-[#141414]">
+            <h3 className="font-serif font-bold text-[22px] sm:text-[24px] leading-none text-[#272624]">
               More Than the Circumstances
             </h3>
-            <p className="font-sans text-xs sm:text-sm lg:text-[14.5px] text-[#444444]">
+            <p className="font-sans text-[15px] sm:text-[18px] leading-[24px] text-[#121010]/80">
               Their friends were more than the circumstances surrounding their deaths.
             </p>
           </motion.div>
@@ -211,15 +212,15 @@ export default function PeopleWhoChangedLivesSection({
             transition={{ duration: 0.6, delay: 0.1, ease: [0.16, 1, 0.3, 1] }}
             style={{
               borderRadius: "12px",
-              border: "1px solid rgba(227, 182, 143, 0.40)",
+              border: "1px solid rgba(160, 9, 228, 0.15)",
               backgroundColor: "#A009E40D",
             }}
             className="p-6 sm:p-8"
           >
-            <h4 className="font-serif font-bold text-lg sm:text-xl text-[#141414] mb-2.5">
+            <h4 className="font-serif font-bold text-[20px] sm:text-[22px] text-[#272624] mb-2.5">
               They Were Individuals.
             </h4>
-            <p className="font-sans text-xs sm:text-sm lg:text-[14px] text-[#444444] leading-relaxed">
+            <p className="font-sans text-[15px] sm:text-[18px] text-[#121010]/80 leading-[24px]">
               They were individuals with personalities, dreams, relationships, laughter, and stories that mattered. Their lives left lasting impressions, and the love shared with them continues to hold meaning.
             </p>
           </motion.div>

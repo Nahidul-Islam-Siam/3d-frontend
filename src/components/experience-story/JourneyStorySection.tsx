@@ -12,16 +12,17 @@ export default function JourneyStorySection({
   return (
     <section
       id={id}
-      className={`relative w-full bg-[#FAF4E6] py-16 sm:py-20 lg:py-24 px-6 sm:px-10 lg:px-16 flex items-center justify-center select-none ${className}`}
+      className={`relative w-full bg-[#FAF4E6] pt-16 sm:pt-20 lg:pt-24 pb-24 sm:pb-32 lg:pb-40 px-6 sm:px-10 lg:px-16 flex items-center justify-center select-none ${className}`}
     >
-      <div className="w-full max-w-[880px] mx-auto text-center flex flex-col items-center">
+      <div className="w-full max-w-[888px] mx-auto text-center flex flex-col items-center">
         {/* Main Headline */}
         <motion.h2
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, margin: "-60px" }}
           transition={{ duration: 0.6, ease: [0.16, 1, 0.3, 1] }}
-          className="font-serif text-2xl sm:text-3xl md:text-[34px] lg:text-[38px] font-bold text-[#141414] leading-[1.28] tracking-tight max-w-[680px]"
+          style={{ fontFamily: "'Playfair Display', Georgia, serif" }}
+          className="font-serif text-[22px] sm:text-[24px] font-bold text-[#272624] leading-[1.15] tracking-normal max-w-[432px]"
         >
           Life has a way of taking us on journeys<br />
           we never imagined.
@@ -33,7 +34,7 @@ export default function JourneyStorySection({
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, margin: "-60px" }}
           transition={{ duration: 0.7, delay: 0.1, ease: [0.16, 1, 0.3, 1] }}
-          className="mt-6 sm:mt-8 space-y-5 sm:space-y-6 text-[#121010]/80 font-sans text-[15px] sm:text-[18px] leading-[24px] max-w-[779px]"
+          className="mt-6 sm:mt-8 space-y-5 sm:space-y-6 text-[#6B6B6B] font-sans text-[15px] sm:text-[18px] leading-[24px] max-w-[888px]"
         >
           <p>
             Some roads are filled with laughter, love, and beautiful memories. Others lead us through unexpected loss, uncertainty, and challenges that test our strength in ways we never thought possible.
@@ -52,7 +53,8 @@ export default function JourneyStorySection({
           whileInView={{ opacity: 1, scale: 1 }}
           viewport={{ once: true, margin: "-60px" }}
           transition={{ duration: 0.6, delay: 0.2, ease: [0.16, 1, 0.3, 1] }}
-          className="font-serif italic font-bold text-[#A009E4] text-[20px] sm:text-[24px] leading-[24px] tracking-normal mt-8 sm:mt-10"
+          style={{ fontFamily: "'Playfair Display', Georgia, serif" }}
+          className="font-serif italic font-extrabold text-[#A009E4] text-[22px] sm:text-[24px] leading-none tracking-normal mt-8 sm:mt-10"
         >
           People Matter. It’s That Simple.
         </motion.p>
