@@ -39,7 +39,7 @@ export default function ServingCommunityTogetherSection({
   return (
     <section
       id={id}
-      className={`relative w-full bg-[#FAF4E6] py-14 sm:py-20 lg:py-28 px-4 sm:px-10 lg:px-16 overflow-hidden select-none ${className}`}
+      className={`relative w-full bg-[#FAF4E6] py-8 sm:py-12 lg:py-14 px-4 sm:px-10 lg:px-16 overflow-hidden select-none ${className}`}
     >
       {/* ─── Decorative Leaf Flourish - Bottom Left (Group.png) ─── */}
       <motion.img

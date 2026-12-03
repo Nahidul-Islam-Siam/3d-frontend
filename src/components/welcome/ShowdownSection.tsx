@@ -83,19 +83,19 @@ export default function ShowdownSection({
     >
       {/* ─── 1. TOP HEADER: SUICIDE AWARENESS SHOWDOWN HIGHLIGHT ─── */}
       <div className="w-full flex flex-col lg:flex-row lg:items-end justify-between gap-4 shrink-0">
-        <div className="space-y-1.5 text-left max-w-2xl">
+        <div className="space-y-2 text-left max-w-[721px]">
           {!hideBadge && (
-            <span className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#970BCC]/20 border border-[#970BCC]/40 text-[#970BCC] text-[11px] font-semibold uppercase tracking-widest">
+            <span className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#A009E4]/20 border border-[#A009E4]/40 text-[#D8B4FE] text-[11px] font-semibold uppercase tracking-widest">
               <HeartHandshake className="w-3.5 h-3.5" /> Suicide Awareness Showdown
             </span>
           )}
           <h2 
             style={{ fontFamily: "'Playfair Display', Georgia, serif" }}
-            className="text-2xl sm:text-3xl lg:text-[34px] font-bold text-white tracking-tight leading-tight"
+            className="text-3xl sm:text-4xl lg:text-[48px] font-semibold text-[#F6F6F6] tracking-normal leading-none"
           >
             {title || "Where Are You Now? Letters to Etcetera"}
           </h2>
-          <p className="text-xs sm:text-[13px] text-stone-300 font-sans leading-relaxed">
+          <p className="text-[14px] sm:text-[16px] text-[#F6F6F6] font-sans font-normal leading-[24px] tracking-normal">
             {subtitle || "Sometimes hope begins with one conversation. Through storytelling, theatre, music, and dance, we break the silence and remind every person that tomorrow is worth seeing."}
           </p>
           <div className="pt-1">
@@ -109,10 +109,16 @@ export default function ShowdownSection({
         <div className="flex flex-wrap sm:flex-nowrap items-center gap-2.5 shrink-0 w-full lg:w-auto">
           <Link
             to="/suicide-awareness-showdown"
-            className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-[#970BCC] hover:bg-[#7E09AB] text-white text-xs font-semibold uppercase tracking-wider transition-all shadow-lg hover:shadow-[#970BCC]/25 hover:scale-[1.02]"
+            style={{ fontFamily: "'Playfair Display', Georgia, serif" }}
+            className="inline-flex items-center gap-[10px] px-5 py-3 h-[44px] sm:h-[48px] rounded-[32px] border-[0.5px] border-[#F6F6F6] bg-[#A009E4] hover:bg-[#8A07C5] text-[#F6F6F6] text-[13.5px] sm:text-[15px] font-bold uppercase tracking-wide transition-all shadow-[0_4px_16px_rgba(160,9,228,0.28)] hover:scale-[1.02]"
           >
             <span>TICKETS OPEN NOW</span>
-            <ArrowRight className="w-3.5 h-3.5" />
+            <svg className="w-5 h-5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.75" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+              <path d="M2 9a3 3 0 0 1 0 6v2a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-2a3 3 0 0 1 0-6V7a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2Z" />
+              <path d="m9 15 6-6" />
+              <circle cx="9.5" cy="9.5" r=".75" fill="currentColor" />
+              <circle cx="14.5" cy="14.5" r=".75" fill="currentColor" />
+            </svg>
           </Link>
           <FigmaButton
             onClick={openModal}
@@ -243,14 +249,21 @@ export default function ShowdownSection({
                   </div>
 
                   <div className="flex items-center gap-2.5 shrink-0">
-                    <FigmaButton
+                    <a
                       href="https://tickets.liveachievebelieve.org"
                       target="_blank"
-                      variant="primary"
-                      size="sm"
+                      rel="noopener noreferrer"
+                      style={{ fontFamily: "'Playfair Display', Georgia, serif" }}
+                      className="inline-flex items-center gap-[10px] px-5 py-3 h-[44px] sm:h-[48px] rounded-[32px] border-[0.5px] border-[#F6F6F6] bg-[#A009E4] hover:bg-[#8A07C5] text-[#F6F6F6] text-[13.5px] sm:text-[15px] font-bold uppercase tracking-wide transition-all shadow-[0_4px_16px_rgba(160,9,228,0.28)] hover:scale-[1.02]"
                     >
-                      TICKETS OPEN NOW
-                    </FigmaButton>
+                      <span>TICKETS OPEN NOW</span>
+                      <svg className="w-5 h-5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.75" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                        <path d="M2 9a3 3 0 0 1 0 6v2a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-2a3 3 0 0 1 0-6V7a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2Z" />
+                        <path d="m9 15 6-6" />
+                        <circle cx="9.5" cy="9.5" r=".75" fill="currentColor" />
+                        <circle cx="14.5" cy="14.5" r=".75" fill="currentColor" />
+                      </svg>
+                    </a>
                     <button
                       type="button"
                       onClick={() => {

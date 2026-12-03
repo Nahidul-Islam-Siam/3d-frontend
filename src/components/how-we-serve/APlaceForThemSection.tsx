@@ -11,21 +11,21 @@ const tableCards = [
     title: 'It is about seeing people.',
     image: '/who/table-seeing-people.png',
     alt: 'Close-up of eyes seeing each individual with dignity and compassion',
-    offsetClass: 'mt-3 sm:mt-8 lg:mt-16',
+    offsetClass: 'mt-2 sm:mt-4 lg:mt-8',
   },
   {
     id: 'listening',
     title: 'Listening.',
     image: '/who/table-listening.png',
     alt: 'Attentive, compassionate listening in personal conversation',
-    offsetClass: 'mt-0 sm:mt-1 lg:mt-4',
+    offsetClass: 'mt-0 sm:mt-1 lg:mt-2',
   },
   {
     id: 'building-relationships',
     title: 'Building relationships.',
     image: '/who/table-building-relationships.png',
     alt: 'Volunteers and community members sharing a warm meal together at the table',
-    offsetClass: 'mt-3 sm:mt-8 lg:mt-16',
+    offsetClass: 'mt-2 sm:mt-4 lg:mt-8',
   },
   {
     id: 'offering-hope',
@@ -39,7 +39,7 @@ const tableCards = [
     title: 'One conversation at a time.',
     image: '/who/table-one-conversation.png',
     alt: 'Holding hands across the table in deep empathy, love, and care',
-    offsetClass: 'mt-3 sm:mt-8 lg:mt-16',
+    offsetClass: 'mt-2 sm:mt-4 lg:mt-8',
   },
 ];
 
@@ -50,7 +50,7 @@ export default function APlaceForThemSection({
   return (
     <section
       id={id}
-      className={`relative w-full bg-[#FAF4E6] pt-14 sm:pt-20 lg:pt-24 pb-12 sm:pb-16 lg:pb-24 overflow-hidden select-none ${className}`}
+      className={`relative w-full bg-[#FAF4E6] pt-6 sm:pt-8 lg:pt-10 pb-4 sm:pb-6 lg:pb-8 overflow-hidden select-none ${className}`}
     >
       {/* ─── Section Header (Matching Figma Image 2) ─── */}
       <motion.div
@@ -58,7 +58,7 @@ export default function APlaceForThemSection({
         whileInView={{ opacity: 1, y: 0 }}
         viewport={{ once: true, margin: '-50px' }}
         transition={{ duration: 0.75, ease: [0.16, 1, 0.3, 1] }}
-        className="text-center max-w-2xl mx-auto mb-10 sm:mb-14 px-4"
+        className="text-center max-w-2xl mx-auto mb-0 sm:mb-2 px-4"
       >
         <h2
           style={{
@@ -76,7 +76,7 @@ export default function APlaceForThemSection({
       </motion.div>
 
       {/* ─── Undulating Wave Container with 5 Photos ─── */}
-      <div className="relative w-full py-10 sm:py-14 lg:py-18 px-4 sm:px-10 lg:px-16">
+      <div className="relative w-full pt-24 sm:pt-28 lg:pt-32 pb-24 sm:pb-28 lg:pb-32 px-4 sm:px-10 lg:px-16">
         {/* ─── Undulating Wave Container Background Layer (values-wave-bg.png) ─── */}
         <div 
           className="absolute inset-0 w-full h-full pointer-events-none select-none z-0"
@@ -108,7 +108,7 @@ export default function APlaceForThemSection({
                 color: '#272624',
                 lineHeight: 'normal',
               }}
-              className="text-3xl sm:text-4xl lg:text-[48px] font-semibold tracking-tight max-w-xl"
+              className="text-3xl sm:text-4xl lg:text-[42px] font-semibold tracking-tight max-w-2xl"
             >
               No one should have to wonder if there is a place for them.
             </h2>
@@ -144,7 +144,7 @@ export default function APlaceForThemSection({
         </div>
 
         {/* ─── Bottom Row: 5 Organic Staggered Narrative Photo Cards (Up/Down Alternating) ─── */}
-        <div className="mt-12 sm:mt-16 lg:mt-20 grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-3.5 sm:gap-6 lg:gap-5 xl:gap-6 items-start">
+        <div className="mt-10 sm:mt-12 lg:mt-14 grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-3.5 sm:gap-5 lg:gap-5 xl:gap-6 items-start">
           {tableCards.map((card, idx) => (
             <motion.div
               key={card.id}

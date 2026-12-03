@@ -121,21 +121,21 @@ export function VisitorInterestFormSection({
             transition={{ duration: 0.7, ease: [0.16, 1, 0.3, 1] }}
             className="text-center mb-10 sm:mb-14"
           >
-            <p className="font-sans text-[11px] sm:text-xs text-purple-300/80 font-semibold tracking-[0.2em] uppercase mb-2 sm:mb-3">
+            <p className="font-sans text-[15px] sm:text-[18px] leading-[24px] tracking-normal text-[#F5F1E8]/80 font-normal mb-2 sm:mb-3">
               VISITOR INTEREST FORM
             </p>
 
             <h2
               style={{
                 fontFamily: "'Playfair Display', Georgia, serif",
-                lineHeight: "1.2",
+                lineHeight: "100%",
               }}
-              className="text-3xl sm:text-4xl lg:text-[44px] font-semibold text-white tracking-tight mb-3 sm:mb-4"
+              className="text-3xl sm:text-4xl lg:text-[48px] font-semibold text-[#F5F1E8] tracking-normal mb-3 sm:mb-4"
             >
               Get Involved with LAB
             </h2>
 
-            <p className="font-sans text-xs sm:text-[13px] lg:text-[14px] text-stone-300 max-w-lg mx-auto leading-relaxed">
+            <p className="font-sans text-[15px] sm:text-[18px] leading-[24px] tracking-normal text-[#F5F1E8]/80 font-normal max-w-[533px] mx-auto">
               Thank you for wanting to be part of our story. Tell us how you
               would like to participate and a LAB team member can follow up.
             </p>
@@ -188,7 +188,7 @@ export function VisitorInterestFormSection({
             >
               {/* ─── Left Column: Interests Checkboxes ─── */}
               <div className="lg:col-span-5 flex flex-col">
-                <h3 className="font-sans text-xs sm:text-[13px] font-bold text-white mb-4">
+                <h3 className="font-sans text-[16px] sm:text-[18px] leading-[24px] font-bold text-[#F6F6F6]/80 mb-4">
                   I am interested in (check all that apply):
                 </h3>
 
@@ -202,17 +202,17 @@ export function VisitorInterestFormSection({
                         className="flex items-start gap-3 cursor-pointer group select-none"
                       >
                         <div
-                          className={`w-4 h-4 mt-0.5 rounded-[3px] border transition-colors flex items-center justify-center shrink-0 ${
+                          className={`w-4 h-4 mt-1 rounded-[3px] border transition-colors flex items-center justify-center shrink-0 ${
                             isChecked
-                              ? "bg-[#970BCC] border-[#970BCC] text-white"
-                              : "bg-[#241334]/80 border-purple-400/30 group-hover:border-[#970BCC]"
+                              ? "bg-[#A009E4] border-[#A009E4] text-white"
+                              : "bg-[#241334]/80 border-purple-400/30 group-hover:border-[#A009E4]"
                           }`}
                         >
                           {isChecked && (
                             <Check className="w-3 h-3 text-white" strokeWidth={3} />
                           )}
                         </div>
-                        <span className="font-sans text-xs sm:text-[13px] text-stone-200 group-hover:text-white leading-snug transition-colors">
+                        <span className="font-sans text-[14px] sm:text-[16px] leading-[24px] font-normal text-[#F5F1E8] group-hover:text-white transition-colors">
                           {option}
                         </span>
                       </label>
@@ -226,7 +226,7 @@ export function VisitorInterestFormSection({
                 {/* Row 1: Full Name & Email */}
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                   <div>
-                    <label className="font-sans text-[11px] sm:text-xs text-stone-300 mb-1.5 block font-medium">
+                    <label className="font-sans text-[14px] sm:text-[16px] leading-[24px] text-[#F5F1E8] mb-1.5 block font-normal">
                       Full name
                     </label>
                     <input
@@ -234,19 +234,19 @@ export function VisitorInterestFormSection({
                       value={fullName}
                       onChange={(e) => setFullName(e.target.value)}
                       required
-                      className="w-full bg-[#241334]/80 border border-purple-400/20 text-white placeholder-stone-400 rounded-[8px] px-3.5 py-2 sm:py-2.5 text-xs sm:text-[13px] focus:border-[#970BCC] focus:outline-none transition-colors"
+                      className="w-full bg-[#241334]/80 border border-purple-400/20 text-white placeholder-stone-400 rounded-[8px] px-3.5 py-2 sm:py-2.5 text-[14px] sm:text-[16px] focus:border-[#A009E4] focus:outline-none transition-colors"
                     />
                   </div>
 
                   <div>
-                    <label className="font-sans text-[11px] sm:text-xs text-stone-300 mb-1.5 block font-medium">
+                    <label className="font-sans text-[14px] sm:text-[16px] leading-[24px] text-[#F5F1E8] mb-1.5 block font-normal">
                       Email address
                     </label>
                     <input
                       type="email"
                       value={email}
                       onChange={(e) => setEmail(e.target.value)}
-                      className="w-full bg-[#241334]/80 border border-purple-400/20 text-white placeholder-stone-400 rounded-[8px] px-3.5 py-2 sm:py-2.5 text-xs sm:text-[13px] focus:border-[#970BCC] focus:outline-none transition-colors"
+                      className="w-full bg-[#241334]/80 border border-purple-400/20 text-white placeholder-stone-400 rounded-[8px] px-3.5 py-2 sm:py-2.5 text-[14px] sm:text-[16px] focus:border-[#A009E4] focus:outline-none transition-colors"
                     />
                   </div>
                 </div>
@@ -254,40 +254,40 @@ export function VisitorInterestFormSection({
                 {/* Row 2: Phone & Organization */}
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                   <div>
-                    <label className="font-sans text-[11px] sm:text-xs text-stone-300 mb-1.5 block font-medium">
+                    <label className="font-sans text-[14px] sm:text-[16px] leading-[24px] text-[#F5F1E8] mb-1.5 block font-normal">
                       Phone (optional)
                     </label>
                     <input
                       type="tel"
                       value={phone}
                       onChange={(e) => setPhone(e.target.value)}
-                      className="w-full bg-[#241334]/80 border border-purple-400/20 text-white placeholder-stone-400 rounded-[8px] px-3.5 py-2 sm:py-2.5 text-xs sm:text-[13px] focus:border-[#970BCC] focus:outline-none transition-colors"
+                      className="w-full bg-[#241334]/80 border border-purple-400/20 text-white placeholder-stone-400 rounded-[8px] px-3.5 py-2 sm:py-2.5 text-[14px] sm:text-[16px] focus:border-[#A009E4] focus:outline-none transition-colors"
                     />
                   </div>
 
                   <div>
-                    <label className="font-sans text-[11px] sm:text-xs text-stone-300 mb-1.5 block font-medium">
+                    <label className="font-sans text-[14px] sm:text-[16px] leading-[24px] text-[#F5F1E8] mb-1.5 block font-normal">
                       Organization (if applicable)
                     </label>
                     <input
                       type="text"
                       value={organization}
                       onChange={(e) => setOrganization(e.target.value)}
-                      className="w-full bg-[#241334]/80 border border-purple-400/20 text-white placeholder-stone-400 rounded-[8px] px-3.5 py-2 sm:py-2.5 text-xs sm:text-[13px] focus:border-[#970BCC] focus:outline-none transition-colors"
+                      className="w-full bg-[#241334]/80 border border-purple-400/20 text-white placeholder-stone-400 rounded-[8px] px-3.5 py-2 sm:py-2.5 text-[14px] sm:text-[16px] focus:border-[#A009E4] focus:outline-none transition-colors"
                     />
                   </div>
                 </div>
 
                 {/* Row 3: Tell us about your interests */}
                 <div>
-                  <label className="font-sans text-[11px] sm:text-xs text-stone-300 mb-1.5 block font-medium">
+                  <label className="font-sans text-[14px] sm:text-[16px] leading-[24px] text-[#F5F1E8] mb-1.5 block font-normal">
                     Tell us about your interests, skills, or questions
                   </label>
                   <textarea
                     rows={4}
                     value={message}
                     onChange={(e) => setMessage(e.target.value)}
-                    className="w-full bg-[#241334]/80 border border-purple-400/20 text-white placeholder-stone-400 rounded-[8px] px-3.5 py-2.5 text-xs sm:text-[13px] focus:border-[#970BCC] focus:outline-none transition-colors resize-y"
+                    className="w-full bg-[#241334]/80 border border-purple-400/20 text-white placeholder-stone-400 rounded-[8px] px-3.5 py-2.5 text-[14px] sm:text-[16px] focus:border-[#A009E4] focus:outline-none transition-colors resize-y"
                   />
                 </div>
 
@@ -297,24 +297,24 @@ export function VisitorInterestFormSection({
                   className="flex items-start gap-2.5 cursor-pointer select-none pt-1"
                 >
                   <div
-                    className={`w-4 h-4 mt-0.5 rounded-[3px] border transition-colors flex items-center justify-center shrink-0 ${
+                    className={`w-4 h-4 mt-1 rounded-[3px] border transition-colors flex items-center justify-center shrink-0 ${
                       agreed
-                        ? "bg-[#970BCC] border-[#970BCC] text-white"
-                        : "bg-[#241334]/80 border-purple-400/30 hover:border-[#970BCC]"
+                        ? "bg-[#A009E4] border-[#A009E4] text-white"
+                        : "bg-[#241334]/80 border-purple-400/30 hover:border-[#A009E4]"
                     }`}
                   >
                     {agreed && (
                       <Check className="w-3 h-3 text-white" strokeWidth={3} />
                     )}
                   </div>
-                  <span className="font-sans text-xs text-stone-300 leading-snug">
+                  <span className="font-sans text-[14px] sm:text-[16px] leading-[24px] font-normal text-[#F5F1E8]">
                     I agree that LAB may contact me regarding this inquiry.
                   </span>
                 </label>
 
                 {/* Preferred Contact Method */}
                 <div className="pt-2">
-                  <p className="font-sans text-[11px] sm:text-xs text-stone-300 mb-2 font-medium">
+                  <p className="font-sans text-[14px] sm:text-[16px] leading-[24px] text-[#F5F1E8] mb-2 font-normal">
                     Preferred contact method
                   </p>
                   <div className="flex items-center gap-6">
@@ -329,8 +329,8 @@ export function VisitorInterestFormSection({
                           <div
                             className={`w-4 h-4 rounded-[3px] border transition-colors flex items-center justify-center shrink-0 ${
                               isChecked
-                                ? "bg-[#970BCC] border-[#970BCC] text-white"
-                                : "bg-[#241334]/80 border-purple-400/30 hover:border-[#970BCC]"
+                                ? "bg-[#A009E4] border-[#A009E4] text-white"
+                                : "bg-[#241334]/80 border-purple-400/30 hover:border-[#A009E4]"
                             }`}
                           >
                             {isChecked && (
@@ -340,7 +340,7 @@ export function VisitorInterestFormSection({
                               />
                             )}
                           </div>
-                          <span className="font-sans text-xs sm:text-[13px] text-stone-200">
+                          <span className="font-sans text-[15px] sm:text-[18px] leading-[24px] font-normal text-[#F5F1E8]">
                             {method}
                           </span>
                         </label>

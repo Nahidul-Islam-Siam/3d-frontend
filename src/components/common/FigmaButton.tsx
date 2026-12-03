@@ -37,17 +37,19 @@ export default function FigmaButton({
   rel,
   ariaLabel,
 }: FigmaButtonProps) {
-  // Size styles
+  // Unified Figma button size across all reusable buttons (52px height, 24px/12px padding, 18px text)
+  const unifiedSize = "px-5 sm:px-6 py-2.5 sm:py-3 text-[15px] sm:text-[18px] leading-[24px] h-[44px] sm:h-[52px]";
   const sizeStyles = {
-    sm: "pl-4 pr-1.5 py-1 text-xs sm:text-[13px] h-8 sm:h-9",
-    md: "pl-5 pr-2 py-1.5 text-xs sm:text-[14px] h-9 sm:h-10",
-    lg: "pl-6 pr-2.5 py-2 text-sm sm:text-[15px] h-11 sm:h-12",
+    sm: unifiedSize,
+    md: unifiedSize,
+    lg: unifiedSize,
   }[size];
 
+  const unifiedBadgeSize = "h-[24px] sm:h-[28px] w-auto";
   const badgeSizeStyles = {
-    sm: "h-5 w-auto",
-    md: "h-6 sm:h-[26px] w-auto",
-    lg: "h-7 w-auto",
+    sm: unifiedBadgeSize,
+    md: unifiedBadgeSize,
+    lg: unifiedBadgeSize,
   }[size];
 
   // Variant styles
@@ -56,14 +58,14 @@ export default function FigmaButton({
   let activeArrowIcon = arrowIcon;
 
   if (variant === 'primary') {
-    containerStyles = "bg-[#970BCC] hover:bg-[#7E09AB] shadow-[0_4px_16px_rgba(151,11,204,0.28)]";
-    textColor = "text-white";
+    containerStyles = "bg-[#A009E4] hover:bg-[#8A07C5] shadow-[0_4px_16px_rgba(160,9,228,0.28)]";
+    textColor = "text-[#F6F6F6]";
     if (!activeArrowIcon) {
       activeArrowIcon = frame7Arrow;
     }  
   } else if (variant === 'outline') {
-    containerStyles = "border border-[#970BCC] bg-transparent hover:bg-[#970BCC]/5";
-    textColor = "text-[#970BCC]";
+    containerStyles = "border border-[#A009E4] bg-transparent hover:bg-[#A009E4]/5";
+    textColor = "text-[#A009E4]";
     if (!activeArrowIcon) {
       activeArrowIcon = frame55Arrow;
     }
@@ -88,7 +90,7 @@ export default function FigmaButton({
     }
   }
 
-  const baseClasses = `group inline-flex items-center gap-2.5 sm:gap-3 rounded-full font-playfair font-semibold tracking-wide transition-all duration-200 hover:scale-[1.02] active:scale-[0.98] select-none ${sizeStyles} ${containerStyles} ${className}`;
+  const baseClasses = `group inline-flex items-center gap-3.5 sm:gap-5 rounded-[32px] font-playfair font-bold tracking-normal transition-all duration-200 hover:scale-[1.02] active:scale-[0.98] select-none ${sizeStyles} ${containerStyles} ${className}`;
 
   const renderBadge = () => {
     if (!showArrow && !rightIcon) return null;

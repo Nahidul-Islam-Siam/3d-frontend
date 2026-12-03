@@ -24,7 +24,7 @@ export default function AnotherSeatWaitingSection({
   return (
     <section
       id={id}
-      className={`relative w-full bg-[#FAF4E6] pt-14 sm:pt-20 lg:pt-36 pb-14 sm:pb-20 lg:pb-36 px-4 sm:px-10 lg:px-16 overflow-hidden select-none ${className}`}
+      className={`relative w-full bg-[#FAF4E6] pt-8 sm:pt-12 lg:pt-16 pb-10 sm:pb-12 lg:pb-16 px-4 sm:px-10 lg:px-16 overflow-hidden select-none ${className}`}
     >
       {/* ─── Wave / Artistic Background (another-seat-waiting-bg.png) ─── */}
       <div

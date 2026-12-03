@@ -13,32 +13,32 @@ export function RoomForYourStorySection({
   return (
     <section
       id={id}
-      className={`relative w-full bg-[#FFF3D9] pt-14 sm:pt-18 lg:pt-24 pb-12 sm:pb-16 lg:pb-0 px-6 sm:px-10 lg:px-16 xl:px-20 select-none overflow-hidden ${className}`}
+      className={`relative w-full bg-[#A009E40D] border-y border-[#A009E40D] pt-14 pb-12 lg:pb-0 px-6 sm:px-10 lg:px-16 xl:px-20 select-none overflow-hidden ${className}`}
     >
-      <div className="w-full max-w-[1240px] xl:max-w-[1300px] mx-auto">
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-end">
+      <div className="w-full max-w-[1420px] mx-auto">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-16 items-end">
           {/* ─── Left Column: Story Copy ─── */}
           <motion.div
             initial={{ opacity: 0, y: 22 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, margin: "-40px" }}
             transition={{ duration: 0.7, ease: [0.16, 1, 0.3, 1] }}
-            className="lg:col-span-6 xl:col-span-6 flex flex-col justify-center lg:pb-20 xl:pb-24"
+            className="lg:col-span-6 xl:col-span-6 flex flex-col justify-center lg:pb-14"
           >
             <h2
               style={{
                 fontFamily: "'Playfair Display', Georgia, serif",
-                color: "#121010",
-                lineHeight: "1.18",
+                color: "#272624",
+                lineHeight: "100%",
               }}
-              className="text-3xl sm:text-4xl lg:text-[46px] font-semibold tracking-tight mb-5 sm:mb-6"
+              className="text-3xl sm:text-4xl lg:text-[48px] font-semibold tracking-normal mb-5 sm:mb-6 max-w-[536px]"
             >
               Now There&apos;s Room for
               <br />
               Your Story
             </h2>
 
-            <div className="space-y-4 max-w-xl font-sans text-xs sm:text-[13px] lg:text-[13.5px] text-[#444444] leading-relaxed mb-6">
+            <div className="space-y-4 max-w-[707px] font-sans text-[15px] sm:text-[18px] text-[#121010]/80 leading-[24px] mb-6">
               <p>
                 You don&apos;t have to be famous, wealthy, or have all the
                 answers to make a difference.
@@ -56,16 +56,16 @@ export function RoomForYourStorySection({
             </div>
 
             {/* Taglines */}
-            <div className="space-y-1">
+            <div className="space-y-2">
               <p
                 style={{ fontFamily: "'Playfair Display', Georgia, serif" }}
-                className="italic text-sm sm:text-base text-[#970BCC] font-medium"
+                className="italic text-[18px] sm:text-[22px] leading-[24px] text-[#A009E4]/80 font-medium"
               >
                 There&apos;s a Place for You Here.
               </p>
               <p
                 style={{ fontFamily: "'Playfair Display', Georgia, serif" }}
-                className="italic text-sm sm:text-base text-[#121010] font-medium"
+                className="italic text-[16px] sm:text-[18px] leading-[24px] text-[#121010]/80 font-semibold"
               >
                 Think Higher. Feel Deeper. Act with Purpose.
               </p>

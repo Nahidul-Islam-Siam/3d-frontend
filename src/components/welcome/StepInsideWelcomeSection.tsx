@@ -16,14 +16,14 @@ export default function StepInsideWelcomeSection({
       className={`relative w-full flex items-center bg-[#FAF4E6] pt-16 sm:pt-20 lg:pt-24 pb-14 sm:pb-18 lg:pb-24 overflow-hidden select-none ${className}`}
     >
       {/* ─── Foreground Content ─── */}
-      <div className="relative z-10 w-full max-w-[1280px] xl:max-w-[1360px] mx-auto px-6 sm:px-10 lg:px-16 xl:px-20 text-center">
-        <div className="max-w-2xl lg:max-w-[760px] mx-auto text-center">
+      <div className="relative z-10 w-full max-w-[1420px] mx-auto px-6 sm:px-10 lg:px-12 text-center">
+        <div className="w-full mx-auto text-center">
           {/* Eyebrow Label */}
           <motion.p
             initial={{ opacity: 0, y: 14 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6, ease: [0.16, 1, 0.3, 1] }}
-            className="font-sans text-xs sm:text-[13px] uppercase tracking-[0.18em] text-[#6E6259] font-medium mb-3 sm:mb-4 text-center"
+            className="font-sans text-[14px] sm:text-[16px] leading-[24px] tracking-normal text-[#272624] font-normal mb-3 sm:mb-4 text-center"
           >
             WELCOME TO LIVE ACHIEVE BELIEVE
           </motion.p>
@@ -35,10 +35,10 @@ export default function StepInsideWelcomeSection({
             transition={{ duration: 0.7, delay: 0.08, ease: [0.16, 1, 0.3, 1] }}
             style={{
               fontFamily: "'Playfair Display', Georgia, serif",
-              lineHeight: "1.15",
-              color: "#272624",
+              lineHeight: "100%",
+              color: "#000000",
             }}
-            className="text-3xl sm:text-4xl md:text-5xl lg:text-[54px] xl:text-[58px] font-semibold tracking-tight mb-5 sm:mb-7 text-center"
+            className="text-3xl sm:text-5xl lg:text-[64px] font-semibold tracking-normal mb-5 sm:mb-7 text-center"
           >
             Step Inside. You Matter Here.
           </motion.h1>
@@ -48,7 +48,7 @@ export default function StepInsideWelcomeSection({
             initial={{ opacity: 0, y: 18 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.7, delay: 0.16, ease: [0.16, 1, 0.3, 1] }}
-            className="space-y-3.5 font-sans text-xs sm:text-[13.5px] lg:text-[14px] text-[#555555] leading-[1.8] text-center max-w-xl mx-auto"
+            className="space-y-4 font-sans text-[14px] sm:text-[16px] text-[#000000] font-normal leading-[24px] tracking-normal text-center max-w-[820px] mx-auto"
           >
             <p>
               Before we tell you what we do, there&apos;s something we want you to know.
@@ -59,7 +59,8 @@ export default function StepInsideWelcomeSection({
             </p>
 
             <p>
-              At Live Achieve Believe, Inc. (LAB), we believe compassion should be more than something we talk about. It should be something people experience.
+              At Live Achieve Believe, Inc. (LAB), we believe compassion should be more than something we talk about.
+              <br className="hidden sm:inline" /> It should be something people experience.
             </p>
 
             <p>
@@ -71,12 +72,13 @@ export default function StepInsideWelcomeSection({
             </p>
           </motion.div>
 
-          {/* Orange Callout Tagline */}
+          {/* Primary Purple Callout Tagline */}
           <motion.p
             initial={{ opacity: 0, y: 16 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6, delay: 0.24, ease: [0.16, 1, 0.3, 1] }}
-            className="font-sans text-xs sm:text-[13.5px] lg:text-[14px] text-[#970BCC] font-medium mt-5 sm:mt-6 mb-7 sm:mb-8 text-center"
+            style={{ fontFamily: "'Playfair Display', Georgia, serif" }}
+            className="font-serif text-[16px] leading-[24px] tracking-normal text-[#A009E4] font-bold mt-5 sm:mt-6 mb-7 sm:mb-8 text-center"
           >
             People Matter. It&apos;s That Simple.
           </motion.p>
