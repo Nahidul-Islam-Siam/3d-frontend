@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from 'react';
 import { motion, useInView, animate } from 'framer-motion';
-import leftLeaf from '@/assets/icons/Group.png';
-import rightLeaf from '@/assets/icons/Group-2.png';
+import leftLeaf from '@/assets/icons/Frame.png';
+import rightLeaf from '@/assets/icons/Frame copy.png';
 
 interface StatItem {
   target: number;
@@ -140,10 +140,10 @@ export default function PeopleLeadingWaySection({
                 delay: 0.1 + idx * 0.08,
                 ease: [0.16, 1, 0.3, 1],
               }}
-              className="flex flex-col items-center justify-center py-7 sm:py-9 px-4 sm:px-6 border border-[#D2C9B5] bg-transparent hover:border-[#970BCC]/60 hover:bg-[#970BCC]/[0.02] hover:shadow-[0_8px_24px_rgba(151,11,204,0.08)] hover:-translate-y-0.5 transition-all duration-300 group"
+              className="flex flex-col items-center justify-center py-7 sm:py-9 px-4 sm:px-6 border border-[#D2C9B5] bg-transparent hover:border-[#A009E4]/60 hover:bg-[#A009E4]/[0.02] hover:shadow-[0_8px_24px_rgba(151,11,204,0.08)] hover:-translate-y-0.5 transition-all duration-300 group"
             >
               {/* Stat Value with Smooth Hardware-Accelerated Counting Animation */}
-              <span className="text-[#970BCC] text-2xl sm:text-3xl lg:text-[34px] font-sans font-bold leading-none tracking-tight group-hover:scale-105 transition-transform duration-300">
+              <span className="text-[#A009E4] text-2xl sm:text-3xl lg:text-[34px] font-sans font-bold leading-none tracking-tight group-hover:scale-105 transition-transform duration-300">
                 <AnimatedCounter
                   target={stat.target}
                   prefix={stat.prefix}

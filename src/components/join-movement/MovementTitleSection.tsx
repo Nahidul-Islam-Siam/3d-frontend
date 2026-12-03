@@ -1,5 +1,5 @@
-import leftLeaf from '@/assets/icons/Group.png';
-import rightLeaf from '@/assets/icons/Group-2.png';
+import leftLeaf from '@/assets/icons/Frame.png';
+import rightLeaf from '@/assets/icons/Frame copy.png';
 
 export interface MovementTitleSectionProps {
   id?: string;
@@ -51,13 +51,13 @@ export default function MovementTitleSection({
           </span>
           <span 
             style={{
-              color: '#970BCC',
+              color: '#A009E4',
               fontFamily: "'Playfair Display', Georgia, serif",
               fontSize: 'inherit',
               lineHeight: 'inherit',
               fontWeight: 900,
             }}
-            className="block text-[#970BCC]"
+            className="block text-[#A009E4]"
           >
             MOVEMENT
           </span>

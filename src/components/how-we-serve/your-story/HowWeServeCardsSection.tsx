@@ -73,9 +73,9 @@ export default function HowWeServeCardsSection({
   return (
     <section
       id={id}
-      className={`relative w-full bg-[#FAF4E6] text-[#2C261E] py-16 sm:py-20 lg:py-28 px-6 sm:px-12 lg:px-20 xl:px-28 select-none overflow-hidden ${className}`}
+      className={`relative w-full bg-[#FAF4E6] text-[#2C261E] py-16 sm:py-20 lg:py-28 px-6 sm:px-12 lg:px-16 xl:px-20 select-none overflow-hidden ${className}`}
     >
-      <div className="relative z-10 w-full max-w-[1280px] mx-auto">
+      <div className="relative z-10 w-full max-w-[1420px] mx-auto">
         
         {/* Centered Heading */}
         <motion.div
@@ -86,8 +86,11 @@ export default function HowWeServeCardsSection({
           className="text-center mb-12 sm:mb-16"
         >
           <h2
-            style={{ fontFamily: "'Playfair Display', Georgia, serif" }}
-            className="text-3xl sm:text-4xl lg:text-[44px] font-normal tracking-tight text-[#1C140D]"
+            style={{
+              fontFamily: "'Playfair Display', Georgia, serif",
+              lineHeight: '1.22',
+            }}
+            className="text-3xl sm:text-4xl lg:text-[48px] font-semibold tracking-normal text-[#121010]"
           >
             How We Serve
           </h2>
@@ -105,7 +108,7 @@ export default function HowWeServeCardsSection({
             >
               <Link
                 to={card.link}
-                className="group block rounded-[22px] sm:rounded-[26px] bg-[#FFF3D9] border border-[#970BCC]/40 p-4 sm:p-5 shadow-[0_4px_20px_rgba(151,11,204,0.06)] hover:border-[#970BCC] hover:shadow-[0_10px_32px_rgba(151,11,204,0.12)] transition-all duration-300"
+                className="group block rounded-[22px] sm:rounded-[26px] bg-[#A009E40D] border border-[#A009E4]/25 p-4 sm:p-5 shadow-[0_4px_20px_rgba(160,9,228,0.05)] hover:border-[#A009E4] hover:shadow-[0_10px_32px_rgba(160,9,228,0.12)] transition-all duration-300"
               >
                 {/* Photo Header */}
                 <div className="w-full aspect-[648/300] rounded-[16px] sm:rounded-[18px] overflow-hidden bg-black/5 relative mb-4">
@@ -121,11 +124,11 @@ export default function HowWeServeCardsSection({
                 <div>
                   <h3
                     style={{ fontFamily: "'Playfair Display', Georgia, serif" }}
-                    className="text-lg sm:text-xl font-bold tracking-tight text-[#1C140D] group-hover:text-[#970BCC] transition-colors mb-1.5"
+                    className="text-lg sm:text-xl font-bold tracking-tight text-[#1C140D] group-hover:text-[#A009E4] transition-colors mb-1.5"
                   >
                     {card.title}
                   </h3>
-                  <p className="text-[#746343] text-xs sm:text-[13px] leading-relaxed font-sans font-light">
+                  <p className="text-[#746343] text-[15px] sm:text-[16px] leading-[24px] font-sans font-normal">
                     {card.description}
                   </p>
                 </div>

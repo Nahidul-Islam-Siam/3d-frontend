@@ -138,7 +138,7 @@ export default function MovementSecondVideo({
             </>
           ) : (
             <>
-              <Volume2 className="w-4 h-4 text-[#970BCC] animate-pulse" />
+              <Volume2 className="w-4 h-4 text-[#A009E4] animate-pulse" />
               <span className="text-white">Sound Active</span>
             </>
           )}
@@ -191,9 +191,9 @@ export default function MovementSecondVideo({
   return (
     <section 
       id={id}
-      className={`relative w-full bg-[#FAF4E6] pt-2 sm:pt-4 pb-12 sm:pb-16 lg:pb-24 px-4 sm:px-8 lg:px-12 xl:px-16 flex items-center justify-center overflow-hidden select-none ${className}`}
+      className={`relative w-full bg-[#FAF4E6] pt-2 sm:pt-4 pb-12 sm:pb-16 lg:pb-24 px-4 sm:px-6 lg:px-10 flex items-center justify-center overflow-hidden select-none ${className}`}
     >
-      <div className="w-full max-w-[1720px] mx-auto">
+      <div className="w-full max-w-[94vw] xl:max-w-[1720px] mx-auto">
         {cardContent}
       </div>
     </section>

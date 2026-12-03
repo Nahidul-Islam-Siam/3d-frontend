@@ -1,7 +1,7 @@
 import { motion } from 'framer-motion';
 import { useNavigate } from 'react-router-dom';
 import FigmaButton from '@/components/common/FigmaButton';
-import finaleJarImg from '@/assets/donate/finale-charity-jar.png';
+import finaleJarImg from '@/assets/donate/image 109.png';
 
 interface DonateFinaleSectionProps {
   onDonateClick: () => void;
@@ -13,89 +13,68 @@ export default function DonateFinaleSection({
   const navigate = useNavigate();
 
   return (
-    <section className="relative w-full min-h-[90vh] lg:min-h-screen bg-[#08070B] text-white flex flex-col items-center justify-center overflow-hidden select-none px-6 sm:px-10 lg:px-16 py-16 lg:py-24">
-      
-      {/* Ambient Radial Spotlight */}
-      <div
-        className="absolute inset-0 pointer-events-none"
-        style={{
-          background:
-            'radial-gradient(ellipse 60% 50% at 50% 60%, rgba(151,11,204, 0.18) 0%, rgba(217, 119, 6, 0.05) 45%, transparent 75%)',
-        }}
-        aria-hidden="true"
-      />
+    <section className="relative w-full bg-[#FAF4E6] py-12 sm:py-16 lg:py-20 select-none overflow-hidden">
+      <div className="relative w-full bg-[#A009E40D] border-y border-[#A009E4]/15 py-20 sm:py-28 lg:py-32 px-6 sm:px-10 lg:px-16 flex flex-col items-center justify-center overflow-hidden">
+        {/* Subtle Background Jar Watermark (Right-Aligned matching Figma) */}
+        <img
+          src={finaleJarImg}
+          alt=""
+          aria-hidden="true"
+          className="hidden md:block absolute right-[6%] lg:right-[12%] top-1/2 -translate-y-1/2 w-[420px] lg:w-[540px] h-auto object-contain opacity-25 pointer-events-none select-none"
+        />
 
-      <div className="relative z-10 w-full max-w-4xl mx-auto flex flex-col items-center text-center space-y-6 sm:space-y-8">
-        
-        {/* Main Headline */}
-        <motion.h2
-          initial={{ opacity: 0, y: 20 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true }}
-          transition={{ duration: 0.8, ease: 'easeOut' }}
-          style={{ fontFamily: "'Playfair Display', Georgia, serif" }}
-          className="text-4xl sm:text-5xl lg:text-6xl xl:text-7xl font-bold tracking-tight text-white leading-tight uppercase"
-        >
-          YOUR GIFT BECOMES <br />
-          PART OF A STORY
-        </motion.h2>
-
-        {/* Narrative Subtext */}
-        <motion.p
-          initial={{ opacity: 0, y: 16 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true }}
-          transition={{ duration: 0.8, delay: 0.1, ease: 'easeOut' }}
-          className="text-stone-300 text-sm sm:text-base lg:text-lg font-sans leading-relaxed max-w-2xl mx-auto"
-        >
-          Behind every gift is a person, a moment, and a possibility. Every act of generosity helps make hope possible. When we choose to show up for each other, survival turns into creation.
-        </motion.p>
-
-        {/* Center Charity Jar & Coin Drop Image */}
-        <motion.div
-          initial={{ opacity: 0, scale: 0.95 }}
-          whileInView={{ opacity: 1, scale: 1 }}
-          viewport={{ once: true }}
-          transition={{ duration: 0.9, delay: 0.15, ease: 'easeOut' }}
-          className="relative w-full max-w-[460px] aspect-[4/3] rounded-3xl overflow-hidden shadow-2xl border border-white/10 bg-black/50 my-4"
-        >
-          <img
-            src={finaleJarImg}
-            alt="Hand depositing coin into charity jar"
-            className="w-full h-full object-cover"
-            loading="lazy"
-          />
-          <div className="absolute inset-0 bg-gradient-to-t from-[#08070B] via-transparent to-transparent opacity-50 pointer-events-none" />
-        </motion.div>
-
-        {/* Action Trigger Buttons */}
-        <motion.div
-          initial={{ opacity: 0, y: 16 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true }}
-          transition={{ duration: 0.8, delay: 0.25, ease: 'easeOut' }}
-          className="flex flex-wrap items-center justify-center gap-4 pt-2"
-        >
-          <FigmaButton
-            onClick={onDonateClick}
-            variant="primary"
-            size="lg"
-            className="shadow-[0_8px_30px_rgba(151,11,204,0.4)]"
+        <div className="relative z-10 w-full max-w-3xl mx-auto flex flex-col items-center text-center space-y-6">
+          {/* Main Headline */}
+          <motion.h2
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            transition={{ duration: 0.8, ease: 'easeOut' }}
+            style={{
+              fontFamily: "'Playfair Display', Georgia, serif",
+              lineHeight: '1.2',
+            }}
+            className="text-3xl sm:text-4xl lg:text-[48px] font-semibold tracking-normal text-[#121010]"
           >
-            DONATE NOW
-          </FigmaButton>
+            Your Gift Becomes Part
+            <br />
+            Of A Story
+          </motion.h2>
 
-          <FigmaButton
-            onClick={() => navigate('/movement')}
-            variant="outline"
-            size="lg"
+          {/* Narrative Subtext */}
+          <motion.p
+            initial={{ opacity: 0, y: 16 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            transition={{ duration: 0.8, delay: 0.1, ease: 'easeOut' }}
+            style={{ fontFamily: 'Helvetica, Arial, sans-serif' }}
+            className="text-[#272624]/80 text-[15px] sm:text-[18px] leading-[26px] font-normal max-w-2xl mx-auto"
           >
-            JOIN THE MOVEMENT
-          </FigmaButton>
-        </motion.div>
+            Behind every gift is a person, a moment, and a possibility. Every act of generosity helps make hope possible. When we choose to show up for each other, survival turns into creation.
+          </motion.p>
 
+          {/* Action Trigger Buttons */}
+          <motion.div
+            initial={{ opacity: 0, y: 16 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            transition={{ duration: 0.8, delay: 0.2, ease: 'easeOut' }}
+            className="flex flex-wrap items-center justify-center gap-4 pt-3"
+          >
+            <FigmaButton onClick={onDonateClick} variant="primary" size="md">
+              DONATE NOW
+            </FigmaButton>
+
+            <FigmaButton
+              onClick={() => navigate('/movement')}
+              variant="outline"
+              size="md"
+            >
+              JOIN THE MOVEMENT
+            </FigmaButton>
+          </motion.div>
+        </div>
       </div>
-
     </section>
   );
 }

@@ -271,7 +271,7 @@ export default function MomentsWhyWeServeSection({
             transition={{ duration: 0.8, delay: 0.15, ease: [0.16, 1, 0.3, 1] }}
             className="text-left sm:text-right shrink-0 self-start sm:self-auto"
           >
-            <p className="text-[#970BCC] font-sans font-medium text-sm sm:text-base lg:text-[16px] leading-snug">
+            <p className="text-[#A009E4] font-sans font-medium text-sm sm:text-base lg:text-[16px] leading-snug">
               Every person has a<br className="hidden sm:inline" /> part in the story.
             </p>
           </motion.div>
@@ -289,7 +289,7 @@ export default function MomentsWhyWeServeSection({
               {/* ─── Top Card ─── */}
               <div
                 onClick={() => setSelectedItem(col.topCard.data)}
-                className={`group relative ${col.topCard.heightClass} w-full rounded-[18px] sm:rounded-[22px] lg:rounded-[24px] overflow-hidden border border-[#D2C9B5]/80 bg-stone-200 cursor-pointer shadow-[0_4px_16px_rgba(0,0,0,0.04)] hover:shadow-[0_16px_36px_rgba(151,11,204,0.22)] hover:border-[#970BCC] transition-all duration-300 hover:scale-[1.02]`}
+                className={`group relative ${col.topCard.heightClass} w-full rounded-[18px] sm:rounded-[22px] lg:rounded-[24px] overflow-hidden border border-[#D2C9B5]/80 bg-stone-200 cursor-pointer shadow-[0_4px_16px_rgba(0,0,0,0.04)] hover:shadow-[0_16px_36px_rgba(151,11,204,0.22)] hover:border-[#A009E4] transition-all duration-300 hover:scale-[1.02]`}
               >
                 <img
                   src={col.topCard.data.image}
@@ -302,7 +302,7 @@ export default function MomentsWhyWeServeSection({
 
                 {/* Hover Caption Details */}
                 <div className="absolute inset-0 p-4 sm:p-5 flex flex-col justify-end text-left text-white opacity-0 group-hover:opacity-100 transition-opacity duration-300 z-10">
-                  <span className="text-[10px] uppercase tracking-widest text-[#970BCC] font-sans font-semibold">
+                  <span className="text-[10px] uppercase tracking-widest text-[#A009E4] font-sans font-semibold">
                     {col.topCard.data.category}
                   </span>
                   <h4
@@ -325,7 +325,7 @@ export default function MomentsWhyWeServeSection({
               {/* ─── Bottom Card ─── */}
               <div
                 onClick={() => setSelectedItem(col.bottomCard.data)}
-                className={`group relative ${col.bottomCard.heightClass} w-full rounded-[18px] sm:rounded-[22px] lg:rounded-[24px] overflow-hidden border border-[#D2C9B5]/80 bg-stone-200 cursor-pointer shadow-[0_4px_16px_rgba(0,0,0,0.04)] hover:shadow-[0_16px_36px_rgba(151,11,204,0.22)] hover:border-[#970BCC] transition-all duration-300 hover:scale-[1.02]`}
+                className={`group relative ${col.bottomCard.heightClass} w-full rounded-[18px] sm:rounded-[22px] lg:rounded-[24px] overflow-hidden border border-[#D2C9B5]/80 bg-stone-200 cursor-pointer shadow-[0_4px_16px_rgba(0,0,0,0.04)] hover:shadow-[0_16px_36px_rgba(151,11,204,0.22)] hover:border-[#A009E4] transition-all duration-300 hover:scale-[1.02]`}
               >
                 <img
                   src={col.bottomCard.data.image}
@@ -338,7 +338,7 @@ export default function MomentsWhyWeServeSection({
 
                 {/* Hover Caption Details */}
                 <div className="absolute inset-0 p-4 sm:p-5 flex flex-col justify-end text-left text-white opacity-0 group-hover:opacity-100 transition-opacity duration-300 z-10">
-                  <span className="text-[10px] uppercase tracking-widest text-[#970BCC] font-sans font-semibold">
+                  <span className="text-[10px] uppercase tracking-widest text-[#A009E4] font-sans font-semibold">
                     {col.bottomCard.data.category}
                   </span>
                   <h4
@@ -385,7 +385,7 @@ export default function MomentsWhyWeServeSection({
                 type="button"
                 onClick={() => setSelectedItem(null)}
                 aria-label="Close modal"
-                className="absolute top-4 right-4 z-20 w-10 h-10 rounded-full bg-black/60 text-white flex items-center justify-center hover:bg-[#970BCC] transition-colors cursor-pointer"
+                className="absolute top-4 right-4 z-20 w-10 h-10 rounded-full bg-black/60 text-white flex items-center justify-center hover:bg-[#A009E4] transition-colors cursor-pointer"
               >
                 <X className="w-5 h-5" />
               </button>
@@ -419,7 +419,7 @@ export default function MomentsWhyWeServeSection({
 
                 <div className="mt-6 pt-5 border-t border-[#E5DAC3] flex flex-wrap items-center justify-between gap-4">
                   <div className="flex items-center gap-2 text-xs text-stone-500 font-sans">
-                    <Heart className="w-4 h-4 text-[#970BCC] fill-[#970BCC]" />
+                    <Heart className="w-4 h-4 text-[#A009E4] fill-[#A009E4]" />
                     <span>Live Achieve Believe Community Action</span>
                   </div>
                   <FigmaButton

@@ -13,15 +13,15 @@ export default function HowYouCanHelpSection({
   return (
     <section
       id={id}
-      className={`relative w-full bg-[#FAF4E6] text-[#2C261E] py-8 sm:py-12 lg:py-16 px-4 sm:px-8 lg:px-12 select-none overflow-hidden ${className}`}
+      className={`relative w-full bg-[#FAF4E6] text-[#2C261E] py-12 sm:py-16 lg:py-20 px-4 sm:px-8 lg:px-12 select-none overflow-hidden ${className}`}
     >
-      <div className="w-full max-w-[1240px] mx-auto">
+      <div className="w-full max-w-[1420px] mx-auto">
         <motion.div
           initial={{ opacity: 0, y: 24 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, margin: '-40px' }}
           transition={{ duration: 0.85, ease: [0.16, 1, 0.3, 1] }}
-          className="relative w-full rounded-[24px] sm:rounded-[32px] bg-[#FFF3D9] border border-[#970BCC]/40 overflow-hidden shadow-[0_8px_30px_rgba(151,11,204,0.06)] group"
+          className="relative w-full rounded-[24px] sm:rounded-[32px] bg-[#FAF4E6] border border-[#272624]/15 overflow-hidden shadow-[0_8px_30px_rgba(44,36,29,0.05)] group"
         >
           {/* Top Banner Photo */}
           <div className="w-full aspect-[1455/750] overflow-hidden bg-black/5 relative">
@@ -33,15 +33,18 @@ export default function HowYouCanHelpSection({
           </div>
 
           {/* Bottom Narrative Card Content */}
-          <div className="p-6 sm:p-10 lg:p-12">
+          <div className="p-6 sm:p-10 lg:p-14">
             <h2
-              style={{ fontFamily: "'Playfair Display', Georgia, serif" }}
-              className="text-2xl sm:text-3xl lg:text-[34px] font-normal tracking-tight text-[#1C140D] mb-4"
+              style={{
+                fontFamily: "'Playfair Display', Georgia, serif",
+                lineHeight: '1.22',
+              }}
+              className="text-3xl sm:text-4xl lg:text-[48px] font-semibold tracking-normal text-[#121010] mb-4"
             >
               How You Can Help
             </h2>
 
-            <div className="space-y-2 text-[#746343] font-sans font-light text-xs sm:text-[13.5px] leading-relaxed max-w-2xl">
+            <div className="space-y-3 text-[#746343] font-sans font-normal text-[15px] sm:text-[18px] leading-[26px] max-w-3xl">
               <p>
                 You don&apos;t need to do everything. You simply need to find the something that speaks to your heart.
               </p>

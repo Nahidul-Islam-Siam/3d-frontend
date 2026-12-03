@@ -1,6 +1,6 @@
 import { motion } from 'framer-motion';
-import leftLeaf from '@/assets/icons/Group.png';
-import rightLeaf from '@/assets/icons/Group-2.png';
+import leftLeaf from '@/assets/icons/Frame.png';
+import rightLeaf from '@/assets/icons/Frame copy.png';
 
 interface LeaderData {
   id: string;
@@ -68,26 +68,17 @@ const leaders: LeaderData[] = [
   },
 ];
 
-export function MeetUsLeadershipSection({
-  id = 'meet-us-leadership',
-  className = '',
-}: {
-  id?: string;
-  className?: string;
-}) {
+export function MeetUsHeroHeader() {
   return (
-    <section
-      id={id}
-      className={`relative w-full bg-[#FAF4E6] pt-16 sm:pt-20 lg:pt-24 pb-16 sm:pb-20 lg:pb-28 px-6 sm:px-10 lg:px-16 xl:px-20 select-none overflow-hidden ${className}`}
-    >
-      {/* ─── Top Section Header ─── */}
-      <div className="w-full max-w-4xl mx-auto text-center mb-16 sm:mb-20 lg:mb-24">
+    <section className="relative w-full bg-[#FAF4E6] pt-28 sm:pt-32 lg:pt-[136px] pb-12 sm:pb-16 lg:pb-20 px-6 sm:px-10 lg:px-16 xl:px-20 select-none overflow-hidden">
+      <div className="w-full max-w-[1420px] mx-auto text-center">
         <motion.span
           initial={{ opacity: 0, y: 14 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, margin: '-40px' }}
           transition={{ duration: 0.6 }}
-          className="text-xs sm:text-[13px] font-sans font-medium text-[#746343] block mb-3"
+          style={{ fontFamily: 'Helvetica, Arial, sans-serif' }}
+          className="text-[15px] sm:text-[16px] leading-[24px] font-normal text-[#272624] block mb-3"
         >
           Meet Us
         </motion.span>
@@ -97,8 +88,11 @@ export function MeetUsLeadershipSection({
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, margin: '-40px' }}
           transition={{ duration: 0.7, delay: 0.1 }}
-          style={{ fontFamily: "'Playfair Display', Georgia, serif" }}
-          className="text-3xl sm:text-4xl md:text-5xl lg:text-[54px] font-semibold text-[#18181B] leading-[1.16] tracking-tight mb-4 sm:mb-5"
+          style={{
+            fontFamily: "'Playfair Display', Georgia, serif",
+            lineHeight: '1.15',
+          }}
+          className="text-4xl sm:text-5xl lg:text-[64px] font-semibold text-[#000000] tracking-normal max-w-[988px] mx-auto mb-5"
         >
           The People Behind Live Achieve
           <br />
@@ -110,35 +104,102 @@ export function MeetUsLeadershipSection({
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, margin: '-40px' }}
           transition={{ duration: 0.7, delay: 0.2 }}
-          className="text-xs sm:text-sm text-[#746343] font-sans font-normal leading-relaxed max-w-2xl mx-auto"
+          style={{ fontFamily: 'Helvetica, Arial, sans-serif' }}
+          className="text-[15px] sm:text-[16px] text-[#000000] font-normal leading-[24px] max-w-[1420px] mx-auto"
         >
           Different experiences. Different strengths. One shared belief: People Matter.
         </motion.p>
       </div>
+    </section>
+  );
+}
 
-      {/* ─── Leadership Profiles Stack ─── */}
-      <div className="w-full max-w-[1240px] xl:max-w-[1280px] mx-auto space-y-16 sm:space-y-20 lg:space-y-24">
+export function MeetUsLeadershipSection({
+  id = 'meet-us-leadership',
+  className = '',
+  hideHeader = false,
+}: {
+  id?: string;
+  className?: string;
+  hideHeader?: boolean;
+}) {
+  return (
+    <section
+      id={id}
+      className={`relative w-full bg-[#FAF4E6] select-none overflow-hidden ${className}`}
+    >
+      {/* ─── Top Section Header ─── */}
+      {!hideHeader && (
+        <div className="w-full max-w-4xl mx-auto text-center pt-16 sm:pt-20 lg:pt-24 pb-12 sm:pb-16 px-6">
+          <motion.span
+            initial={{ opacity: 0, y: 14 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true, margin: '-40px' }}
+            transition={{ duration: 0.6 }}
+            className="text-sm sm:text-[16px] font-sans font-medium text-[#746343] block mb-3"
+          >
+            Meet Us
+          </motion.span>
+
+          <motion.h1
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true, margin: '-40px' }}
+            transition={{ duration: 0.7, delay: 0.1 }}
+            style={{
+              fontFamily: "'Playfair Display', Georgia, serif",
+              lineHeight: '1.15',
+            }}
+            className="text-4xl sm:text-5xl lg:text-[64px] font-semibold text-[#18181B] tracking-normal mb-5"
+          >
+            The People Behind Live Achieve
+            <br />
+            Believe, Inc.
+          </motion.h1>
+
+          <motion.p
+            initial={{ opacity: 0, y: 16 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true, margin: '-40px' }}
+            transition={{ duration: 0.7, delay: 0.2 }}
+            className="text-[15px] sm:text-[18px] text-[#746343] font-sans font-normal leading-[26px] max-w-2xl mx-auto"
+          >
+            Different experiences. Different strengths. One shared belief: People Matter.
+          </motion.p>
+        </div>
+      )}
+
+      {/* ─── Leadership Profiles Stack (Full-Width Alternating Bands) ─── */}
+      <div className="w-full">
         {leaders.map((leader, index) => {
           const isCardLeft = leader.layout === 'card-left';
+          const isAlternate = index % 2 === 1;
 
           return (
-            <div key={leader.id}>
-              {/* Leader Item Grid */}
-              <div className="relative grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 xl:gap-20 items-center">
-                {/* Decorative Side Leaves on Row */}
-                <img
-                  src={leftLeaf}
-                  alt=""
-                  aria-hidden="true"
-                  className="absolute -left-6 sm:-left-10 bottom-6 sm:bottom-10 w-24 sm:w-32 lg:w-36 opacity-75 pointer-events-none select-none z-0"
-                />
-                <img
-                  src={rightLeaf}
-                  alt=""
-                  aria-hidden="true"
-                  className="absolute -right-6 sm:-right-10 bottom-6 sm:bottom-10 w-24 sm:w-32 lg:w-36 opacity-75 pointer-events-none select-none z-0"
-                />
+            <div
+              key={leader.id}
+              className={`relative w-full py-16 sm:py-20 lg:py-24 px-6 sm:px-10 lg:px-16 xl:px-20 overflow-hidden ${
+                isAlternate
+                  ? 'bg-[#A009E40D] border-y border-[#A009E4]/15'
+                  : 'bg-[#FAF4E6]'
+              }`}
+            >
+              {/* Decorative Side Leaves on Full-Width Band Edges */}
+              <img
+                src={leftLeaf}
+                alt=""
+                aria-hidden="true"
+                className="absolute left-0 bottom-6 sm:bottom-10 w-24 sm:w-32 lg:w-40 opacity-75 pointer-events-none select-none z-0"
+              />
+              <img
+                src={rightLeaf}
+                alt=""
+                aria-hidden="true"
+                className="absolute right-0 bottom-6 sm:bottom-10 w-24 sm:w-32 lg:w-40 opacity-75 pointer-events-none select-none z-0"
+              />
 
+              {/* Leader Item Grid */}
+              <div className="relative z-10 w-full max-w-[1420px] mx-auto grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 xl:gap-20 items-center">
                 {/* ─── Monogram Card Column ─── */}
                 <motion.div
                   initial={{ opacity: 0, scale: 0.96, y: 24 }}
@@ -149,10 +210,14 @@ export function MeetUsLeadershipSection({
                     isCardLeft ? 'order-1' : 'order-1 lg:order-2'
                   }`}
                 >
-                  {/* Warm Cream Outer Container with Rounded Corners */}
-                  <div className="w-full max-w-[340px] sm:max-w-[380px] lg:max-w-[400px] aspect-square rounded-[28px] sm:rounded-[36px] bg-[#F7EBD2]/80 border border-[#E9DAC0] p-6 sm:p-8 flex items-center justify-center shadow-[0_12px_36px_rgba(44,36,29,0.06)] hover:shadow-[0_16px_44px_rgba(151,11,204,0.12)] transition-all duration-300">
-                    {/* Orange Square with White Serif Monogram */}
-                    <div className="w-full h-full rounded-[22px] sm:rounded-[26px] bg-[#970BCC] flex items-center justify-center shadow-[0_8px_24px_rgba(151,11,204,0.32)]">
+                  {/* Outer Container with Rounded Corners */}
+                  <div
+                    className={`w-full max-w-[340px] sm:max-w-[380px] lg:max-w-[400px] aspect-square rounded-[28px] sm:rounded-[36px] border border-[#A009E4]/15 p-6 sm:p-8 flex items-center justify-center shadow-[0_12px_36px_rgba(160,9,228,0.06)] hover:shadow-[0_16px_44px_rgba(160,9,228,0.14)] transition-all duration-300 ${
+                      isAlternate ? 'bg-[#FAF4E6]' : 'bg-[#A009E40D]'
+                    }`}
+                  >
+                    {/* Purple Square with White Serif Monogram */}
+                    <div className="w-full h-full rounded-[22px] sm:rounded-[26px] bg-[#A009E4] flex items-center justify-center shadow-[0_8px_24px_rgba(160,9,228,0.32)]">
                       <span
                         style={{ fontFamily: "'Playfair Display', Georgia, serif" }}
                         className="text-6xl sm:text-7xl lg:text-[84px] font-bold text-white tracking-tight select-none"
@@ -175,27 +240,30 @@ export function MeetUsLeadershipSection({
                 >
                   {/* Name */}
                   <h2
-                    style={{ fontFamily: "'Playfair Display', Georgia, serif" }}
-                    className="text-3xl sm:text-4xl lg:text-[42px] font-semibold text-[#18181B] tracking-tight leading-tight mb-2"
+                    style={{
+                      fontFamily: "'Playfair Display', Georgia, serif",
+                      lineHeight: '1.2',
+                    }}
+                    className="text-3xl sm:text-4xl lg:text-[44px] font-semibold text-[#18181B] tracking-normal mb-2"
                   >
                     {leader.name}
                   </h2>
 
                   {/* Title / Role */}
-                  <p className="font-sans text-xs sm:text-[13px] text-[#746343] font-medium mb-4 sm:mb-5">
+                  <p className="font-sans text-sm sm:text-[15px] text-[#746343] font-medium mb-4 sm:mb-5">
                     {leader.role}
                   </p>
 
                   {/* Tagline / Subtitle */}
                   <p
                     style={{ fontFamily: "'Playfair Display', Georgia, serif" }}
-                    className="italic text-sm sm:text-base font-semibold text-[#272624] mb-3.5"
+                    className="italic text-base sm:text-[18px] font-semibold text-[#272624] mb-4"
                   >
                     {leader.tagline}
                   </p>
 
                   {/* Narrative Paragraphs */}
-                  <div className="space-y-3 font-sans text-xs sm:text-[12.5px] lg:text-[13px] text-[#272624] leading-relaxed mb-6 sm:mb-8">
+                  <div className="space-y-3 font-sans text-[14px] sm:text-[16px] text-[#272624]/90 leading-[24px] mb-6 sm:mb-8">
                     {leader.bio.map((para, i) => (
                       <p key={i}>{para}</p>
                     ))}
@@ -205,21 +273,16 @@ export function MeetUsLeadershipSection({
                   <div className="pt-2">
                     <p
                       style={{ fontFamily: "'Playfair Display', Georgia, serif" }}
-                      className="italic text-xs sm:text-[13.5px] text-[#272624] leading-relaxed whitespace-pre-line"
+                      className="italic text-[15px] sm:text-[17px] text-[#272624] leading-relaxed whitespace-pre-line"
                     >
                       {leader.quote}
                     </p>
-                    <span className="font-sans text-[11.5px] text-[#746343] mt-2 block">
+                    <span className="font-sans text-[13px] text-[#746343] mt-2 block">
                       {leader.quoteAuthor}
                     </span>
                   </div>
                 </motion.div>
               </div>
-
-              {/* Subtle Divider Line Between Leaders */}
-              {index < leaders.length - 1 && (
-                <div className="w-full border-t border-[#DFCCA7]/60 mt-16 sm:mt-20 lg:mt-24" />
-              )}
             </div>
           );
         })}

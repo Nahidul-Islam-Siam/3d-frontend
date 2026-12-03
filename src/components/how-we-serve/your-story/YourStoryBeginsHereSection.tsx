@@ -13,9 +13,9 @@ export default function YourStoryBeginsHereSection({
   return (
     <section
       id={id}
-      className={`relative w-full bg-[#FAF4E6] text-[#2C261E] py-16 sm:py-20 lg:py-28 px-6 sm:px-12 lg:px-20 xl:px-28 select-none overflow-hidden ${className}`}
+      className={`relative w-full bg-[#FAF4E6] text-[#2C261E] py-16 sm:py-20 lg:py-28 px-6 sm:px-12 lg:px-16 xl:px-20 select-none overflow-hidden ${className}`}
     >
-      <div className="relative z-10 w-full max-w-[1280px] mx-auto grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-16 items-center">
+      <div className="relative z-10 w-full max-w-[1420px] mx-auto grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-16 items-center">
         
         {/* Left Column: Typography & Narrative Copy */}
         <motion.div
@@ -23,16 +23,19 @@ export default function YourStoryBeginsHereSection({
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, margin: '-50px' }}
           transition={{ duration: 0.85, ease: [0.16, 1, 0.3, 1] }}
-          className="lg:col-span-7 flex flex-col justify-center max-w-xl"
+          className="lg:col-span-7 flex flex-col justify-center max-w-2xl"
         >
           <h2
-            style={{ fontFamily: "'Playfair Display', Georgia, serif" }}
-            className="text-3xl sm:text-4xl lg:text-[42px] font-normal tracking-tight text-[#1C140D] mb-5 leading-tight"
+            style={{
+              fontFamily: "'Playfair Display', Georgia, serif",
+              lineHeight: '1.22',
+            }}
+            className="text-3xl sm:text-4xl lg:text-[48px] font-semibold tracking-normal text-[#121010] mb-5"
           >
             Your Story Begins Here
           </h2>
 
-          <div className="space-y-4 text-[#746343] text-xs sm:text-[13.5px] lg:text-[14px] leading-relaxed font-sans font-light">
+          <div className="space-y-4 text-[#746343] text-[15px] sm:text-[18px] leading-[26px] font-sans font-normal">
             <p>
               You&apos;ve walked through our hallway. You&apos;ve discovered different ways compassion can become action. And now there is one more door. This one is yours.
             </p>

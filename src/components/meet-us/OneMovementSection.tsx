@@ -126,7 +126,7 @@ export default function OneMovementSection({
             <span className="block text-white transition-transform duration-300 hover:scale-[1.01]">
               WE ARE MANY PEOPLE.
             </span>
-            <span className="block text-[#970BCC] mt-2.5 sm:mt-3.5 drop-shadow-[0_0_35px_rgba(151,11,204,0.45)]">
+            <span className="block text-[#A009E4] mt-2.5 sm:mt-3.5 drop-shadow-[0_0_35px_rgba(151,11,204,0.45)]">
               ONE MOVEMENT.
             </span>
           </motion.h2>
