@@ -186,7 +186,7 @@ export default function PeopleWhoChangedLivesSection({
         </div>
 
         {/* ─── Narrative Story: "More Than the Circumstances" ─── */}
-        <div className="max-w-[1040px] xl:max-w-[1140px] mx-auto space-y-6 text-left mb-10 sm:mb-12">
+        <div className="max-w-[1040px] xl:max-w-[1140px] mx-auto space-y-6 text-left mb-16 sm:mb-20">
           <div className="border-t border-[#E8DFC9]" />
 
           <motion.div
