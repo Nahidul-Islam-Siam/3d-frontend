@@ -15,7 +15,7 @@ export default function OurStoryStillWrittenSection({
       id={id}
       className={`relative w-full bg-[#FAF4E6] pt-14 sm:pt-20 lg:pt-24 pb-16 sm:pb-24 lg:pb-32 px-6 sm:px-10 lg:px-16 xl:px-20 select-none overflow-hidden ${className}`}
     >
-      <div className="w-full max-w-[1240px] xl:max-w-[1300px] mx-auto">
+      <div className="w-full max-w-[1420px] mx-auto">
         {/* ─── Center Section Header ─── */}
         <div className="text-center max-w-3xl mx-auto mb-12 sm:mb-16 lg:mb-20">
           <motion.h2
@@ -25,9 +25,9 @@ export default function OurStoryStillWrittenSection({
             transition={{ duration: 0.7, ease: [0.16, 1, 0.3, 1] }}
             style={{
               fontFamily: "'Playfair Display', Georgia, serif",
-              lineHeight: "1.2",
+              lineHeight: "100%",
             }}
-            className="text-3xl sm:text-4xl lg:text-[46px] font-semibold text-[#272624] tracking-tight"
+            className="text-3xl sm:text-4xl lg:text-[48px] font-semibold text-[#272624] tracking-normal"
           >
             Our Story Is Still
             <br />
@@ -41,11 +41,11 @@ export default function OurStoryStillWrittenSection({
             transition={{ duration: 0.7, delay: 0.1, ease: [0.16, 1, 0.3, 1] }}
             className="mt-4 sm:mt-5"
           >
-            <p className="font-sans text-xs sm:text-[13.5px] text-[#555555] leading-relaxed max-w-2xl mx-auto">
+            <p className="font-sans text-[15px] sm:text-[18px] leading-[24px] text-[#121010]/80 max-w-2xl mx-auto">
               The founder, COO, and DOO each bring different experiences, gifts, and perspectives to this journey.
               <br className="hidden sm:inline" /> Together, they share a commitment to turning compassion into meaningful action.
             </p>
-            <p className="font-sans text-xs sm:text-[13.5px] text-[#970BCC] font-medium mt-2">
+            <p className="font-sans text-[15px] sm:text-[18px] leading-[24px] text-[#A009E4] font-medium mt-2">
               And the most exciting part?
             </p>
           </motion.div>
@@ -63,13 +63,13 @@ export default function OurStoryStillWrittenSection({
           >
             <h3
               style={{ fontFamily: "'Playfair Display', Georgia, serif" }}
-              className="text-2xl sm:text-[26px] font-semibold text-[#272624] tracking-tight mb-5 sm:mb-6"
+              className="text-[22px] sm:text-[24px] font-bold text-[#272624] tracking-normal mb-5 sm:mb-6"
             >
               The story is still unfolding.
             </h3>
 
             {/* First Paragraph Group */}
-            <div className="space-y-1 font-sans text-xs sm:text-[12.5px] lg:text-[13px] text-[#444444] leading-[1.75] mb-6 sm:mb-7">
+            <div className="space-y-1.5 font-sans text-[15px] sm:text-[18px] text-[#121010]/80 leading-[24px] mb-6 sm:mb-7">
               <p>There are more people to meet.</p>
               <p>More relationships to build.</p>
               <p>More opportunities to create.</p>
@@ -78,7 +78,7 @@ export default function OurStoryStillWrittenSection({
             </div>
 
             {/* Second Paragraph Group */}
-            <div className="space-y-1 font-sans text-xs sm:text-[12.5px] lg:text-[13px] text-[#444444] leading-[1.75] mb-8 sm:mb-10">
+            <div className="space-y-1.5 font-sans text-[15px] sm:text-[18px] text-[#121010]/80 leading-[24px] mb-8 sm:mb-10">
               <p>Perhaps you've experienced challenges that have strengthened your compassion.</p>
               <p>Perhaps you've discovered a talent that could brighten someone's day.</p>
               <p>Perhaps you're searching for a meaningful way to give back.</p>

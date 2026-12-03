@@ -38,7 +38,7 @@ export default function WhereJourneyBeganSection({
             <div className="relative isolate w-full max-w-[390px] sm:max-w-[430px] lg:max-w-[410px] xl:max-w-[450px] mx-auto lg:mx-0 group">
               {/* Orange Geometric Accent Card (Behind) */}
               <div 
-                className="absolute -top-3 -bottom-3 -left-4 sm:-left-6 right-8 sm:right-10 bg-[#970BCC] rounded-[24px] sm:rounded-[32px] z-0 transform -rotate-1 shadow-md transition-transform duration-300 group-hover:-rotate-2" 
+                className="absolute -top-3 -bottom-3 -left-4 sm:-left-6 right-8 sm:right-10 bg-[#A009E4] rounded-[24px] sm:rounded-[32px] z-0 transform -rotate-1 shadow-md transition-transform duration-300 group-hover:-rotate-2" 
                 aria-hidden="true"
               />
 
@@ -57,7 +57,7 @@ export default function WhereJourneyBeganSection({
               <div
                 className="absolute -bottom-8 -right-2 sm:-bottom-10 sm:-right-6 z-30 bg-[#FFFDF9]/95 backdrop-blur-md border border-[#E8DEC7] shadow-[0_14px_36px_rgba(0,0,0,0.1)] rounded-xl sm:rounded-2xl p-4 sm:p-5 max-w-[270px] sm:max-w-[310px]"
               >
-                <div className="border-l-[3.5px] border-[#970BCC] pl-3.5 sm:pl-4">
+                <div className="border-l-[3.5px] border-[#A009E4] pl-3.5 sm:pl-4">
                   <p className="font-serif italic text-xs sm:text-[13px] lg:text-[13.5px] text-[#222222] font-medium leading-[1.6]">
                     Your circumstances may be part of your story, but they do not have to determine its ending.
                   </p>

@@ -36,7 +36,7 @@ export default function ThreeJourneysSection({
       id={id}
       className={`relative w-full bg-[#FAF4E6] py-16 sm:py-24 lg:py-28 scroll-mt-24 select-none ${className}`}
     >
-      <div className="w-full max-w-[1140px] xl:max-w-[1180px] mx-auto px-6 sm:px-10 lg:px-12">
+      <div className="w-full max-w-[1420px] mx-auto px-6 sm:px-10 lg:px-12">
         {/* ─── Header: Section Title & Subtitle (3-line wrap matching Figma) ─── */}
         <div className="text-center max-w-3xl mx-auto mb-16 sm:mb-20">
           <motion.h2
@@ -44,7 +44,7 @@ export default function ThreeJourneysSection({
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, margin: "-50px" }}
             transition={{ duration: 0.6, ease: [0.16, 1, 0.3, 1] }}
-            className="font-serif text-3xl sm:text-4xl lg:text-[42px] font-bold text-[#141414] tracking-tight leading-tight mb-3"
+            className="font-serif text-3xl sm:text-4xl lg:text-[48px] font-semibold text-[#272624] tracking-normal leading-none mb-4"
           >
             Three Journeys. One Shared Purpose.
           </motion.h2>
@@ -54,7 +54,7 @@ export default function ThreeJourneysSection({
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, margin: "-50px" }}
             transition={{ duration: 0.6, delay: 0.1, ease: [0.16, 1, 0.3, 1] }}
-            className="text-[#555555] font-sans text-xs sm:text-[13.5px] leading-relaxed max-w-xl mx-auto space-y-0.5"
+            className="text-[#121010]/80 font-sans text-[15px] sm:text-[18px] leading-[24px] max-w-2xl mx-auto space-y-0.5"
           >
             <p>Different experiences. Different roads. Different chapters.</p>
             <p>Yet the founder, COO, and DOO share a conviction that has become</p>

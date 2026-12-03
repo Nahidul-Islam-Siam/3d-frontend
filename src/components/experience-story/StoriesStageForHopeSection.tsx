@@ -16,7 +16,7 @@ export default function StoriesStageForHopeSection({
       id={id}
       className={`relative w-full bg-[#FAF4E6] py-16 sm:py-20 lg:py-24 scroll-mt-24 select-none ${className}`}
     >
-      <div className="w-full max-w-[980px] lg:max-w-[1040px] xl:max-w-[1080px] mx-auto px-6 sm:px-10">
+      <div className="w-full max-w-[1420px] mx-auto px-6 sm:px-10">
         {/* ─── Header: Section Title & Subtitle ─── */}
         <div className="text-center max-w-2xl mx-auto mb-14 sm:mb-20">
           <motion.h2
@@ -24,7 +24,7 @@ export default function StoriesStageForHopeSection({
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, margin: "-50px" }}
             transition={{ duration: 0.6, ease: [0.16, 1, 0.3, 1] }}
-            className="font-serif text-3xl sm:text-4xl lg:text-[42px] font-bold text-[#141414] tracking-tight leading-tight mb-3"
+            className="font-serif text-3xl sm:text-4xl lg:text-[48px] font-semibold text-[#272624] tracking-normal leading-none mb-4"
           >
             When Stories Become a
             <br />
@@ -36,7 +36,7 @@ export default function StoriesStageForHopeSection({
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, margin: "-50px" }}
             transition={{ duration: 0.6, delay: 0.1, ease: [0.16, 1, 0.3, 1] }}
-            className="text-[#555555] font-sans text-xs sm:text-[13.5px] leading-relaxed"
+            className="text-[#121010]/80 font-sans text-[15px] sm:text-[18px] leading-[24px]"
           >
             One expression of this shared purpose is our original theatrical production: Suicide
           </motion.p>
@@ -64,18 +64,18 @@ export default function StoriesStageForHopeSection({
 
             {/* Narrative Content */}
             <div className="flex flex-col justify-start">
-              <h3 className="font-serif font-bold text-lg sm:text-xl lg:text-[22px] text-[#141414] leading-snug mb-3.5">
+              <h3 className="font-serif font-bold text-[22px] sm:text-[24px] text-[#272624] leading-snug mb-3.5">
                 Putting Words to Silent Screams.
               </h3>
-              <p className="font-sans text-xs sm:text-[13px] text-[#444444] leading-relaxed mb-3">
+              <p className="font-sans text-[15px] sm:text-[18px] text-[#121010]/80 leading-[24px] mb-3">
                 Born from a deep appreciation for life and the importance of connection, this production
                 brings together storytelling, music, dance, humor, and meaningful reflection.
               </p>
-              <p className="font-sans text-xs sm:text-[13px] text-[#444444] leading-relaxed mb-3">
+              <p className="font-sans text-[15px] sm:text-[18px] text-[#121010]/80 leading-[24px] mb-3">
                 It invites audiences to look beyond appearances, recognize the humanity in one another,
                 and discover how powerful it can be to feel understood.
               </p>
-              <div className="space-y-1 font-sans text-xs sm:text-[13px] text-[#444444] leading-relaxed">
+              <div className="space-y-1.5 font-sans text-[15px] sm:text-[18px] text-[#121010]/80 leading-[24px]">
                 <p>It reminds us that people can be navigating challenges we know nothing about.</p>
                 <p>That compassion can open doors.</p>
                 <p>That asking for support is an act of courage.</p>

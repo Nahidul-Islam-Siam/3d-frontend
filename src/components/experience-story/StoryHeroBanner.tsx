@@ -84,20 +84,20 @@ export default function StoryHeroBanner({
               Story.{" "}
               <span className="relative inline-block">
                 Every Story
-                <span className="absolute left-0 -bottom-0.5 sm:bottom-0.5 w-full h-[2.5px] sm:h-[3px] bg-[#970BCC] rounded-full" />
+                <span className="absolute left-0 -bottom-0.5 sm:bottom-0.5 w-full h-[2.5px] sm:h-[3px] bg-[#A009E4] rounded-full" />
               </span><br />
               <span className="relative inline-block">
                 Matters.
-                <span className="absolute left-0 -bottom-0.5 sm:bottom-0.5 w-full h-[2.5px] sm:h-[3px] bg-[#970BCC] rounded-full" />
+                <span className="absolute left-0 -bottom-0.5 sm:bottom-0.5 w-full h-[2.5px] sm:h-[3px] bg-[#A009E4] rounded-full" />
               </span>
             </h1>
 
             {/* Quote and Author */}
-            <div className="mt-6 sm:mt-7 mb-8 sm:mb-10 space-y-1">
-              <p className="font-serif italic text-base sm:text-lg lg:text-[19px] text-[#222222] font-medium leading-relaxed">
+            <div className="mt-6 sm:mt-7 mb-8 sm:mb-10 space-y-1.5">
+              <p className="font-serif italic text-lg sm:text-[22px] text-[#121010] font-medium leading-relaxed">
                 “The best way out is always through.”
               </p>
-              <p className="text-xs sm:text-sm text-[#555555] font-sans">
+              <p className="text-[15px] sm:text-[18px] leading-[24px] text-[#121010]/80 font-sans">
                 Robert Frost
               </p>
             </div>
@@ -165,7 +165,7 @@ export default function StoryHeroBanner({
                     </>
                   ) : (
                     <>
-                      <Play className="w-3.5 h-3.5 text-[#970BCC] fill-current" />
+                      <Play className="w-3.5 h-3.5 text-[#A009E4] fill-current" />
                       <span>Play</span>
                     </>
                   )}
@@ -176,7 +176,7 @@ export default function StoryHeroBanner({
                   onClick={toggleMute}
                   className={`flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-sans font-semibold uppercase tracking-wide backdrop-blur-md shadow-lg transition-all cursor-pointer ${
                     isMuted
-                      ? "bg-[#970BCC] text-white animate-pulse hover:scale-105"
+                      ? "bg-[#A009E4] text-white animate-pulse hover:scale-105"
                       : "bg-black/65 hover:bg-black/85 text-white border border-white/25"
                   }`}
                   aria-label={isMuted ? "Unmute audio" : "Mute audio"}
@@ -188,7 +188,7 @@ export default function StoryHeroBanner({
                     </>
                   ) : (
                     <>
-                      <Volume2 className="w-3.5 h-3.5 text-[#970BCC]" />
+                      <Volume2 className="w-3.5 h-3.5 text-[#A009E4]" />
                       <span>Sound On</span>
                     </>
                   )}

@@ -22,9 +22,9 @@ export default function BestWayOutSection({
     <section
       id={id}
       style={{
-        backgroundColor: "#FFF3D9",
-        borderTop: "1px solid rgba(227, 182, 143, 0.40)",
-        borderBottom: "1px solid rgba(227, 182, 143, 0.40)",
+        backgroundColor: "#A009E40D",
+        borderTop: "1px solid rgba(160, 9, 228, 0.15)",
+        borderBottom: "1px solid rgba(160, 9, 228, 0.15)",
       }}
       className={`relative w-full py-16 sm:py-20 lg:py-24 overflow-hidden scroll-mt-24 select-none ${className}`}
     >
@@ -52,7 +52,7 @@ export default function BestWayOutSection({
         className="absolute right-0 top-0 sm:-top-2 w-36 sm:w-48 lg:w-64 opacity-85 pointer-events-none select-none z-0"
       />
 
-      <div className="w-full max-w-[1140px] xl:max-w-[1200px] mx-auto px-6 sm:px-10 lg:px-12 relative z-10">
+      <div className="w-full max-w-[1420px] mx-auto px-6 sm:px-10 lg:px-12 relative z-10">
         <div className="grid grid-cols-1 lg:grid-cols-[1.1fr_1fr] gap-10 lg:gap-12 xl:gap-16 items-end">
           {/* ─── Left Column: "The Best Way Out Is Always Through" ─── */}
           <motion.div
@@ -62,31 +62,31 @@ export default function BestWayOutSection({
             transition={{ duration: 0.6, ease: [0.16, 1, 0.3, 1] }}
             className="flex flex-col justify-start"
           >
-            <h2 className="font-serif text-3xl sm:text-4xl lg:text-[42px] font-bold text-[#1E1E1E] tracking-tight leading-[1.18] mb-3 sm:mb-4">
+            <h2 className="font-serif text-3xl sm:text-4xl lg:text-[48px] font-semibold text-[#272624] tracking-normal leading-none mb-4 sm:mb-5">
               The Best Way Out Is
               <br />
               Always Through
             </h2>
 
-            <p className="font-sans text-xs sm:text-[13px] text-[#4A453E] mb-6 sm:mb-7 font-normal">
+            <p className="font-sans text-[15px] sm:text-[18px] leading-[24px] text-[#121010]/80 mb-6 sm:mb-7 font-normal">
               There is something extraordinary about the human spirit.
             </p>
 
-            {/* Orange Square Bullets */}
-            <ul className="space-y-2.5 sm:space-y-3 mb-6 sm:mb-7">
+            {/* Brand Purple Square Bullets */}
+            <ul className="space-y-3 mb-6 sm:mb-7">
               {orangeBulletPoints.map((point, index) => (
                 <li
                   key={index}
-                  className="flex items-start text-xs sm:text-[13px] text-[#272624] leading-relaxed"
+                  className="flex items-start text-[15px] sm:text-[18px] leading-[24px] text-[#121010]"
                 >
-                  <span className="w-2 h-2 bg-[#C084FC] rounded-none mr-2.5 mt-1.5 flex-shrink-0 select-none" />
+                  <span className="w-2 h-2 bg-[#A009E4] rounded-none mr-3 mt-2 flex-shrink-0 select-none" />
                   <span>{point}</span>
                 </li>
               ))}
             </ul>
 
             {/* Narrative Paragraphs */}
-            <div className="space-y-1 font-sans text-xs sm:text-[12.5px] lg:text-[13px] text-[#4A453E] leading-[1.65]">
+            <div className="space-y-2 font-sans text-[15px] sm:text-[18px] text-[#121010]/80 leading-[24px]">
               <p>Moving forward does not mean every day will be easy.</p>
               <p>It doesn&apos;t mean we have to walk alone, or that asking for help makes us less capable.</p>
               <p>It means believing that another step is possible.</p>
@@ -109,7 +109,7 @@ export default function BestWayOutSection({
           >
             {/* Styled Editorial Serif Statement matching Figma */}
             <h3 className="font-serif text-xl sm:text-2xl lg:text-[25px] xl:text-[27px] leading-[1.35] tracking-tight mb-5 sm:mb-6 max-w-[560px] text-left lg:text-right">
-              <span className="text-[#C084FC] font-semibold">At LAB, </span>
+              <span className="text-[#A009E4] font-semibold">At LAB, </span>
               <span className="text-[#8C867D]">
                 we believe that when people come together with compassion and a willingness to act,{" "}
               </span>
