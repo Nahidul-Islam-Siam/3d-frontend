@@ -313,7 +313,7 @@ export default function WelcomeExperience({ onEnterHallway: _onEnterHallway }: W
               aria-label={isMuted ? "Unmute Welcome Video" : "Mute Welcome Video"}
               className={`flex items-center gap-2 px-3.5 sm:px-4 py-2 rounded-full text-xs sm:text-[13px] font-sans font-semibold tracking-wide uppercase transition-all backdrop-blur-md shadow-2xl cursor-pointer ${
                 isMuted
-                  ? 'bg-gradient-to-r from-[#970BCC] to-[#7E09AB] text-white shadow-[0_0_25px_rgba(151, 11, 204,0.6)] hover:scale-105 animate-pulse'
+                  ? 'bg-gradient-to-r from-[#970BCC] to-[#7E09AB] text-white shadow-[0_0_25px_rgba(151,11,204,0.6)] hover:scale-105 animate-pulse'
                   : 'bg-black/70 hover:bg-black/90 text-white border border-white/30 hover:border-white/60'
               }`}
             >

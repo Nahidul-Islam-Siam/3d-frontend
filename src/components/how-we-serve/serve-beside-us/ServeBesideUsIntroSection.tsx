@@ -69,10 +69,10 @@ export default function ServeBesideUsIntroSection({
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true, margin: '-30px' }}
                 transition={{ duration: 0.6, delay: 0.1 + i * 0.08, ease: [0.16, 1, 0.3, 1] }}
-                className="flex items-center justify-center gap-2 py-3 px-5 rounded-full bg-[#FFF3D9] border border-[#970BCC]/30 shadow-[0_4px_16px_rgba(151, 11, 204,0.06)] hover:border-[#970BCC] hover:shadow-[0_8px_24px_rgba(151, 11, 204,0.12)] transition-all duration-300"
+                className="flex items-center justify-center gap-2 py-3 px-5 rounded-full bg-[#FFF3D9] border border-[#970BCC]/30 shadow-[0_4px_16px_rgba(151,11,204,0.06)] hover:border-[#970BCC] hover:shadow-[0_8px_24px_rgba(151,11,204,0.12)] transition-all duration-300"
               >
                 <span className="w-1.5 h-1.5 rounded-full bg-[#970BCC]" />
-                <span className="text-[#E06D1A] font-sans font-semibold text-xs sm:text-[13px] tracking-wide">
+                <span className="text-[#970BCC] font-sans font-semibold text-xs sm:text-[13px] tracking-wide">
                   {pill.label}
                 </span>
               </motion.div>

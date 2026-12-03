@@ -720,7 +720,7 @@ export default function AdminDashboard() {
           Menu: {
             darkItemBg: 'transparent',
             darkSubMenuItemBg: 'transparent',
-            darkItemSelectedBg: 'rgba(151, 11, 204, 0.2)',
+            darkItemSelectedBg: 'rgba(151,11,204, 0.2)',
             darkItemSelectedColor: '#970BCC',
             darkItemHoverBg: 'rgba(255, 255, 255, 0.05)',
             darkItemColor: '#94A3B8',
@@ -735,7 +735,7 @@ export default function AdminDashboard() {
             controlHeight: 38,
             controlHeightSM: 32,
             fontWeight: 600,
-            primaryShadow: '0 2px 8px rgba(151, 11, 204, 0.25)',
+            primaryShadow: '0 2px 8px rgba(151,11,204, 0.25)',
             defaultBorderColor: '#CBD5E1',
             defaultColor: '#1E293B',
             defaultBg: '#FFFFFF',

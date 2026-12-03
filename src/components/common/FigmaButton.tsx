@@ -56,7 +56,7 @@ export default function FigmaButton({
   let activeArrowIcon = arrowIcon;
 
   if (variant === 'primary') {
-    containerStyles = "bg-[#970BCC] hover:bg-[#7E09AB] shadow-[0_4px_16px_rgba(151, 11, 204,0.28)]";
+    containerStyles = "bg-[#970BCC] hover:bg-[#7E09AB] shadow-[0_4px_16px_rgba(151,11,204,0.28)]";
     textColor = "text-white";
     if (!activeArrowIcon) {
       activeArrowIcon = frame7Arrow;

@@ -17,8 +17,8 @@ export default function NextEventSection({
       className={`relative w-full bg-gradient-to-b from-[#251236] via-[#1A0B26] to-[#12071C] text-white py-14 sm:py-20 lg:py-24 px-6 sm:px-10 lg:px-16 overflow-hidden select-none ${className}`}
     >
       {/* Intense ambient stage lighting glows matching Figma 1:1 */}
-      <div className="absolute top-1/2 -left-20 sm:-left-32 -translate-y-1/2 w-[420px] sm:w-[540px] h-[650px] sm:h-[800px] bg-[radial-gradient(ellipse_at_center,_rgba(151, 11, 204,0.42)_0%,_rgba(126, 9, 171,0.18)_45%,_transparent_75%)] blur-[85px] pointer-events-none" />
-      <div className="absolute top-1/2 -right-20 sm:-right-32 -translate-y-1/2 w-[400px] sm:w-[500px] h-[620px] sm:h-[750px] bg-[radial-gradient(ellipse_at_center,_rgba(151, 11, 204,0.32)_0%,_rgba(126, 9, 171,0.12)_45%,_transparent_75%)] blur-[85px] pointer-events-none" />
+      <div className="absolute top-1/2 -left-20 sm:-left-32 -translate-y-1/2 w-[420px] sm:w-[540px] h-[650px] sm:h-[800px] bg-[radial-gradient(ellipse_at_center,_rgba(151,11,204,0.42)_0%,_rgba(126,9,171,0.18)_45%,_transparent_75%)] blur-[85px] pointer-events-none" />
+      <div className="absolute top-1/2 -right-20 sm:-right-32 -translate-y-1/2 w-[400px] sm:w-[500px] h-[620px] sm:h-[750px] bg-[radial-gradient(ellipse_at_center,_rgba(151,11,204,0.32)_0%,_rgba(126,9,171,0.12)_45%,_transparent_75%)] blur-[85px] pointer-events-none" />
       <div className="absolute top-1/4 left-1/2 -translate-x-1/2 w-[600px] h-[400px] bg-[#8b5cf6]/10 rounded-full blur-[140px] pointer-events-none" />
 
       <div className="max-w-[1080px] xl:max-w-[1140px] mx-auto relative z-10 space-y-8 sm:space-y-10">

@@ -150,9 +150,9 @@ export function MeetUsLeadershipSection({
                   }`}
                 >
                   {/* Warm Cream Outer Container with Rounded Corners */}
-                  <div className="w-full max-w-[340px] sm:max-w-[380px] lg:max-w-[400px] aspect-square rounded-[28px] sm:rounded-[36px] bg-[#F7EBD2]/80 border border-[#E9DAC0] p-6 sm:p-8 flex items-center justify-center shadow-[0_12px_36px_rgba(44,36,29,0.06)] hover:shadow-[0_16px_44px_rgba(151, 11, 204,0.12)] transition-all duration-300">
+                  <div className="w-full max-w-[340px] sm:max-w-[380px] lg:max-w-[400px] aspect-square rounded-[28px] sm:rounded-[36px] bg-[#F7EBD2]/80 border border-[#E9DAC0] p-6 sm:p-8 flex items-center justify-center shadow-[0_12px_36px_rgba(44,36,29,0.06)] hover:shadow-[0_16px_44px_rgba(151,11,204,0.12)] transition-all duration-300">
                     {/* Orange Square with White Serif Monogram */}
-                    <div className="w-full h-full rounded-[22px] sm:rounded-[26px] bg-[#970BCC] flex items-center justify-center shadow-[0_8px_24px_rgba(151, 11, 204,0.32)]">
+                    <div className="w-full h-full rounded-[22px] sm:rounded-[26px] bg-[#970BCC] flex items-center justify-center shadow-[0_8px_24px_rgba(151,11,204,0.32)]">
                       <span
                         style={{ fontFamily: "'Playfair Display', Georgia, serif" }}
                         className="text-6xl sm:text-7xl lg:text-[84px] font-bold text-white tracking-tight select-none"

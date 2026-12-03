@@ -26,7 +26,7 @@ export default function NewBeginningSection({
         className="absolute inset-0 pointer-events-none"
         style={{
           background:
-            'radial-gradient(ellipse at 50% 0%, rgba(151, 11, 204, 0.14) 0%, transparent 65%)',
+            'radial-gradient(ellipse at 50% 0%, rgba(151,11,204, 0.14) 0%, transparent 65%)',
         }}
         aria-hidden="true"
       />

@@ -421,7 +421,7 @@ export default function LeadershipSpotlightSection({
       if (isHovering && glare) {
         const glareX = ((e.clientX - rect.left) / rect.width) * 100;
         const glareY = ((e.clientY - rect.top) / rect.height) * 100;
-        glare.style.background = `radial-gradient(circle at ${glareX}% ${glareY}%, rgba(255,255,255,0.28) 0%, rgba(151, 11, 204,0.18) 40%, transparent 75%)`;
+        glare.style.background = `radial-gradient(circle at ${glareX}% ${glareY}%, rgba(255,255,255,0.28) 0%, rgba(151,11,204,0.18) 40%, transparent 75%)`;
       }
     };
 
@@ -429,7 +429,7 @@ export default function LeadershipSpotlightSection({
       isHovering = true;
       if (glare) gsap.to(glare, { opacity: 1, duration: 0.35 });
       gsap.to(card, {
-        boxShadow: '0 38px 95px rgba(151, 11, 204, 0.32), 0 25px 65px rgba(0,0,0,0.95)',
+        boxShadow: '0 38px 95px rgba(151,11,204, 0.32), 0 25px 65px rgba(0,0,0,0.95)',
         duration: 0.35,
         ease: 'power2.out',
       });
@@ -553,7 +553,7 @@ export default function LeadershipSpotlightSection({
           className="absolute bottom-0 inset-x-0 h-64 sm:h-80 lg:h-[420px] pointer-events-none z-0"
           style={{
             background:
-              'radial-gradient(ellipse 95% 70% at 50% 100%, rgba(126, 9, 171, 0.4) 0%, rgba(74, 29, 11, 0.2) 50%, transparent 80%)',
+              'radial-gradient(ellipse 95% 70% at 50% 100%, rgba(126,9,171, 0.4) 0%, rgba(74, 29, 11, 0.2) 50%, transparent 80%)',
           }}
           aria-hidden="true"
         />

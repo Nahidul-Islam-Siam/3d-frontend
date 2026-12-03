@@ -37,7 +37,7 @@ export function NoSingleOrganizationBanner({
           transition={{ duration: 0.85, ease: [0.16, 1, 0.3, 1] }}
           className="relative w-full px-6 sm:px-12 lg:px-16 pt-14 sm:pt-20 lg:pt-24 pb-14 sm:pb-20 lg:pb-24 overflow-hidden rounded-[28px] sm:rounded-[36px] lg:rounded-[44px] box-border text-center flex flex-col items-center justify-center"
           style={{
-            backgroundColor: '#FD7947',
+            backgroundColor: '#B90EFA',
           }}
         >
           <div className="relative z-10 flex flex-col items-center text-center w-full max-w-4xl mx-auto">

@@ -35,7 +35,7 @@ export function WhoWeAreCtaBannerSection({
           transition={{ duration: 0.8, ease: [0.16, 1, 0.3, 1] }}
           className="relative w-full max-w-5xl mx-auto px-6 sm:px-12 lg:px-16 pt-12 sm:pt-16 lg:pt-20 pb-12 sm:pb-16 lg:pb-20 overflow-hidden"
           style={{
-            backgroundColor: "#FD7947",
+            backgroundColor: "#B90EFA",
             borderRadius: "56px",
           }}
         >

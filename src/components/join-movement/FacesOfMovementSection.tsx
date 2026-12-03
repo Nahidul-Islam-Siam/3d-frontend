@@ -267,7 +267,7 @@ export default function FacesOfMovementSection({
               onClick={() => scrollTo(dotIdx)}
               className={`transition-all duration-300 rounded-full cursor-pointer ${
                 isActive 
-                  ? 'w-7 sm:w-8 h-2 bg-[#970BCC] shadow-[0_0_12px_rgba(151, 11, 204,0.6)]' 
+                  ? 'w-7 sm:w-8 h-2 bg-[#970BCC] shadow-[0_0_12px_rgba(151,11,204,0.6)]' 
                   : 'w-2 h-2 bg-white/30 hover:bg-white/60'
               }`}
             />

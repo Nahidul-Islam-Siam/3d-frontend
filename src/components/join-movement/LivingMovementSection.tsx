@@ -282,7 +282,7 @@ export default function LivingMovementSection({
                 gradientTransform="translate(29.6348 28.2488) scale(29.6348 28.2488)"
               >
                 <stop stopColor="#FFB298" stopOpacity="0.84" />
-                <stop offset="1" stopColor="#FF4E0B" stopOpacity="0.25" />
+                <stop offset="1" stopColor="#970BCC" stopOpacity="0.25" />
               </radialGradient>
 
               {/* Hover highlight halo gradient with heightened bloom */}
@@ -296,7 +296,7 @@ export default function LivingMovementSection({
               >
                 <stop stopColor="#FFC8B5" stopOpacity="0.95" />
                 <stop offset="0.65" stopColor="#970BCC" stopOpacity="0.55" />
-                <stop offset="1" stopColor="#FF4E0B" stopOpacity="0.30" />
+                <stop offset="1" stopColor="#970BCC" stopOpacity="0.30" />
               </radialGradient>
             </defs>
 
@@ -427,7 +427,7 @@ export default function LivingMovementSection({
         </div>
 
         {/* ─── Bottom Category Pills Container (Exact Orange Rounded Box from Figma) ─── */}
-        <div className="w-full max-w-[1100px] mx-auto mt-4 sm:mt-6 border border-[#F8A161] rounded-[20px] sm:rounded-[24px] p-3 sm:p-4.5 bg-[#FAF4E6] shadow-[0_4px_20px_rgba(126, 9, 171,0.04)]">
+        <div className="w-full max-w-[1100px] mx-auto mt-4 sm:mt-6 border border-[#F8A161] rounded-[20px] sm:rounded-[24px] p-3 sm:p-4.5 bg-[#FAF4E6] shadow-[0_4px_20px_rgba(126,9,171,0.04)]">
           <div className="flex flex-wrap items-center justify-center gap-2 sm:gap-2.5 lg:gap-3">
             {categories.map((cat) => {
               const Icon = cat.icon;

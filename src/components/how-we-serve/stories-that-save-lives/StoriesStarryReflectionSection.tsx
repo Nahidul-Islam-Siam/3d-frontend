@@ -92,7 +92,7 @@ export default function StoriesStarryReflectionSection() {
           <div 
             className="absolute bottom-0 left-0 right-0 h-[500px] pointer-events-none"
             style={{
-              background: 'radial-gradient(ellipse 90% 55% at 50% 100%, rgba(151, 11, 204, 0.22) 0%, rgba(254, 107, 53, 0.08) 45%, transparent 80%)',
+              background: 'radial-gradient(ellipse 90% 55% at 50% 100%, rgba(151,11,204, 0.22) 0%, rgba(254, 107, 53, 0.08) 45%, transparent 80%)',
             }}
           />
           {/* Subtle Horizon Line */}
@@ -129,7 +129,7 @@ export default function StoriesStarryReflectionSection() {
             </h3>
             <p
               style={{ fontFamily: "'Playfair Display', Georgia, serif" }}
-              className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-medium tracking-tight text-[#970BCC] italic drop-shadow-[0_4px_25px_rgba(151, 11, 204,0.3)]"
+              className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-medium tracking-tight text-[#970BCC] italic drop-shadow-[0_4px_25px_rgba(151,11,204,0.3)]"
             >
               may begin with us.
             </p>

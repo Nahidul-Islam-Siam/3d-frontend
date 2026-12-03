@@ -84,11 +84,11 @@ export default function StoryHeroBanner({
               Story.{" "}
               <span className="relative inline-block">
                 Every Story
-                <span className="absolute left-0 -bottom-0.5 sm:bottom-0.5 w-full h-[2.5px] sm:h-[3px] bg-[#E06A26] rounded-full" />
+                <span className="absolute left-0 -bottom-0.5 sm:bottom-0.5 w-full h-[2.5px] sm:h-[3px] bg-[#970BCC] rounded-full" />
               </span><br />
               <span className="relative inline-block">
                 Matters.
-                <span className="absolute left-0 -bottom-0.5 sm:bottom-0.5 w-full h-[2.5px] sm:h-[3px] bg-[#E06A26] rounded-full" />
+                <span className="absolute left-0 -bottom-0.5 sm:bottom-0.5 w-full h-[2.5px] sm:h-[3px] bg-[#970BCC] rounded-full" />
               </span>
             </h1>
 

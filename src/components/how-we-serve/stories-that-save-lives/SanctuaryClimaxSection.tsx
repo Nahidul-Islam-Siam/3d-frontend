@@ -91,7 +91,7 @@ export default function SanctuaryClimaxSection() {
         >
           <span
             style={{ fontFamily: "'Playfair Display', Georgia, serif" }}
-            className="text-6xl sm:text-7xl md:text-8xl lg:text-[96px] font-bold tracking-tight text-[#970BCC] select-none leading-none drop-shadow-[0_4px_24px_rgba(151, 11, 204,0.22)]"
+            className="text-6xl sm:text-7xl md:text-8xl lg:text-[96px] font-bold tracking-tight text-[#970BCC] select-none leading-none drop-shadow-[0_4px_24px_rgba(151,11,204,0.22)]"
           >
             YOU.
           </span>

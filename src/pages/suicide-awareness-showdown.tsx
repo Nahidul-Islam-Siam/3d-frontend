@@ -171,8 +171,8 @@ export default function SuicideAwarenessShowdownPage() {
 
       <div className="w-full min-h-screen bg-[#12071C] text-stone-100 selection:bg-[#970BCC] selection:text-white pt-24 pb-20 overflow-hidden">
         {/* Ambient Stage Lights */}
-        <div className="absolute top-0 left-1/2 -translate-x-1/2 w-[800px] h-[500px] bg-[radial-gradient(ellipse_at_top,_rgba(151, 11, 204,0.25)_0%,_rgba(139,92,246,0.18)_45%,_transparent_75%)] blur-[120px] pointer-events-none" />
-        <div className="absolute top-1/3 -left-32 w-[500px] h-[600px] bg-[radial-gradient(ellipse_at_center,_rgba(151, 11, 204,0.18)_0%,_transparent_70%)] blur-[100px] pointer-events-none" />
+        <div className="absolute top-0 left-1/2 -translate-x-1/2 w-[800px] h-[500px] bg-[radial-gradient(ellipse_at_top,_rgba(151,11,204,0.25)_0%,_rgba(139,92,246,0.18)_45%,_transparent_75%)] blur-[120px] pointer-events-none" />
+        <div className="absolute top-1/3 -left-32 w-[500px] h-[600px] bg-[radial-gradient(ellipse_at_center,_rgba(151,11,204,0.18)_0%,_transparent_70%)] blur-[100px] pointer-events-none" />
 
         <div className="relative z-10 max-w-7xl mx-auto px-6 sm:px-10 lg:px-16 space-y-16">
           {/* ─── 1. HERO BANNER & INTRO ─── */}

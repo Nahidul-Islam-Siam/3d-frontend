@@ -231,7 +231,7 @@ export default function StaircaseProgressionSection() {
         <div 
           className="absolute top-1/4 left-10 w-[750px] h-[750px] rounded-full pointer-events-none"
           style={{
-            background: 'radial-gradient(circle, rgba(151, 11, 204, 0.1) 0%, transparent 65%)',
+            background: 'radial-gradient(circle, rgba(151,11,204, 0.1) 0%, transparent 65%)',
             filter: 'blur(100px)',
           }}
           aria-hidden="true"

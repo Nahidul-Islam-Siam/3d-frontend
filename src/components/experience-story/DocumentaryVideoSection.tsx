@@ -104,7 +104,7 @@ export default function DocumentaryVideoSection({
               aria-label={isMuted ? "Unmute video sound" : "Mute video sound"}
               className={`flex items-center gap-2 px-3.5 py-1.5 sm:px-4 sm:py-2 rounded-full text-xs font-sans font-semibold tracking-wide uppercase transition-all backdrop-blur-md shadow-xl cursor-pointer ${
                 isMuted
-                  ? 'bg-gradient-to-r from-[#970BCC] to-[#7E09AB] text-white shadow-[0_0_20px_rgba(151, 11, 204,0.5)] hover:scale-105 animate-pulse'
+                  ? 'bg-gradient-to-r from-[#970BCC] to-[#7E09AB] text-white shadow-[0_0_20px_rgba(151,11,204,0.5)] hover:scale-105 animate-pulse'
                   : 'bg-black/70 hover:bg-black/90 text-white border border-white/30'
               }`}
             >

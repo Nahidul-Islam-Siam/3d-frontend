@@ -106,7 +106,7 @@ export default function AnotherSeatWaitingSection({
           >
             <Link
               to="/suicide-awareness-showdown#volunteer"
-              className="group flex flex-col justify-between bg-white rounded-[22px] p-6 sm:p-8 min-h-[290px] sm:min-h-[310px] shadow-[0_10px_30px_rgba(0,0,0,0.04)] hover:shadow-[0_20px_45px_rgba(151, 11, 204,0.12)] border border-[#F2EDE0] hover:border-[#970BCC]/50 transition-all duration-300 transform hover:-translate-y-2 cursor-pointer"
+              className="group flex flex-col justify-between bg-white rounded-[22px] p-6 sm:p-8 min-h-[290px] sm:min-h-[310px] shadow-[0_10px_30px_rgba(0,0,0,0.04)] hover:shadow-[0_20px_45px_rgba(151,11,204,0.12)] border border-[#F2EDE0] hover:border-[#970BCC]/50 transition-all duration-300 transform hover:-translate-y-2 cursor-pointer"
             >
               <div>
                 {/* Icon 1: Volunteer / Two Figures with Star */}
@@ -129,7 +129,7 @@ export default function AnotherSeatWaitingSection({
                 {/* Title */}
                 <h3
                   style={{ fontFamily: "'Playfair Display', Georgia, serif" }}
-                  className="text-xl sm:text-[22px] font-semibold text-[#E06D1A] mb-3 leading-snug group-hover:text-[#970BCC] transition-colors"
+                  className="text-xl sm:text-[22px] font-semibold text-[#970BCC] mb-3 leading-snug group-hover:text-[#970BCC] transition-colors"
                 >
                   Volunteer at the Table
                 </h3>
@@ -146,7 +146,7 @@ export default function AnotherSeatWaitingSection({
 
               {/* Action Link */}
               <div className="pt-2">
-                <span className="inline-flex items-center gap-1.5 text-[13px] font-semibold text-[#E06D1A] group-hover:text-[#970BCC] transition-colors">
+                <span className="inline-flex items-center gap-1.5 text-[13px] font-semibold text-[#970BCC] group-hover:text-[#970BCC] transition-colors">
                   Volunteer With Us
                   <span className="transition-transform duration-200 group-hover:translate-x-1.5">
                     →
@@ -166,7 +166,7 @@ export default function AnotherSeatWaitingSection({
           >
             <Link
               to="/contact#donate"
-              className="group flex flex-col justify-between bg-white rounded-[22px] p-6 sm:p-8 min-h-[290px] sm:min-h-[310px] shadow-[0_10px_30px_rgba(0,0,0,0.04)] hover:shadow-[0_20px_45px_rgba(151, 11, 204,0.12)] border border-[#F2EDE0] hover:border-[#970BCC]/50 transition-all duration-300 transform hover:-translate-y-2 cursor-pointer"
+              className="group flex flex-col justify-between bg-white rounded-[22px] p-6 sm:p-8 min-h-[290px] sm:min-h-[310px] shadow-[0_10px_30px_rgba(0,0,0,0.04)] hover:shadow-[0_20px_45px_rgba(151,11,204,0.12)] border border-[#F2EDE0] hover:border-[#970BCC]/50 transition-all duration-300 transform hover:-translate-y-2 cursor-pointer"
             >
               <div>
                 {/* Icon 2: Sponsor / Meal Feast Table */}
@@ -189,7 +189,7 @@ export default function AnotherSeatWaitingSection({
                 {/* Title */}
                 <h3
                   style={{ fontFamily: "'Playfair Display', Georgia, serif" }}
-                  className="text-xl sm:text-[22px] font-semibold text-[#E06D1A] mb-3 leading-snug group-hover:text-[#970BCC] transition-colors"
+                  className="text-xl sm:text-[22px] font-semibold text-[#970BCC] mb-3 leading-snug group-hover:text-[#970BCC] transition-colors"
                 >
                   Sponsor a Community Meal
                 </h3>
@@ -206,7 +206,7 @@ export default function AnotherSeatWaitingSection({
 
               {/* Action Link */}
               <div className="pt-2">
-                <span className="inline-flex items-center gap-1.5 text-[13px] font-semibold text-[#E06D1A] group-hover:text-[#970BCC] transition-colors">
+                <span className="inline-flex items-center gap-1.5 text-[13px] font-semibold text-[#970BCC] group-hover:text-[#970BCC] transition-colors">
                   Give Hope / Donate
                   <span className="transition-transform duration-200 group-hover:translate-x-1.5">
                     →
@@ -226,7 +226,7 @@ export default function AnotherSeatWaitingSection({
           >
             <Link
               to="/contact#partner"
-              className="group flex flex-col justify-between bg-white rounded-[22px] p-6 sm:p-8 min-h-[290px] sm:min-h-[310px] shadow-[0_10px_30px_rgba(0,0,0,0.04)] hover:shadow-[0_20px_45px_rgba(151, 11, 204,0.12)] border border-[#F2EDE0] hover:border-[#970BCC]/50 transition-all duration-300 transform hover:-translate-y-2 cursor-pointer"
+              className="group flex flex-col justify-between bg-white rounded-[22px] p-6 sm:p-8 min-h-[290px] sm:min-h-[310px] shadow-[0_10px_30px_rgba(0,0,0,0.04)] hover:shadow-[0_20px_45px_rgba(151,11,204,0.12)] border border-[#F2EDE0] hover:border-[#970BCC]/50 transition-all duration-300 transform hover:-translate-y-2 cursor-pointer"
             >
               <div>
                 {/* Icon 3: Partnership / Handshake */}
@@ -240,7 +240,7 @@ export default function AnotherSeatWaitingSection({
                 {/* Title */}
                 <h3
                   style={{ fontFamily: "'Playfair Display', Georgia, serif" }}
-                  className="text-xl sm:text-[22px] font-semibold text-[#E06D1A] mb-3 leading-snug group-hover:text-[#970BCC] transition-colors"
+                  className="text-xl sm:text-[22px] font-semibold text-[#970BCC] mb-3 leading-snug group-hover:text-[#970BCC] transition-colors"
                 >
                   Partner With Us
                 </h3>
@@ -257,7 +257,7 @@ export default function AnotherSeatWaitingSection({
 
               {/* Action Link */}
               <div className="pt-2">
-                <span className="inline-flex items-center gap-1.5 text-[13px] font-semibold text-[#E06D1A] group-hover:text-[#970BCC] transition-colors">
+                <span className="inline-flex items-center gap-1.5 text-[13px] font-semibold text-[#970BCC] group-hover:text-[#970BCC] transition-colors">
                   Become a Community Partner
                   <span className="transition-transform duration-200 group-hover:translate-x-1.5">
                     →
@@ -276,7 +276,7 @@ export default function AnotherSeatWaitingSection({
           transition={{ duration: 0.85, ease: [0.16, 1, 0.3, 1] }}
           className="relative w-full max-w-5xl mx-auto px-4 sm:px-10 lg:px-16 pt-12 sm:pt-16 lg:pt-20 pb-12 sm:pb-16 lg:pb-20 overflow-hidden"
           style={{
-            backgroundColor: '#FD7947',
+            backgroundColor: '#B90EFA',
             borderRadius: '56px',
           }}
         >

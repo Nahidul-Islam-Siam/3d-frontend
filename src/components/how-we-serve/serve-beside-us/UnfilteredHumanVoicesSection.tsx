@@ -48,7 +48,7 @@ export default function UnfilteredHumanVoicesSection() {
       <div 
         className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[900px] h-[600px] rounded-full pointer-events-none"
         style={{
-          background: 'radial-gradient(circle, rgba(151, 11, 204,0.08) 0%, transparent 75%)',
+          background: 'radial-gradient(circle, rgba(151,11,204,0.08) 0%, transparent 75%)',
           filter: 'blur(90px)',
         }}
       />
@@ -87,7 +87,7 @@ export default function UnfilteredHumanVoicesSection() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, margin: '-40px' }}
               transition={{ duration: 0.7, delay: idx * 0.1, ease: [0.16, 1, 0.3, 1] }}
-              className="group relative rounded-[24px] bg-[#FFF3D9] border border-[#970BCC] shadow-[0_4px_24px_rgba(151, 11, 204,0.06)] hover:shadow-[0_12px_40px_rgba(151, 11, 204,0.12)] p-7 sm:p-8 flex flex-col justify-between transition-all duration-300"
+              className="group relative rounded-[24px] bg-[#FFF3D9] border border-[#970BCC] shadow-[0_4px_24px_rgba(151,11,204,0.06)] hover:shadow-[0_12px_40px_rgba(151,11,204,0.12)] p-7 sm:p-8 flex flex-col justify-between transition-all duration-300"
             >
               <div>
                 {/* Author Info */}

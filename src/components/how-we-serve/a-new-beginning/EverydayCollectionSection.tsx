@@ -78,7 +78,7 @@ export default function EverydayCollectionSection({
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, margin: '-40px' }}
               transition={{ duration: 0.7, delay: idx * 0.1, ease: [0.16, 1, 0.3, 1] }}
-              className="rounded-[22px] sm:rounded-[26px] bg-[#FFF3D9] border border-[#970BCC]/40 p-4 sm:p-5 shadow-[0_4px_20px_rgba(151, 11, 204,0.06)] hover:border-[#970BCC] hover:shadow-[0_10px_32px_rgba(151, 11, 204,0.12)] transition-all duration-300 flex flex-col justify-between"
+              className="rounded-[22px] sm:rounded-[26px] bg-[#FFF3D9] border border-[#970BCC]/40 p-4 sm:p-5 shadow-[0_4px_20px_rgba(151,11,204,0.06)] hover:border-[#970BCC] hover:shadow-[0_10px_32px_rgba(151,11,204,0.12)] transition-all duration-300 flex flex-col justify-between"
             >
               <div>
                 {/* Photo Header */}
