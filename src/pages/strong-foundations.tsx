@@ -43,6 +43,7 @@ export default function StrongFoundationsPage() {
           subtitle="Discover our next event—an inspiring experience filled with meaningful stories, connection, and hope."
           hideBadge
           hideEventsStrip
+          staticPoster
         />
 
         {/* ─── 3. You Matter / Strong Foundations (Angled Youth Slices) ─── */}

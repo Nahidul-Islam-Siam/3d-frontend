@@ -37,6 +37,7 @@ export default function WhoWeArePage() {
           subtitle="Discover our next event—an inspiring experience filled with meaningful stories, connection, and hope."
           hideBadge
           hideEventsStrip
+          staticPoster
         />
 
         {/* ─── Redesign Section 3: We See People Differently ─── */}

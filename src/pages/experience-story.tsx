@@ -35,6 +35,7 @@ export default function ExperienceTheStoryPage() {
           subtitle="Discover our next event — an inspiring experience filled with meaningful stories, connection, and hope."
           hideBadge
           hideEventsStrip
+          staticPoster
         />
 
         {/* ─── Section 3: Where the Journey Began (Subtract.png + Founder's Story) ─── */}

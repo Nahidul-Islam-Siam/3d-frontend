@@ -1,7 +1,7 @@
 import { motion } from 'framer-motion';
 import { useNavigate } from 'react-router-dom';
 import FigmaButton from '@/components/common/FigmaButton';
-import finaleJarImg from '@/assets/donate/image 109.png';
+import donationBoxImg from '@/assets/donate/donation-box-dollar.jpg';
 
 interface DonateFinaleSectionProps {
   onDonateClick: () => void;
@@ -17,10 +17,10 @@ export default function DonateFinaleSection({
       <div className="relative w-full bg-[#A009E40D] border-y border-[#A009E4]/15 py-20 sm:py-28 lg:py-32 px-6 sm:px-10 lg:px-16 flex flex-col items-center justify-center overflow-hidden">
         {/* Subtle Background Jar Watermark (Right-Aligned matching Figma) */}
         <img
-          src={finaleJarImg}
+          src={donationBoxImg}
           alt=""
           aria-hidden="true"
-          className="hidden md:block absolute right-[6%] lg:right-[12%] top-1/2 -translate-y-1/2 w-[420px] lg:w-[540px] h-auto object-contain opacity-25 pointer-events-none select-none"
+          className="hidden md:block absolute right-[6%] lg:right-[12%] top-1/2 -translate-y-1/2 w-[300px] lg:w-[380px] aspect-[4/5] object-cover object-[center_55%] rounded-[24px] opacity-20 pointer-events-none select-none"
         />
 
         <div className="relative z-10 w-full max-w-3xl mx-auto flex flex-col items-center text-center space-y-6">

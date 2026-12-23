@@ -35,6 +35,7 @@ export default function ANewBeginningPage() {
           subtitle="Discover our next event—an inspiring experience filled with meaningful stories, connection, and hope."
           hideBadge
           hideEventsStrip
+          staticPoster
         />
 
         {/* ─── 3. Life Has a Wonderful Way of Coming Full Circle (Figma Frame 3) ─── */}

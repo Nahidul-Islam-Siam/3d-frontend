@@ -69,6 +69,9 @@ export function RoomForYourStorySection({
               >
                 Think Higher. Feel Deeper. Act with Purpose.
               </p>
+              <p className="font-sans text-[13px] sm:text-[14px] tracking-wide text-[#121010]/60 font-medium">
+                Live Achieve Believe, Inc. | People Matter. Always.
+              </p>
             </div>
           </motion.div>
 

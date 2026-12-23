@@ -1,6 +1,7 @@
 import { motion } from 'framer-motion';
 import FigmaButton from '@/components/common/FigmaButton';
-import charityJarImg from '@/assets/donate/image 109.png';
+// Photo: ArtHouse Studio, Pexels (free licence) — https://www.pexels.com/photo/person-donating-money-4618573/
+import donationBoxImg from '@/assets/donate/donation-box-dollar.jpg';
 
 interface DonateHeroSectionProps {
   onDonateClick: () => void;
@@ -54,7 +55,7 @@ export default function DonateHeroSection({
           </motion.div>
         </div>
 
-        {/* ─── Right Column: Charity Jar Visual (image 109.png) ─── */}
+        {/* ─── Right Column: Donation box with dollar notes (replaces coin jar) ─── */}
         <motion.div
           initial={{ opacity: 0, scale: 0.96, y: 20 }}
           animate={{ opacity: 1, scale: 1, y: 0 }}
@@ -62,9 +63,11 @@ export default function DonateHeroSection({
           className="lg:col-span-6 flex justify-center lg:justify-end items-center"
         >
           <img
-            src={charityJarImg}
-            alt="Hand dropping a coin into a charity jar"
-            className="w-full max-w-[460px] lg:max-w-[580px] h-auto object-contain select-none pointer-events-none"
+            src={donationBoxImg}
+            alt="Hand dropping a dollar bill into a donation box"
+            width={900}
+            height={1349}
+            className="w-full max-w-[420px] lg:max-w-[500px] aspect-[4/5] object-cover object-[center_55%] rounded-[24px] shadow-[0_20px_50px_rgba(43,23,62,0.18)] select-none pointer-events-none"
           />
         </motion.div>
       </div>

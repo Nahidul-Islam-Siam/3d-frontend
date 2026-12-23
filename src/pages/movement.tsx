@@ -53,7 +53,7 @@ export default function MovementPage() {
         <ReasonSomeoneBelievesSection />
 
         {/* ─── Section 11: "What’s Coming Up Next" (Reusable Showdown Section) ─── */}
-        <ShowdownSection />
+        <ShowdownSection staticPoster />
       </div>
     </>
   );

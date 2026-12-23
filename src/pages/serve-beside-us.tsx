@@ -40,6 +40,7 @@ export default function ServeBesideUsPage() {
           subtitle="Discover our next event—an inspiring experience filled with meaningful stories, connection, and hope."
           hideBadge
           hideEventsStrip
+          staticPoster
         />
 
         {/* ─── 3. SERVE BESIDE US INTRO MANIFESTO & 4 PILLS (Figma Frame 3) ─── */}

@@ -32,6 +32,7 @@ export default function MeetUsPage() {
           subtitle="Discover our next event—an inspiring experience filled with meaningful stories, connection, and hope."
           hideBadge={true}
           hideEventsStrip={true}
+          staticPoster
         />
 
         {/* ─── Section 3: Leadership Profiles ─── */}

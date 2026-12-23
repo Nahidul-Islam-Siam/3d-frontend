@@ -1,6 +1,7 @@
 import React, { useState } from "react";
 import { motion } from "framer-motion";
 import { Check } from "lucide-react";
+import { Link } from "react-router-dom";
 import FigmaButton from "@/components/common/FigmaButton";
 import { useApplyVolunteerMutation } from "@/redux/service/volunteersApi";
 
@@ -26,6 +27,8 @@ export function VisitorInterestFormSection({
 
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [isSubmitted, setIsSubmitted] = useState(false);
+  // Honeypot: hidden from people, bots tend to fill it in.
+  const [website, setWebsite] = useState("");
   const [errorMsg, setErrorMsg] = useState<string | null>(null);
 
   const interestOptions = [
@@ -62,13 +65,19 @@ export function VisitorInterestFormSection({
       return;
     }
 
-    if (!email.trim() && !phone.trim()) {
-      setErrorMsg("Please provide an email or phone number.");
+    if (!email.trim()) {
+      setErrorMsg("Please provide your email address.");
       return;
     }
 
     if (!agreed) {
       setErrorMsg("Please agree to let LAB contact you regarding this inquiry.");
+      return;
+    }
+
+    // Spam protection: silently accept bot submissions without sending them.
+    if (website.trim()) {
+      setIsSubmitted(true);
       return;
     }
 
@@ -85,8 +94,7 @@ export function VisitorInterestFormSection({
 
       setIsSubmitted(true);
     } catch {
-      // Graceful fallback for UI demonstration
-      setIsSubmitted(true);
+      setErrorMsg("Sorry, we couldn't send your interest right now. Please try again in a moment.");
     } finally {
       setIsSubmitting(false);
     }
@@ -122,7 +130,7 @@ export function VisitorInterestFormSection({
             className="text-center mb-10 sm:mb-14"
           >
             <p className="font-sans text-[15px] sm:text-[18px] leading-[24px] tracking-normal text-[#F5F1E8]/80 font-normal mb-2 sm:mb-3">
-              VISITOR INTEREST FORM
+              Visitor interest form | Select all that apply
             </p>
 
             <h2
@@ -160,6 +168,21 @@ export function VisitorInterestFormSection({
                 Your inquiry has been received. A member of the LAB team will be
                 in touch soon.
               </p>
+              {(interests.includes("Donating to LAB or SAS") ||
+                interests.includes("Auditioning for Suicide Awareness Showdown")) && (
+                <div className="flex flex-wrap justify-center gap-3 mb-6">
+                  {interests.includes("Donating to LAB or SAS") && (
+                    <FigmaButton to="/donate" variant="primary" size="md">
+                      Make a Secure Donation
+                    </FigmaButton>
+                  )}
+                  {interests.includes("Auditioning for Suicide Awareness Showdown") && (
+                    <FigmaButton to="/suicide-awareness-showdown" variant="outline" size="md">
+                      Audition Details
+                    </FigmaButton>
+                  )}
+                </div>
+              )}
               <button
                 type="button"
                 onClick={() => {
@@ -246,6 +269,7 @@ export function VisitorInterestFormSection({
                       type="email"
                       value={email}
                       onChange={(e) => setEmail(e.target.value)}
+                      required
                       className="w-full bg-[#241334]/80 border border-purple-400/20 text-white placeholder-stone-400 rounded-[8px] px-3.5 py-2 sm:py-2.5 text-[14px] sm:text-[16px] focus:border-[#A009E4] focus:outline-none transition-colors"
                     />
                   </div>
@@ -348,6 +372,27 @@ export function VisitorInterestFormSection({
                     })}
                   </div>
                 </div>
+
+                {/* Honeypot field (spam protection) — invisible to people and screen readers */}
+                <div aria-hidden="true" className="absolute -left-[9999px] w-px h-px overflow-hidden">
+                  <label>
+                    Website
+                    <input
+                      type="text"
+                      tabIndex={-1}
+                      autoComplete="off"
+                      value={website}
+                      onChange={(e) => setWebsite(e.target.value)}
+                    />
+                  </label>
+                </div>
+
+                {/* Privacy notice */}
+                <p className="font-sans text-[12px] sm:text-[13px] leading-[18px] text-[#F5F1E8]/60">
+                  Your information is used only to respond to this inquiry and is never sold or shared.
+                  Please do not include payment details here — donations are handled on our{" "}
+                  <Link to="/donate" className="underline hover:text-[#F5F1E8]">secure donation page</Link>.
+                </p>
 
                 {/* Error Alert */}
                 {errorMsg && (
