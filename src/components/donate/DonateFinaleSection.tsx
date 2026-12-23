@@ -1,7 +1,7 @@
 import { motion } from 'framer-motion';
 import { useNavigate } from 'react-router-dom';
 import FigmaButton from '@/components/common/FigmaButton';
-import donationBoxImg from '@/assets/donate/donation-box-dollar.jpg';
+import donationBoxImg from '@/assets/donate/donate-box-hands.jpg';
 
 interface DonateFinaleSectionProps {
   onDonateClick: () => void;
@@ -20,7 +20,7 @@ export default function DonateFinaleSection({
           src={donationBoxImg}
           alt=""
           aria-hidden="true"
-          className="hidden md:block absolute right-[6%] lg:right-[12%] top-1/2 -translate-y-1/2 w-[300px] lg:w-[380px] aspect-[4/5] object-cover object-[center_55%] rounded-[24px] opacity-20 pointer-events-none select-none"
+          className="hidden md:block absolute right-[6%] lg:right-[12%] top-1/2 -translate-y-1/2 w-[380px] lg:w-[480px] h-auto object-contain mix-blend-multiply opacity-25 pointer-events-none select-none"
         />
 
         <div className="relative z-10 w-full max-w-3xl mx-auto flex flex-col items-center text-center space-y-6">

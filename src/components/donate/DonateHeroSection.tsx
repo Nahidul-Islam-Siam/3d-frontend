@@ -1,7 +1,7 @@
 import { motion } from 'framer-motion';
 import FigmaButton from '@/components/common/FigmaButton';
-// Photo: ArtHouse Studio, Pexels (free licence) — https://www.pexels.com/photo/person-donating-money-4618573/
-import donationBoxImg from '@/assets/donate/donation-box-dollar.jpg';
+// AI-generated (Gemini): diverse hands dropping bills & coins into a purple DONATE box
+import donationBoxImg from '@/assets/donate/donate-box-hands.jpg';
 
 interface DonateHeroSectionProps {
   onDonateClick: () => void;
@@ -64,10 +64,10 @@ export default function DonateHeroSection({
         >
           <img
             src={donationBoxImg}
-            alt="Hand dropping a dollar bill into a donation box"
-            width={900}
-            height={1349}
-            className="w-full max-w-[420px] lg:max-w-[500px] aspect-[4/5] object-cover object-[center_55%] rounded-[24px] shadow-[0_20px_50px_rgba(43,23,62,0.18)] select-none pointer-events-none"
+            alt="Hands dropping dollar bills and coins into a donation box"
+            width={1024}
+            height={1024}
+            className="w-full max-w-[440px] lg:max-w-[540px] h-auto object-contain mix-blend-multiply select-none pointer-events-none"
           />
         </motion.div>
       </div>
