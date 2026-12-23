@@ -26,7 +26,7 @@ interface StatItem {
 
 const impactStats: StatItem[] = [
   { target: 5000, prefix: '+', suffix: '', label: 'People Served' },
-  { target: 200, prefix: '+', suffix: '', label: 'Volunteers' },
+  { target: 150, prefix: '+', suffix: '', label: 'Volunteers' },
   { target: 8000, prefix: '+', suffix: '', label: 'Community Members' },
   { target: 8, prefix: '+', suffix: ' years', label: 'Years of Service' },
 ];

@@ -47,6 +47,7 @@ export default function DonatePage() {
           subtitle="Discover our next event—an inspiring experience filled with meaningful stories, connection, and hope."
           hideBadge
           hideEventsStrip
+          staticPoster
         />
 
         {/* ─── 3. STICKY 3D SCROLLYTELLING ("WHY YOUR GIFT MATTERS" + 3D Coin) ─── */}

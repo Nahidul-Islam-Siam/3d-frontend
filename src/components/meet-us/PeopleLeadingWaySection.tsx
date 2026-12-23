@@ -18,7 +18,7 @@ const stats: StatItem[] = [
     label: 'People Served',
   },
   {
-    target: 200,
+    target: 150,
     prefix: '+',
     suffix: '',
     label: 'Volunteers',

@@ -18,6 +18,7 @@ import FigmaButton from '@/components/common/FigmaButton';
 import PublicUpcomingEventsStrip from '@/components/events/PublicUpcomingEventsStrip';
 import auditionBanner from '@/assets/welcome/audition_banner.png';
 import showdownPoster from '@/assets/welcome/showdown-poster.png';
+import showdownPosterWide from '@/assets/welcome/showdown-poster-wide.jpg';
 
 export interface ShowdownSectionProps {
   id?: string;
@@ -31,6 +32,8 @@ export interface ShowdownSectionProps {
   subtitle?: string;
   hideBadge?: boolean;
   hideEventsStrip?: boolean;
+  /** Show the new Figma poster as a plain image: no hover effect, not clickable. */
+  staticPoster?: boolean;
 }
 
 export default function ShowdownSection({ 
@@ -45,6 +48,7 @@ export default function ShowdownSection({
   subtitle,
   hideBadge = false,
   hideEventsStrip = false,
+  staticPoster = false,
 }: ShowdownSectionProps) {
   const [isFlyerModalOpen, setIsFlyerModalOpen] = useState<boolean>(false);
 
@@ -133,6 +137,19 @@ export default function ShowdownSection({
       </div>
 
       {/* ─── 2. POSTER BANNER (Preview Card with Rich Plum Background) ─── */}
+      {staticPoster ? (
+        <div className="relative w-full rounded-[18px] sm:rounded-[24px] overflow-hidden bg-[#1B0C2A] shrink-0">
+          <img
+            src={showdownPosterWide}
+            alt="Showdown Suicide Awareness Event - Where Are You Now? Letters to Etcetera"
+            width={1420}
+            height={1161}
+            loading="lazy"
+            draggable={false}
+            className="w-full h-auto block select-none"
+          />
+        </div>
+      ) : (
       <div 
         onClick={openModal}
         className="relative w-full rounded-[18px] sm:rounded-[24px] overflow-hidden shadow-[0_25px_60px_rgba(15,4,24,0.85)] border border-purple-500/25 bg-[#1B0C2A] shrink-0 cursor-pointer group"
@@ -149,6 +166,7 @@ export default function ShowdownSection({
           </div>
         </div>
       </div>
+      )}
 
       {isStandaloneSection && !asCard && !hideEventsStrip && <PublicUpcomingEventsStrip compact className="pt-2" />}
     </div>

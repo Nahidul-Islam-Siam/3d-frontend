@@ -39,6 +39,7 @@ export default function WelcomeHomePage() {
           subtitle="Discover our next event—an inspiring experience filled with meaningful stories, connection, and hope."
           hideBadge
           hideEventsStrip
+          staticPoster
         />
 
         {/* ─── 3. Welcome Home Title & 2 Alternating Story Blocks ─── */}

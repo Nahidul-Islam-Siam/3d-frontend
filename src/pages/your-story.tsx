@@ -34,6 +34,7 @@ export default function YourStoryPage() {
           subtitle="Discover our next event—an inspiring experience filled with meaningful stories, connection, and hope."
           hideBadge
           hideEventsStrip
+          staticPoster
         />
 
         {/* ─── 3. Visitor Interest Form: Get Involved with LAB (Figma Frame 3) ─── */}

@@ -1,4 +1,4 @@
-import { useEffect } from 'react';
+import { useEffect, useState } from 'react';
 import { useLocation } from 'react-router-dom';
 import Seo from '../components/Seo';
 import WelcomeExperience from '@/components/welcome/WelcomeExperience';
@@ -14,6 +14,24 @@ import RoomForYourStorySection from '@/components/welcome/RoomForYourStorySectio
 
 export default function Home() {
   const location = useLocation();
+  // Countdown → intro video → page starts at "Step Inside". Skip the video for deep links
+  // and for visitors who already watched it this session.
+  const [videoDone, setVideoDone] = useState(() => {
+    if (typeof window === 'undefined') return false;
+    if (window.location.hash) return true;
+    try {
+      return sessionStorage.getItem('lab_welcome_video_seen') === 'true';
+    } catch {
+      return false;
+    }
+  });
+
+  const handleVideoFinished = () => {
+    try {
+      sessionStorage.setItem('lab_welcome_video_seen', 'true');
+    } catch {}
+    setVideoDone(true);
+  };
 
   useEffect(() => {
     // Handle hash deep link (e.g. #your-story or #visitor-interest-form)
@@ -38,44 +56,46 @@ export default function Home() {
       />
 
       {/* ─── 0. Welcome Video Hero (Cinematic Entrance) ─── */}
-      <WelcomeExperience />
+      {!videoDone && <WelcomeExperience onFinished={handleVideoFinished} />}
 
-      {/* ─── Root Page Canvas (#FAF4E6) ─── */}
-      <div className="w-full bg-[#FAF4E6]">
-        {/* ─── 1. Step Inside. You Matter Here. (Centered) ─── */}
+      {/* ─── Root Page Canvas (#FAF4E6) — shown after the intro video ─── */}
+      {videoDone && (
+      <div className="w-full bg-[#FAF4E6] pt-[84px]">
+        {/* ─── 1. Step Inside. You Matter Here. ─── */}
         <StepInsideWelcomeSection />
 
-        {/* ─── 2. What's Coming Up Next (Full Width) ─── */}
-        <ShowdownSection 
+        {/* ─── 2. What's Coming Up Next — Suicide Awareness Showdown promo ─── */}
+        <ShowdownSection
           id="what-coming-up-next"
           title="What's Coming Up Next"
-          subtitle="Showdown by sar and sar — reimagining experiences with meaningful stories, connection, and hope."
+          subtitle="Discover our next event—an inspiring experience filled with meaningful stories, connection, and hope."
           hideBadge
           hideEventsStrip
         />
 
-        {/* ─── 3. Visitor Interest Form: Get Involved with LAB ─── */}
-        <span id="your-story" className="block -mt-24 pt-24 pointer-events-none" />
-        <VisitorInterestFormSection id="visitor-interest-form" />
-
-        {/* ─── 4. Stage Section: Something Extraordinary Is Taking the Stage ─── */}
+        {/* ─── 3. Something Extraordinary Is Taking the Stage ─── */}
         <TakingTheStageSection id="taking-the-stage" />
 
-        {/* ─── 5. Four Doors: Where would you like to go? ─── */}
+        {/* ─── 4. Where would you like to go? (Four Doors) ─── */}
         <FourDoorsSection id="four-doors" />
 
-        {/* ─── 6. Mindfulness Section: Take a Moment. This One Is for You. ─── */}
+        {/* ─── 5. Take a Moment. This One Is for You. ─── */}
         <TakeAMomentSection id="take-a-moment" />
 
-        {/* ─── 7. Support Banner: Need Someone to Talk To? ─── */}
+        {/* ─── 6. Need Someone to Talk To? ─── */}
         <NeedSomeoneToTalkToSection id="need-someone-to-talk-to" />
 
-        {/* ─── 8. Expressions Section: One Mission. Many Expressions. ─── */}
+        {/* ─── 7. One Mission. Many Expressions. ─── */}
         <OneMissionManyExpressionsSection id="one-mission-many-expressions" />
 
-        {/* ─── 9. Story Invitation: Now There's Room for Your Story ─── */}
+        {/* ─── 8. Now There's Room for Your Story ─── */}
         <RoomForYourStorySection id="room-for-your-story" />
+
+        {/* ─── 9. Get Involved with LAB — visitor interest form ─── */}
+        <span id="your-story" className="block -mt-24 pt-24 pointer-events-none" />
+        <VisitorInterestFormSection id="visitor-interest-form" />
       </div>
+      )}
     </>
   );
 }

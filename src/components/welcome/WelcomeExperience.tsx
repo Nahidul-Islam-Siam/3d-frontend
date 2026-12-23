@@ -16,14 +16,17 @@ import { useAutoPauseOnScroll } from '@/lib/hooks/useAutoPauseOnScroll';
 
 interface WelcomeExperienceProps {
   onEnterHallway?: () => void;
+  /** Called once the intro video ends (or the visitor skips it). */
+  onFinished?: () => void;
 }
 
-export default function WelcomeExperience({ onEnterHallway: _onEnterHallway }: WelcomeExperienceProps) {
+export default function WelcomeExperience({ onEnterHallway: _onEnterHallway, onFinished }: WelcomeExperienceProps) {
   const videoRef = useRef<HTMLVideoElement | null>(null);
   const containerRef = useRef<HTMLDivElement | null>(null);
 
   // Docked cinema card matches Figma design 1:1 with navbar visible immediately
-  const [isRevealed, setIsRevealed] = useState<boolean>(true);
+  // Flow: countdown (Preloader) → full-screen video → Step Inside section.
+  const [isRevealed, setIsRevealed] = useState<boolean>(false);
   const [isPlaying, setIsPlaying] = useState<boolean>(true);
   const [isMuted, setIsMuted] = useState<boolean>(false);
   const [currentTime, setCurrentTime] = useState<number>(0);
@@ -41,12 +44,11 @@ export default function WelcomeExperience({ onEnterHallway: _onEnterHallway }: W
     fallbackUrl: welcomeVideo,
   });
 
-  // Start video immediately on load without waiting for countdown or preloader
+  // Start the video only once the countdown (Preloader) has finished
   useEffect(() => {
-    if (typeof window !== 'undefined') {
-      window.dispatchEvent(new CustomEvent('reveal-navbar'));
-      document.body.style.overflow = '';
-    }
+    // Full-screen intro: hide navbar & footer until the video finishes
+    window.dispatchEvent(new CustomEvent('hide-navbar'));
+    window.dispatchEvent(new CustomEvent('hide-footer'));
 
     // Gesture listener to unmute if browser policy initially required user interaction
     const handleFirstGesture = () => {
@@ -59,6 +61,11 @@ export default function WelcomeExperience({ onEnterHallway: _onEnterHallway }: W
     window.addEventListener('keydown', handleFirstGesture, { once: true });
 
     const startPlaybackWithSound = () => {
+      // The Preloader reveals the navbar when it finishes — keep it hidden during the intro video
+      requestAnimationFrame(() => {
+        window.dispatchEvent(new CustomEvent('hide-navbar'));
+        window.dispatchEvent(new CustomEvent('hide-footer'));
+      });
       if (!videoRef.current) return;
       videoRef.current.currentTime = 0;
       videoRef.current.muted = false;
@@ -80,9 +87,19 @@ export default function WelcomeExperience({ onEnterHallway: _onEnterHallway }: W
         });
     };
 
-    startPlaybackWithSound();
+    const preloaderDone = Boolean(
+      (window as unknown as { __preloaderDone?: boolean }).__preloaderDone
+    );
+    if (preloaderDone) {
+      startPlaybackWithSound();
+    } else {
+      videoRef.current?.pause();
+      setIsPlaying(false);
+      window.addEventListener('preloader-complete', startPlaybackWithSound, { once: true });
+    }
 
     return () => {
+      window.removeEventListener('preloader-complete', startPlaybackWithSound);
       window.removeEventListener('pointerdown', handleFirstGesture);
       window.removeEventListener('keydown', handleFirstGesture);
     };
@@ -93,9 +110,12 @@ export default function WelcomeExperience({ onEnterHallway: _onEnterHallway }: W
     setIsRevealed(true);
     if (typeof window !== 'undefined') {
       window.dispatchEvent(new CustomEvent('reveal-navbar'));
+      window.dispatchEvent(new CustomEvent('reveal-footer'));
       document.body.style.overflow = '';
+      window.scrollTo({ top: 0 });
     }
-  }, []);
+    onFinished?.();
+  }, [onFinished]);
 
   // Sync navbar if already revealed in current session
   useEffect(() => {
@@ -169,10 +189,6 @@ export default function WelcomeExperience({ onEnterHallway: _onEnterHallway }: W
     const time = videoRef.current.currentTime;
     setCurrentTime(time);
 
-    // Auto-reveal when host welcomes visitor home and golden doors illuminate
-    if (!isRevealed && time >= 21.5) {
-      triggerReveal();
-    }
   };
 
   const handleLoadedMetadata = () => {
